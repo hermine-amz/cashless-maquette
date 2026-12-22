@@ -253,6 +253,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .mmg a{display:flex!important;align-items:center;justify-content:space-between;min-height:46px!important;padding-left:12px;border-bottom:0!important;font-family:Urbanist,sans-serif;font-weight:700;font-size:16px!important;text-decoration:none;color:#0C0C0C}
 .mmg>div{padding-bottom:10px}
 </style><style>/* perf */
+@supports (animation-timeline:view()){details[data-faq]{animation:faqUp linear both;animation-timeline:view();animation-range:entry 0% entry 28%}}@keyframes faqUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}details[data-faq] .pm{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}details[data-faq]>summary:hover .pm{transform:scale(1.2)}
 .curfit>span{padding:6px 10px!important;white-space:nowrap}@media (max-width:350px){.curfit>span{padding:5px 8px!important;font-size:12px}}
 .fitrow>img,.fitrow>li{flex:1 1 0;min-width:0;max-width:34px}.fitrow>img{width:auto!important;height:auto!important;aspect-ratio:1}.fitrow>li svg{width:100%;height:auto;display:block}.fitrow>span{flex:none;height:auto!important;align-self:stretch;font-size:12px!important;padding:0 8px!important;gap:5px!important;max-height:34px}.fitrow>span svg{width:15px;height:15px}
 @media (max-width:860px){.pg>.pnote{grid-column:1/-1;font-size:16px;padding:6px 2px}div:has(>.fsoc){grid-column:1/-1}.fsoc{flex-wrap:nowrap}}
