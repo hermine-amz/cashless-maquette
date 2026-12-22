@@ -589,6 +589,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .mmg a{display:flex!important;align-items:center;justify-content:space-between;min-height:46px!important;padding-left:12px;border-bottom:0!important;font-family:Urbanist,sans-serif;font-weight:700;font-size:16px!important;text-decoration:none;color:#0C0C0C}
 .mmg>div{padding-bottom:10px}
 </style><style>/* perf */
+.ctf .chk .err{margin-top:4px}.ctf .bad.chk input{outline:2px solid #D93025;outline-offset:1px}
 .sym .chr{font:inherit;background:linear-gradient(160deg,#fdfdfd 0%,#a9a9a9 28%,#f4f4f4 46%,#7d7d7d 64%,#e6e6e6 82%,#9a9a9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 @media (min-width:861px){.pg:has(>.pc.hl:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:860px){.pg>.pc.hl:nth-child(3):last-child{grid-column:1/-1}}
 @supports (animation-timeline:view()){details[data-faq]{animation:faqUp linear both;animation-timeline:view();animation-range:entry 0% entry 28%}}@keyframes faqUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}details[data-faq] .pm{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}details[data-faq]>summary:hover .pm{transform:scale(1.2)}
@@ -642,7 +643,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <label><span>Téléphone <small>(facultatif)</small></span><input name="tel" type="tel" autocomplete="tel"></label>
 <label><span>Sujet <i class="rq" aria-hidden="true">*</i></span><select name="subject" required><option value="">Choisissez un sujet</option><option>Question sur mon compte</option><option>Carte virtuelle</option><option>Transferts</option><option>Partenariat</option><option>Presse</option><option>Autre</option></select><span class="err">Champ obligatoire</span></label>
 <label class="full"><span>Message <i class="rq" aria-hidden="true">*</i></span><textarea name="message" placeholder="Dites-nous comment nous pouvons vous aider…" required></textarea><span class="err">Champ obligatoire</span></label>
-<label class="full chk"><input type="checkbox" name="consent" required><span>J’accepte que Cashless utilise ces informations pour répondre à ma demande. <i class="rq" aria-hidden="true">*</i></span></label>
+<label class="full chk"><input type="checkbox" name="consent" required><span>J’accepte que Cashless utilise ces informations pour répondre à ma demande. <i class="rq" aria-hidden="true">*</i><b class="err">Cochez cette case pour continuer.</b></span></label>
 <p class="rqn full"><i class="rq" aria-hidden="true">*</i> Champs obligatoires</p>
 <button type="submit">Envoyer le message <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
 <p class="demo">Maquette : le formulaire n’envoie encore aucun message.</p>
