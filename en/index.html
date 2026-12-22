@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mockup — Cashless Africa homepage (proposal)</title>
+<meta name="description" content="Proposed homepage mockup for Cashless Africa. Not official.">
+<link rel="alternate" hreflang="fr" href=".././">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+.mq-banner{position:relative;z-index:50;background:#C1FF99;color:#0C0C0C;font:500 13px/1.4 Inter,system-ui,sans-serif;text-align:center;padding:8px 16px}
+.mq-banner a{color:inherit;font-weight:600}
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:72px}
+</style>
+</head>
+<body>
+<div class="mq-banner" role="note">Mockup — proposed homepage redesign. This is not the official website: <a href="https://cashless.africa/en" rel="noopener">cashless.africa</a></div>
+<div id="app"></div>
+<template id="tpl-desktop">
+
+<style>
+html{background:#0C0C0C}body{margin:0;background:#fff}
+.hero3{position:relative;overflow:hidden;background:#F7F7F5}
+.h3t{font-family:Urbanist,sans-serif;font-weight:800;font-size:62px;line-height:1.02;letter-spacing:-.035em;margin:0;color:#0C0C0C}
+.h3mark{display:inline-block;background:#C1FF99;padding:.02em .22em .08em;border-radius:.2em;margin-top:.06em}
+.h3video{position:relative;width:100%;height:480px;margin:56px 0 0;border-radius:28px;overflow:hidden;background:#0C0C0C;box-shadow:0 30px 60px -20px rgba(12,12,12,.35)}
+.h3net{position:absolute;left:50%;top:0;width:1440px;height:640px;transform:translateX(-50%);pointer-events:none}
+.h3paths{position:absolute;inset:0;width:100%;height:100%}
+.h3paths path{stroke:#D2D2CE;stroke-width:1.4;stroke-dasharray:3 7;stroke-linecap:round}
+@keyframes h3dash{to{stroke-dashoffset:-200}}
+.h3more{left:calc(50% - 62px);top:476px}
+.h3chip em{font-style:normal;font-family:Inter,sans-serif;font-weight:600;font-size:11px;letter-spacing:.04em;color:#8A8A8A}
+.h3chip{position:absolute;display:flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:4px 12px 4px 4px;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px;color:#0C0C0C;box-shadow:0 8px 20px rgba(12,12,12,.07)}
+@keyframes hfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.h3viz{position:relative;width:100%;height:300px;margin-top:30px}
+.h3sun{position:absolute;left:50%;top:70px;width:760px;height:760px;margin-left:-380px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#D6FFBC,#C1FF99 45%,#A9F07A)}
+.h3ring{position:absolute;left:50%;top:20px;width:900px;height:900px;margin-left:-450px;border-radius:50%;border:1px dashed rgba(12,12,12,.16)}
+.h3ring2{top:-40px;width:1060px;height:1060px;margin-left:-530px;border-style:solid;border-color:rgba(12,12,12,.07)}
+.h3stage{position:absolute;left:50%;top:20px;width:0;height:0}
+.h3one{position:absolute;left:-250px;top:0;width:500px;border-radius:24px;overflow:hidden;transform:rotate(-6deg);box-shadow:0 50px 80px -20px rgba(12,12,12,.55),0 0 0 1px rgba(255,255,255,.08);animation:h3float 7s ease-in-out infinite}
+.h3one img{display:block;width:100%;height:auto}
+.h3shine{position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.3) 50%,transparent 65%);transform:translateX(-120%);animation:h3shine 5s ease-in-out infinite 1s}
+.h3tag{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:10px;white-space:nowrap;background:#fff;border-radius:999px;padding:8px 18px 8px 8px;font-weight:600;font-size:15px;color:#0C0C0C;box-shadow:0 18px 40px rgba(12,12,12,.16);animation:hfloat 6s ease-in-out infinite}
+.h3tag i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0C0C0C;color:#C1FF99;font-style:normal;font-weight:800}
+.h3tag b{display:grid;place-items:center;height:30px;padding:0 10px;border-radius:999px;background:#0C0C0C;color:#fff;font-size:12px;font-style:italic;letter-spacing:.04em}
+.h3tagL{right:200px;top:70px}
+.h3tagR{left:200px;top:170px;animation-delay:1.5s}
+@keyframes h3float{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-8px)}}
+@keyframes h3shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+
+@media (max-width:1100px){.h3net{display:none}}
+@media (max-width:860px){.h3video{height:360px;border-radius:20px}.h3t{font-size:44px}.h3one{width:300px;left:-150px}.h3tag,.h3ring{display:none}.h3viz{height:190px}}
+.hero2{position:relative;overflow:hidden;background:#fff}
+.hglow{position:absolute;left:50%;bottom:-420px;width:1500px;height:900px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(193,255,153,.95),rgba(193,255,153,.45) 45%,rgba(193,255,153,0) 100%);pointer-events:none}
+.hglow::after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 1px,transparent 1px 72px);-webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%)}
+.hmark{display:inline-block;background:#C1FF99;color:#0C0C0C;padding:0 .14em;border-radius:.12em;transform:rotate(-1.5deg)}
+.btn-dark,.btn-light{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
+.btn-dark{background:#0C0C0C;color:#fff}.btn-dark:hover{color:#C1FF99}
+.btn-light{background:#fff;color:#0C0C0C;border:1px solid #E4E2DF}.btn-light:hover{border-color:#0C0C0C}
+.hviz{position:relative;width:100%;max-width:1136px;height:340px;margin-top:8px}
+.hhand{position:absolute;left:50%;top:0;width:520px;height:auto;transform:translateX(-46%);display:block}
+.hcard{position:absolute;z-index:2;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:12px 18px 12px 12px;box-shadow:0 18px 44px rgba(21,31,13,.14);text-align:left;animation:hfloat 6s ease-in-out infinite}
+.hico{width:46px;height:46px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden}
+@keyframes hfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+@media (max-width:860px){.hero2 .hero-h{font-size:48px!important}.hcard{display:none}.hviz{height:420px}.hhand{width:400px}}
+
+a{color:#0C0C0C}a:hover{color:#000}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.h{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;margin:0}
+.k{font-family:Urbanist,sans-serif;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.fanwrap{--open:0;--tx:0;--ty:0;--gx:50%;--gy:30%;perspective:1100px}.fanstage{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(var(--ty) * -9deg)) rotateY(calc(var(--tx) * 12deg));transition:transform .35s cubic-bezier(.2,.7,.2,1)}.fanwrap .fan{position:absolute;left:50%;top:112px;width:280px;margin-left:-140px;transform-origin:50% 135%;transform:translate3d(calc(var(--tx) * var(--i) * 4px),calc(var(--ty) * var(--i) * 3px),calc(var(--i) * 12px)) rotate(calc(var(--r) * var(--open)));filter:drop-shadow(0 20px 28px rgba(0,0,0,.22));transition:transform .25s ease-out,translate .4s ease}.fanwrap .fan img{display:block;width:100%;height:auto}.fanwrap .fan:hover{translate:0 -26px}.fanwrap .glare{position:absolute;inset:0;border-radius:7%/11%;pointer-events:none;background:radial-gradient(circle at var(--gx) var(--gy),rgba(255,255,255,.55),rgba(255,255,255,0) 45%);mix-blend-mode:soft-light;opacity:calc(var(--open) * .9)}.herophone .chip1{animation:fl 6s ease-in-out infinite}.herophone .chip2{animation:fl 7s ease-in-out -3s infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (max-width:860px){.dlphone{display:none}}@media (max-width:860px){.herophone,.fanwrap{transform:scale(.8);transform-origin:top center}.herophone{height:520px!important}.fanwrap{height:380px!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.rot{display:inline-block;height:1.04em;overflow:hidden;vertical-align:top}.rot-in{display:flex;flex-direction:column;animation:rot 12.5s cubic-bezier(.7,0,.2,1) infinite}.rot-in span{display:block;height:1.04em;line-height:1.04em;background:#C1FF99;padding:0 .14em;border-radius:.12em;align-self:flex-start}@keyframes rot{0%,16%{transform:translateY(0)}20%,36%{transform:translateY(-1.04em)}40%,56%{transform:translateY(-2.08em)}60%,76%{transform:translateY(-3.12em)}80%,96%{transform:translateY(-4.16em)}100%{transform:translateY(-5.2em)}}
+.lang summary::-webkit-details-marker{display:none}.actpill{display:inline-flex;align-items:flex-start;gap:10px;max-width:100%;text-align:left;background:#C1FF99;border:0;border-radius:22px;padding:6px 18px 10px;cursor:pointer;font-family:"Titillium Web",Urbanist,sans-serif;font-weight:900;font-size:46px;line-height:1;text-transform:uppercase;letter-spacing:-.01em;color:#0C0C0C;box-shadow:0 0 0 0 rgba(193,255,153,.6);transition:box-shadow .3s}.actpill:hover{box-shadow:0 0 0 6px rgba(193,255,153,.45)}.actpill:focus-visible{outline:3px solid #0C0C0C;outline-offset:4px}.actlbl{display:block}.actlbl.pa{animation:actA .45s cubic-bezier(.2,.8,.2,1)}.actlbl.pb{animation:actB .45s cubic-bezier(.2,.8,.2,1)}@keyframes actA{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}@keyframes actB{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}.actopt{display:block;width:100%;text-align:left;border:0;border-radius:12px;padding:12px 14px;font-family:Inter,sans-serif;font-size:16px;font-weight:600;color:#0C0C0C;cursor:pointer}.actopt:hover{background:#F4F3F1!important}.notif.pa{animation:nA .5s cubic-bezier(.2,.8,.2,1)}.notif.pb{animation:nB .5s cubic-bezier(.2,.8,.2,1)}@keyframes nA{from{opacity:0;transform:translateY(-14px) scale(.96)}to{opacity:1;transform:none}}@keyframes nB{from{opacity:0;transform:translateY(-14px) scale(.96)}to{opacity:1;transform:none}}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .pm{transform:rotate(45deg)}
+@media (max-width:860px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.navlinks{display:none!important}.hero-h{font-size:44px!important}.actpill{font-size:34px}.sec-h{font-size:44px!important}}
+
+@keyframes rvUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.rv,section:not(#top) h2,section:not(#top) h3.h,section:not(#top)>div>div>p,section:not(#top) .k{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+.tnote{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);border:1px solid rgba(255,255,255,.85);border-radius:16px;padding:9px 14px 9px 9px;box-shadow:0 12px 26px -14px rgba(21,31,13,.45);font-size:12px;color:#233318;align-self:flex-start}
+.tnote b{display:block;white-space:nowrap;font-family:Urbanist,sans-serif;font-weight:800;font-size:14px;color:#0C0C0C}
+.dd .ddbtn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 12px 0 8px;border-radius:999px;background:#fff;border:0;cursor:pointer;font-family:Inter,sans-serif;color:#0C0C0C;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:box-shadow .2s}.dd .ddbtn:hover,.dd .ddbtn[aria-expanded="true"]{box-shadow:0 0 0 2px #0C0C0C}.ddlist{position:absolute;left:0;top:50px;z-index:30;width:250px;background:#fff;border-radius:20px;padding:8px;box-shadow:0 18px 50px -12px rgba(12,12,12,.28),0 0 0 1px rgba(12,12,12,.05);flex-direction:column;gap:2px;animation:ddIn .18s cubic-bezier(.2,.8,.2,1)}@keyframes ddIn{from{opacity:0;transform:translateY(-6px) scale(.97)}to{opacity:1;transform:none}}.ddopt{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;border-radius:14px;padding:10px;cursor:pointer;font-family:Inter,sans-serif;color:#0C0C0C;text-align:left}.ddopt:hover{background:#F6F6F5}.ddopt[aria-selected="true"]{background:#F3FBEC}
+.tav{width:34px;height:34px;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:15px;flex:none}
+@keyframes tnote{0%{opacity:0;transform:translateY(-14px) scale(.95)}12%,82%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-8px) scale(.97)}}
+.glass{background:rgba(255,255,255,.13);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid rgba(255,255,255,.24)}
+.gpill{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.14)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+.spane img{height:100%!important;object-fit:cover!important}
+.sico path,.sico rect{stroke-dasharray:1 1}
+.dots i{transition:width .3s,background .3s}
+</style>
+
+<div ref="{{rootRef}}" style="font-family:Inter,sans-serif;color:#0C0C0C;background:#fff;min-height:100vh;display:flex;flex-direction:column">
+
+<header style="position:sticky;top:0;z-index:5;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid #EEECEA">
+<nav class="wrap" style="display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px" aria-label="Main navigation">
+<a href="#top" style="display:inline-flex;align-items:center;min-height:44px"><img src="../assets/logo.svg" alt="Cashless Africa" style="height:28px;width:auto;display:block"></a>
+<div class="navlinks" style="display:flex;gap:32px;font-size:15px;font-weight:500">
+<a href="#carte" style="text-decoration:none">Virtual card</a>
+<a href="#transfert" style="text-decoration:none">Transfers</a>
+<a href="#services" style="text-decoration:none">Services</a>
+<a href="#astuces" style="text-decoration:none">Cash tips</a>
+</div>
+<div style="display:flex;align-items:center;gap:16px">
+<details class="lang" style="position:relative"><summary aria-label="Choose language" style="list-style:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border-radius:999px;border:1px solid #E4E2DF;font-size:14px;font-weight:600;cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>EN<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary><div style="position:absolute;right:0;top:46px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.12);padding:6px;min-width:150px;display:flex;flex-direction:column;z-index:20"><a href="../" lang="fr" hreflang="fr" style="padding:10px 12px;border-radius:10px;font-size:14px;text-decoration:none;color:#0C0C0C">Français</a><a href="./" lang="en" aria-current="true" style="display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#F4F3F1;font-size:14px;font-weight:600;text-decoration:none;color:#0C0C0C">English <span>✓</span></a></div></details>
+<a href="#telecharger" style="background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;text-decoration:none">Get the app</a>
+</div>
+</nav>
+</header>
+
+<section id="top" class="hero3">
+<div class="h3net" aria-hidden="true">
+<svg class="h3paths" viewBox="0 0 1440 640" preserveAspectRatio="none" fill="none"><path d="M130 190 C 30 270, 30 340, 160 410"/><path d="M1290 240 C 1400 310, 1400 380, 1260 440"/><path d="M240 412 C 480 530, 960 530, 1180 444"/></svg>
+<ul style="margin:0;padding:0;list-style:none">
+<li class="h3chip" style="left:64px;top:150px;animation-delay:0s"><svg width="26" height="26" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.06)"><clipPath id="h3c-ng"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3c-ng)"><rect width="22" height="22" fill="#fff"/><rect width="7.33" height="22" fill="#008751"/><rect x="14.67" width="7.33" height="22" fill="#008751"/></g></svg><span>Nigeria</span><em>NGN</em></li>
+<li class="h3chip" style="left:100px;top:390px;animation-delay:.8s"><svg width="26" height="26" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.06)"><clipPath id="h3c-bj"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3c-bj)"><rect width="22" height="11" fill="#FCD116"/><rect y="11" width="22" height="11" fill="#E8112D"/><rect width="8.8" height="22" fill="#008751"/></g></svg><span>Benin</span><em>XOF</em></li>
+<li class="h3chip" style="right:80px;top:200px;animation-delay:1.6s"><svg width="26" height="26" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.06)"><clipPath id="h3c-sn"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3c-sn)"><rect width="7.33" height="22" fill="#00853F"/><rect x="7.33" width="7.34" height="22" fill="#FDEF42"/><rect x="14.67" width="7.33" height="22" fill="#E31B23"/><path d="M11 8.2l.8 2.3h2.4l-1.9 1.4.7 2.3-2-1.4-2 1.4.7-2.3-1.9-1.4h2.4z" fill="#00853F"/></g></svg><span>Senegal</span><em>XOF</em></li>
+<li class="h3chip" style="right:100px;top:420px;animation-delay:2.4s"><svg width="26" height="26" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.06)"><clipPath id="h3c-ci"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3c-ci)"><rect width="7.33" height="22" fill="#F77F00"/><rect x="7.33" width="7.34" height="22" fill="#fff"/><rect x="14.67" width="7.33" height="22" fill="#009E60"/></g></svg><span>Côte d’Ivoire</span><em>XOF</em></li>
+<li class="h3chip h3more" style="animation-delay:3.2s"><span style="display:flex;padding-left:7px"><svg width="22" height="22" viewBox="0 0 22 22" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 2px #fff;margin-left:-7px"><clipPath id="h3m-tg"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3m-tg)"><rect width="22" height="22" fill="#006A4E"/><rect y="4.4" width="22" height="4.4" fill="#FFCE00"/><rect y="13.2" width="22" height="4.4" fill="#FFCE00"/><rect width="13.2" height="13.2" fill="#D21034"/><path d="M6.6 2.4l1 2.8h3l-2.4 1.8.9 2.9-2.5-1.7-2.5 1.7.9-2.9L2.6 5.2h3z" fill="#fff"/></g></svg><svg width="22" height="22" viewBox="0 0 22 22" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 2px #fff;margin-left:-7px"><clipPath id="h3m-ne"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3m-ne)"><rect width="22" height="7.33" fill="#E05206"/><rect y="7.33" width="22" height="7.34" fill="#fff"/><rect y="14.67" width="22" height="7.33" fill="#0DB02B"/><circle cx="11" cy="11" r="2.6" fill="#E05206"/></g></svg><svg width="22" height="22" viewBox="0 0 22 22" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 2px #fff;margin-left:-7px"><clipPath id="h3m-cd"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#h3m-cd)"><rect width="22" height="22" fill="#007FFF"/><polygon points="0,17 17,0 22,0 22,5 5,22 0,22" fill="#F7D618"/><polygon points="0,19.5 19.5,0 22,0 22,2.5 2.5,22 0,22" fill="#CE1021"/></g></svg></span><span>+ 3 countries</span></li>
+</ul>
+</div>
+<div class="wrap" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding:96px 32px 72px">
+<h1 class="h3t">Pay, send, receive,<br><span class="h3mark">convert without borders.</span><span class="sr"> Cashless, the app to pay online with a Visa or Mastercard virtual card, send and receive money across Africa and change your CFA francs into naira.</span></h1>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#4A4A4A;max-width:760px">Open a euro or dollar account, send or receive money in Nigeria and beyond, and pay online with your Visa or Mastercard virtual card.<br><strong style="color:#0C0C0C;font-weight:600">One app, topped up with Mobile Money or a bank card.</strong></p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:12px">
+<a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="../assets/appstore-en.png" alt="Download Cashless Africa on the App Store" style="height:44px;width:auto;display:block"></a>
+<a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play" style="height:44px;width:auto;display:block"></a>
+</div>
+<figure class="h3video">
+<video ref="{{vidRef}}" src="../assets/villes.mp4" poster="../assets/villes-poster.jpg" muted="" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%"></video>
+<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,12,.78) 0%,rgba(12,12,12,.25) 38%,rgba(12,12,12,0) 60%)"></div>
+<figcaption style="position:absolute;left:40px;right:40px;bottom:32px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;color:#fff;text-align:left">
+<div style="display:flex;flex-direction:column;gap:8px"><span class="k" style="color:#C1FF99">Convert · Pay</span>
+<h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:34px;line-height:1.08;letter-spacing:-.02em;max-width:560px">Wherever you are, pay like a local.</h2></div>
+<p style="margin:0;font-size:16px;line-height:1.5;max-width:360px;color:#E6E6E6">Convert, then pay in the local currency: restaurants, supermarkets, taxis and more.</p>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section aria-label="Availability" style="border-top:1px solid #EEECEA;border-bottom:1px solid #EEECEA;padding:28px 0">
+<div class="wrap grid3" style="gap:40px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px"><span class="k" style="color:#555">Top up with</span>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<img src="../assets/mtn.png" alt="MTN Mobile Money" style="width:36px;height:36px;border-radius:8px;object-fit:cover;display:block">
+<img src="../assets/moov.png" alt="Moov Money" style="width:36px;height:36px;object-fit:contain;display:block">
+<img src="../assets/celtiis.png" alt="Celtiis" style="width:36px;height:36px;border-radius:8px;object-fit:cover;display:block">
+<img src="../assets/wave.png" alt="Wave" style="width:36px;height:36px;border-radius:8px;object-fit:cover;display:block">
+<span style="display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px 0 10px;border-radius:8px;border:1px solid #E4E2DF;background:#fff;box-sizing:border-box;font-size:13px;font-weight:600;color:#0C0C0C;white-space:nowrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"></rect><path d="M2.5 10h19"></path><path d="M6.5 15h4"></path></svg>Bank card</span>
+</div></div>
+<div style="display:flex;flex-direction:column;gap:16px"><span class="k" style="color:#555">Send and receive in these countries</span>
+<ul style="display:flex;gap:10px;flex-wrap:wrap;margin:0;padding:0;list-style:none"><li title="Benin" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-bj"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-bj)"><rect x="0" y="0" width="22" height="11" fill="#FCD116"></rect><rect x="0" y="11" width="22" height="11" fill="#E8112D"></rect><rect x="0" y="0" width="8.8" height="22" fill="#008751"></rect></g></svg><span class="sr">Benin</span></li><li title="Nigeria" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-ng"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-ng)"><rect x="0" y="0" width="22" height="22" fill="#FFFFFF"></rect><rect x="0" y="0" width="7.33" height="22" fill="#008751"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#008751"></rect></g></svg><span class="sr">Nigeria</span></li><li title="Togo" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-tg"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-tg)"><rect x="0" y="0.0" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="4.4" width="22" height="4.4" fill="#FFCE00"></rect><rect x="0" y="8.8" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="13.200000000000001" width="22" height="4.4" fill="#FFCE00"></rect><rect x="0" y="17.6" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="0" width="13.2" height="13.2" fill="#D21034"></rect><polygon points="6.60,2.40 7.59,5.24 10.59,5.30 8.20,7.12 9.07,10.00 6.60,8.28 4.13,10.00 5.00,7.12 2.61,5.30 5.61,5.24" fill="#FFFFFF"></polygon></g></svg><span class="sr">Togo</span></li><li title="Côte d'Ivoire" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-ci"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-ci)"><rect x="0" y="0" width="7.33" height="22" fill="#F77F00"></rect><rect x="7.33" y="0" width="7.34" height="22" fill="#FFFFFF"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#009E60"></rect></g></svg><span class="sr">Côte d'Ivoire</span></li><li title="Senegal" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-sn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-sn)"><rect x="0" y="0" width="7.33" height="22" fill="#00853F"></rect><rect x="7.33" y="0" width="7.34" height="22" fill="#FDEF42"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#E31B23"></rect><polygon points="11.00,7.40 11.85,9.84 14.42,9.89 12.37,11.44 13.12,13.91 11.00,12.44 8.88,13.91 9.63,11.44 7.58,9.89 10.15,9.84" fill="#00853F"></polygon></g></svg><span class="sr">Senegal</span></li><li title="Niger" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-ne"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-ne)"><rect x="0" y="0" width="22" height="7.33" fill="#E05206"></rect><rect x="0" y="7.33" width="22" height="7.34" fill="#FFFFFF"></rect><rect x="0" y="14.67" width="22" height="7.33" fill="#0DB02B"></rect><circle cx="11" cy="11" r="2.6" fill="#E05206"></circle></g></svg><span class="sr">Niger</span></li><li title="DR Congo" style="display:flex"><svg width="36" height="36" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="fl-cd"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#fl-cd)"><rect x="0" y="0" width="22" height="22" fill="#007FFF"></rect><polygon points="0,17 17,0 22,0 22,5 5,22 0,22" fill="#F7D618"></polygon><polygon points="0,19.5 19.5,0 22,0 22,2.5 2.5,22 0,22" fill="#CE1021"></polygon><polygon points="5.50,1.90 6.35,4.34 8.92,4.39 6.87,5.94 7.62,8.41 5.50,6.94 3.38,8.41 4.13,5.94 2.08,4.39 4.65,4.34" fill="#F7D618"></polygon></g></svg><span class="sr">DR Congo</span></li></ul></div>
+<div style="display:flex;flex-direction:column;gap:16px"><span class="k" style="color:#555">Currencies</span>
+<div style="display:flex;gap:8px;flex-wrap:wrap;font-family:Urbanist,sans-serif;font-weight:700;font-size:15px">
+<span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:7px 14px">XOF</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:7px 14px">NGN</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:7px 14px">USD</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:7px 14px">EUR</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:7px 14px">TZS</span>
+</div></div>
+</div>
+</section>
+
+
+
+<section id="usages" style="padding:64px 0;background:#F7F7F5">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px"><span class="k">Who it’s for</span><h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:#0C0C0C;font-size:36px;max-width:760px">Merchant, freelancer or traveller: Cashless fits your life.</h2></div>
+<ul class="rv" style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px"><li style="background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Families</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Support your loved ones wherever they are: send them money in seconds with their Cashtag.</p></li><li style="background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"></path><path d="M5 9v11h14V9"></path><path d="M10 20v-5h4v5"></path><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Merchants</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Pay your suppliers in Nigeria by changing your CFA francs into naira, right in the app.</p></li><li style="background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"></rect><path d="M2 20h20"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Freelancers</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Get paid by your international clients into your dollar or euro account.</p></li><li style="background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5L12 19V5L6.5 9.5H4a1 1 0 0 0-1 1z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18.5 6.5a8 8 0 0 1 0 11"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Ads and e-commerce</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Pay for your Meta and Google Ads campaigns and online shopping with your virtual card.</p></li><li style="background:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2L16 11l3.5-3.5c1.2-1.2 1.4-2.8.5-3.5-.7-.9-2.3-.7-3.5.5L13 8 4.8 6.2l-1.3 1.3L10 11l-3 3H4l-1 1 3 2 2 3 1-1v-3l3-3 3.5 6.5z"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Travellers</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Stay connected abroad with a data eSIM, bought and installed from the app.</p></li></ul>
+</div>
+</section>
+
+<section id="transfert" style="background:#EEECEA;padding:80px 0 36px">
+<div class="wrap">
+<div style="display:flex;flex-direction:column;gap:24px">
+<span class="k" style="margin-bottom:4px">Transfers</span>
+<h2 class="h sec-h" style="font-size:64px">Send and receive money across Africa.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#3D3D3D;max-width:520px">Whether it’s for family, a client or a supplier, send money to a Mobile Money wallet, to another covered country or to another Cashless user, all from one app.</p>
+<ul class="bento rv" style="margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1.3fr 1fr;gap:16px">
+<li style="grid-row:span 2;background:#0C0C0C;color:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;position:relative;overflow:hidden">
+<span aria-hidden="true" style="position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(193,255,153,.28),rgba(193,255,153,0) 70%)"></span>
+<div style="display:flex;flex-wrap:wrap;gap:8px;position:relative;max-width:460px"><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-bj"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-bj)"><rect x="0" y="0" width="22" height="11" fill="#FCD116"></rect><rect x="0" y="11" width="22" height="11" fill="#E8112D"></rect><rect x="0" y="0" width="8.8" height="22" fill="#008751"></rect></g></svg>Benin</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-tg"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-tg)"><rect x="0" y="0.0" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="4.4" width="22" height="4.4" fill="#FFCE00"></rect><rect x="0" y="8.8" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="13.200000000000001" width="22" height="4.4" fill="#FFCE00"></rect><rect x="0" y="17.6" width="22" height="4.4" fill="#006A4E"></rect><rect x="0" y="0" width="13.2" height="13.2" fill="#D21034"></rect><polygon points="6.60,2.40 7.59,5.24 10.59,5.30 8.20,7.12 9.07,10.00 6.60,8.28 4.13,10.00 5.00,7.12 2.61,5.30 5.61,5.24" fill="#FFFFFF"></polygon></g></svg>Togo</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-ci"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-ci)"><rect x="0" y="0" width="7.33" height="22" fill="#F77F00"></rect><rect x="7.33" y="0" width="7.34" height="22" fill="#FFFFFF"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#009E60"></rect></g></svg>Côte d’Ivoire</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-sn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-sn)"><rect x="0" y="0" width="7.33" height="22" fill="#00853F"></rect><rect x="7.33" y="0" width="7.34" height="22" fill="#FDEF42"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#E31B23"></rect><polygon points="11.00,7.40 11.85,9.84 14.42,9.89 12.37,11.44 13.12,13.91 11.00,12.44 8.88,13.91 9.63,11.44 7.58,9.89 10.15,9.84" fill="#00853F"></polygon></g></svg>Senegal</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-ne"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-ne)"><rect x="0" y="0" width="22" height="7.33" fill="#E05206"></rect><rect x="0" y="7.33" width="22" height="7.34" fill="#FFFFFF"></rect><rect x="0" y="14.67" width="22" height="7.33" fill="#0DB02B"></rect><circle cx="11" cy="11" r="2.6" fill="#E05206"></circle></g></svg>Niger</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-cd"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-cd)"><rect x="0" y="0" width="22" height="22" fill="#007FFF"></rect><polygon points="0,17 17,0 22,0 22,5 5,22 0,22" fill="#F7D618"></polygon><polygon points="0,19.5 19.5,0 22,0 22,2.5 2.5,22 0,22" fill="#CE1021"></polygon><polygon points="5.50,1.90 6.35,4.34 8.92,4.39 6.87,5.94 7.62,8.41 5.50,6.94 3.38,8.41 4.13,5.94 2.08,4.39 4.65,4.34" fill="#F7D618"></polygon></g></svg>DR Congo</span><span class="gpill" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #2E2E2E;border-radius:999px;padding:6px 14px 6px 6px;font-size:14px;color:#fff"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="tf-ng"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#tf-ng)"><rect x="0" y="0" width="22" height="22" fill="#FFFFFF"></rect><rect x="0" y="0" width="7.33" height="22" fill="#008751"></rect><rect x="14.67" y="0" width="7.33" height="22" fill="#008751"></rect></g></svg>Nigeria</span></div>
+<div style="display:flex;flex-direction:column;gap:12px;position:relative"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:36px;line-height:1.1">Send and receive<br>in covered countries</span><span style="font-size:16px;color:#C9C9C9;line-height:1.6;max-width:440px">Send and receive money between these countries, right from your Cashless account.</span></div>
+</li>
+<li style="background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:16px">
+
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:22px">To Mobile Money</span><span style="font-size:15px;color:#555;line-height:1.55">In Benin, Côte d’Ivoire and the other covered countries.</span></div>
+</li>
+<li style="background:#C1FF99;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<div class="tnote" aria-hidden="true"><span class="tav">K</span><span><b>$kofi sent you 5,000 F</b>Just now · 0 F fees</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;color:#0C0C0C">Between Cashless users</span><span style="font-size:15px;color:#233318;line-height:1.55">Free and instant, with your contact’s Cashtag.</span></div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="convertisseur" style="background:#EEECEA;padding:48px 0 80px">
+<div class="wrap grid2">
+<div style="display:flex;flex-direction:column;gap:22px">
+<span class="k" style="display:inline-flex;align-self:flex-start;background:#C1FF99;color:#151F0D;padding:6px 12px;border-radius:999px">Exclusive</span>
+<h3 class="h" style="margin:0;font-size:44px;line-height:1.05">And for Nigeria, change your CFA francs into naira from home.</h3>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#3D3D3D;max-width:480px">Convert your money from CFA francs to naira, or from naira to CFA francs, right in the app, then send it to anyone (family, a supplier, an account) or keep it in your wallet.</p>
+<ul style="margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px">
+<li style="display:flex;gap:10px;align-items:center"><span style="width:22px;height:22px;border-radius:50%;background:#C1FF99;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800">✓</span>Rate shown before every exchange</li>
+<li style="display:flex;gap:10px;align-items:center"><span style="width:22px;height:22px;border-radius:50%;background:#C1FF99;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800">✓</span>Both ways: FCFA <svg class="xic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-label="to and from" role="img" style="display:inline-block;vertical-align:-2px;margin:0 2px"><path d="M7 4L3 8l4 4"></path><path d="M3 8h14"></path><path d="M17 20l4-4-4-4"></path><path d="M21 16H7"></path></svg> naira</li>
+</ul>
+</div>
+<div class="rv" style="background:#fff;border-radius:32px;padding:28px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 70px rgba(12,12,12,.08);display:flex;flex-direction:column;gap:10px;max-width:500px;width:100%;justify-self:end;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px 8px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:20px">Currency converter</span><span style="font-size:12px;font-weight:600;color:#1E7A2E;background:#E9FBDD;padding:5px 10px;border-radius:999px">Live rate</span></div>
+<div style="background:#F6F6F5;border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+<label for="send" style="font-size:13px;color:#6B6B6B">You send</label>
+<div style="display:flex;align-items:center;gap:12px">
+<div class="dd" style="position:relative;flex:none"><button type="button" class="ddbtn" aria-haspopup="listbox" aria-expanded="{{ddFromOpen}}" aria-label="From currency: {{fromLbl}}" onClick="{{onDdFrom}}"><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{fromIsX}}"><clipPath id="sl-fromx"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-fromx)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{fromIsN}};border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="sl-fromn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-fromn)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="font-size:14px;font-weight:700">{{fromLbl}}</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition:transform .25s;transform:rotate({{ddFromRot}})"><path d="M6 9l6 6 6-6"></path></svg></button><div class="ddlist" role="listbox" aria-label="From currency" style="display:{{ddFromDisp}}"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A8A8A;padding:6px 10px 4px">Choose a currency</span><button type="button" role="option" class="ddopt" aria-selected="{{fromIsXSel}}" onClick="{{pickFromX}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block"><clipPath id="dd-fromx"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-fromx)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">FCFA</b><span style="font-size:12px;color:#6B6B6B">CFA franc · XOF</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{fromChkX}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button><button type="button" role="option" class="ddopt" aria-selected="{{fromIsNSel}}" onClick="{{pickFromN}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="dd-fromn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-fromn)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">Naira</b><span style="font-size:12px;color:#6B6B6B">Nigerian naira · NGN</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{fromChkN}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button></div></div>
+<input id="send" type="number" min="0" value="{{amount}}" onInput="{{onAmount}}" style="flex:1;min-width:0;width:100%;text-align:right;border:0;outline:none;background:transparent;font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;color:#0C0C0C">
+</div>
+</div>
+<div style="position:relative;height:0;display:flex;justify-content:center;z-index:1"><button type="button" onClick="{{onSwap}}" aria-label="Swap conversion direction" style="cursor:pointer;padding:0;position:absolute;top:-23px;width:46px;height:46px;border-radius:14px;background:#0C0C0C;border:4px solid #fff;box-sizing:border-box;display:flex;align-items:center;justify-content:center;transform:rotate({{swapRot}});transition:transform .5s cubic-bezier(.2,.8,.2,1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v16M8 20l-4-4M8 20l4-4M16 20V4M16 4l-4 4M16 4l4 4"></path></svg></button></div>
+<div style="background:#F6F6F5;border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;color:#6B6B6B">You receive</span>
+<div style="display:flex;align-items:center;gap:12px"><div class="dd" style="position:relative;flex:none"><button type="button" class="ddbtn" aria-haspopup="listbox" aria-expanded="{{ddToOpen}}" aria-label="To currency: {{toLbl}}" onClick="{{onDdTo}}"><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{toIsX}}"><clipPath id="sl-tox"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-tox)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{toIsN}};border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="sl-ton"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-ton)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="font-size:14px;font-weight:700">{{toLbl}}</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition:transform .25s;transform:rotate({{ddToRot}})"><path d="M6 9l6 6 6-6"></path></svg></button><div class="ddlist" role="listbox" aria-label="To currency" style="display:{{ddToDisp}}"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A8A8A;padding:6px 10px 4px">Choose a currency</span><button type="button" role="option" class="ddopt" aria-selected="{{toIsXSel}}" onClick="{{pickToX}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block"><clipPath id="dd-tox"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-tox)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">FCFA</b><span style="font-size:12px;color:#6B6B6B">CFA franc · XOF</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{toChkX}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button><button type="button" role="option" class="ddopt" aria-selected="{{toIsNSel}}" onClick="{{pickToN}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="dd-ton"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-ton)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">Naira</b><span style="font-size:12px;color:#6B6B6B">Nigerian naira · NGN</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{toChkN}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button></div></div><div style="display:flex;align-items:baseline;justify-content:flex-end;gap:8px;flex:1;min-width:0"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;overflow-wrap:anywhere;text-align:right">{{received}}</span><span style="font-weight:700;font-size:16px">{{cur}}</span></div></div>
+</div>
+<div style="border:1px solid #EEECEA;border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:8px;margin-top:4px">
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span style="color:#6B6B6B">Exchange rate</span><span style="font-weight:600">{{rateLine}}</span></div>
+</div>
+<a href="#telecharger" style="display:flex;justify-content:center;align-items:center;gap:10px;height:58px;border-radius:999px;background:#0C0C0C;color:#fff;text-decoration:none;font-family:Urbanist,sans-serif;font-weight:700;font-size:17px;margin-top:6px">Convert in the app <span aria-hidden="true" style="color:#C1FF99">→</span></a>
+<span style="font-size:12px;color:#6B6B6B;text-align:center">Indicative amounts. The exact rate is shown in the app before every exchange.</span>
+</div>
+</div>
+</section>
+
+<section id="carte" style="padding:72px 0;overflow:hidden">
+<div class="wrap grid2">
+<div class="fanwrap" ref="{{fanRef}}" onMouseMove="{{onFanMove}}" onMouseLeave="{{onFanLeave}}" style="position:relative;height:470px">
+<div aria-hidden="true" style="position:absolute;left:50%;top:48%;width:540px;height:540px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(193,255,153,.55) 0%,rgba(193,255,153,0) 66%)"></div>
+<div class="fanstage">
+<span class="fan" style="--r:-48deg;--i:0"><img src="../assets/card-grey.webp" alt="Grey Cashless virtual card"></span>
+<span class="fan" style="--r:-29deg;--i:1"><img src="../assets/card-purple.webp" alt="Purple Cashless virtual card"></span>
+<span class="fan" style="--r:-10deg;--i:2"><img src="../assets/card-blue.webp" alt="Blue Cashless virtual card"></span>
+<span class="fan" style="--r:10deg;--i:3"><img src="../assets/card-black.webp" alt="Black Cashless virtual card"></span>
+<span class="fan" style="--r:29deg;--i:4"><img src="../assets/card-pink.webp" alt="Pink Cashless virtual card"></span>
+<span class="fan" style="--r:48deg;--i:5"><img src="../assets/card-green.webp" alt="Green Cashless virtual card"><span class="glare" aria-hidden="true"></span></span>
+</div>
+<div style="position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;gap:8px;white-space:nowrap">
+<span style="background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;box-shadow:0 8px 20px -10px rgba(12,12,12,.25)">6 colours to choose from</span>
+<span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600">Visa or Mastercard</span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<span class="k">Virtual cards</span>
+<h2 class="h sec-h" style="font-size:64px">Pay online, anywhere in the world.</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#3D3D3D">Create your card in a few taps in the app, no bank needed. Pick its colour, give it a name, top it up with Mobile Money, and pay on Alibaba, AliExpress, Amazon and most international websites.</p>
+<div class="grid3" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<div style="background:#F9F9F9;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px"><span class="k" style="align-self:flex-start;font-size:10px;background:#0C0C0C;color:#fff;padding:4px 9px;border-radius:999px">Visa</span><div style="font-weight:600">Ads and online shopping</div><div style="font-size:14px;color:#555;line-height:1.5">Meta Ads, TikTok Ads, Amazon and all online stores.</div></div>
+<div style="background:#F9F9F9;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px"><span class="k" style="align-self:flex-start;font-size:10px;background:#C1FF99;color:#151F0D;padding:4px 9px;border-radius:999px">Mastercard</span><div style="font-weight:600">Google Ads and mobile payments</div><div style="font-size:14px;color:#555;line-height:1.5">Google Ads, and in-store payments with Apple Pay and Google Pay.</div></div>
+<div style="background:#F9F9F9;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px"><div style="font-weight:600">No maintenance fees</div><div style="font-size:14px;color:#555;line-height:1.5">No monthly or yearly subscription after creation.</div></div>
+<div style="background:#F9F9F9;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px"><div style="font-weight:600">Several cards, one account</div><div style="font-size:14px;color:#555;line-height:1.5">Create as many cards as you need and manage them all from the app.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:#0C0C0C;color:#fff;padding:72px 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:720px"><span class="k" style="color:#C1FF99">Get started</span><h2 class="h sec-h" style="font-size:64px">Ready in three steps.</h2></div>
+<div class="grid3 rv">
+<div style="border:1px solid #2A2A2A;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;overflow:hidden"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:56px;color:#C1FF99;line-height:1">01</span><div style="font-size:20px;font-weight:600">Download the app</div><div style="color:#BDBDBD;line-height:1.55">Free on the App Store and Google Play.</div><div class="spane" style="margin:10px -2px -34px;height:230px;border:7px solid #2A2A2A;border-bottom:0;border-radius:30px 30px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step1.webp" alt="Cashless app home screen" loading="lazy" style="width:100%;height:auto;display:block"></div></div>
+<div style="border:1px solid #2A2A2A;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;overflow:hidden"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:56px;color:#C1FF99;line-height:1">02</span><div style="font-size:20px;font-weight:600">Create and verify your account</div><div style="color:#BDBDBD;line-height:1.55">A simple identity check, right in the app.</div><div class="spane" style="margin:10px -2px -34px;height:230px;border:7px solid #2A2A2A;border-bottom:0;border-radius:30px 30px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step2.webp" alt="Account verification screen in the Cashless app" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block"></div></div>
+<div style="border:1px solid #2A2A2A;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;overflow:hidden"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:56px;color:#C1FF99;line-height:1">03</span><div style="font-size:20px;font-weight:600">Top up and you’re set</div><div style="color:#BDBDBD;line-height:1.55">Top up with Mobile Money or a bank card, then pay, send and receive money.</div><div class="spane" style="margin:10px -2px -34px;height:230px;border:7px solid #2A2A2A;border-bottom:0;border-radius:30px 30px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step3.webp" alt="Account top-up screen in the Cashless app" loading="lazy" style="width:100%;height:auto;display:block"></div></div>
+</div>
+</div>
+</section>
+
+<section aria-label="Security" ref="{{secRef}}" class="{{secCls}}" style="padding:72px 0;background:#C1FF99">
+<div class="wrap grid2" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:20px"><span class="k" style="color:#0C0C0C">Security</span><h2 class="h sec-h" style="font-size:56px">Your money, protected.</h2><p style="margin:0;font-size:18px;line-height:1.6;color:#1F2A17">Cashless e-money is issued by ID MONEY SA. Every transaction is protected.</p></div>
+<div class="grid3 rv" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<div style="background:#fff;border-radius:20px;padding:24px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:16px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path><rect pathLength="1" x="9" y="11" width="6" height="5" rx="1"></rect><path pathLength="1" d="M10 11V9.5a2 2 0 0 1 4 0V11"></path></svg></span><div style="font-weight:600;font-size:17px">Protected data</div><div style="font-size:14px;color:#4A4A4A;margin-top:6px;line-height:1.5">Your information and payments are protected.</div></div>
+<div style="background:#fff;border-radius:20px;padding:24px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:16px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path pathLength="1" d="M9.5 12l2 2 3.5-4"></path><path pathLength="1" d="M11 18.5h2"></path></svg></span><div style="font-weight:600;font-size:17px">Two-factor authentication</div><div style="font-size:14px;color:#4A4A4A;margin-top:6px;line-height:1.5">You confirm every sign-in.</div></div>
+<div style="background:#fff;border-radius:20px;padding:24px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:16px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M3.5 12a8.5 8.5 0 1 0 2.5-6"></path><path pathLength="1" d="M3 4v4h4"></path><path pathLength="1" d="M12 8v4l3 2"></path></svg></span><div style="font-weight:600;font-size:17px">Your full history</div><div style="font-size:14px;color:#4A4A4A;margin-top:6px;line-height:1.5">Find every transaction in the app, at any time.</div></div>
+<div style="background:#fff;border-radius:20px;padding:24px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:16px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="3" y="6" width="18" height="13" rx="3"></rect><path pathLength="1" d="M3 10h18"></path><path pathLength="1" d="M16 14.5h2"></path><path pathLength="1" d="M7 3.5h10"></path></svg></span><div style="font-weight:600;font-size:17px">MTN, Moov and Wave</div><div style="font-size:14px;color:#4A4A4A;margin-top:6px;line-height:1.5">The providers you already use.</div></div>
+</div>
+</div>
+</section>
+
+<section id="services" style="background:#EEECEA;padding:72px 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:44px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap"><div style="display:flex;flex-direction:column;gap:14px"><span class="k">Also in the app</span><h2 class="h sec-h" style="font-size:56px">And much more, in the same app.</h2></div><p style="margin:0;max-width:380px;color:#555;line-height:1.6">Airtime, data, bills, eSIM: pay for your everyday purchases with Cashless too.</p></div>
+<div class="rv" style="display:grid;grid-template-columns:1.2fr 1fr;gap:16px">
+<article style="grid-row:span 2;min-height:360px;background:linear-gradient(180deg,rgba(12,12,12,.35) 0%,rgba(12,12,12,.55) 45%,rgba(12,12,12,.94) 100%),url(../assets/esim.webp) 30% 62%/cover #0C0C0C;color:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;position:relative;overflow:hidden">
+<div style="display:flex;justify-content:space-between;align-items:center;position:relative"><span style="width:56px;height:56px;border-radius:16px;background:#C1FF99;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></span><span class="k" style="font-size:11px;background:rgba(12,12,12,.55);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;color:#C1FF99;backdrop-filter:blur(6px)">Travel</span></div>
+<div style="display:flex;flex-direction:column;gap:12px;position:relative"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:34px;line-height:1.1">Travel eSIM</h3><p style="margin:0;color:#C9C9C9;line-height:1.6;font-size:16px">Stay connected abroad with a data eSIM, bought and installed from the app. Your usual number stays on your SIM.</p></div>
+</article>
+<article style="background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px"><span style="width:48px;height:48px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M10 6h4M12 17v.01"></path><path d="M9 11.5a4 4 0 0 1 6 0"></path></svg></span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;line-height:1.2">Airtime and data</h3><p style="margin:0;color:#555;line-height:1.55;font-size:15px">Top up airtime or a data bundle in seconds, for yourself or a loved one, straight from your Cashless balance.</p></div></article>
+<article style="background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px"><span style="width:48px;height:48px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"></path><path d="M9 7h6M9 11h6M9 15h3"></path></svg></span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;line-height:1.2">Bills</h3><p style="margin:0;color:#555;line-height:1.55;font-size:15px">Pay your everyday bills from your phone in a few taps, with no queues and no travel.</p></div></article>
+</div>
+</div>
+</section>
+
+<section style="padding:72px 0">
+<div class="wrap grid2" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px"><span class="k">FAQ</span><h2 class="h sec-h" style="font-size:56px">Your questions, answered.</h2></div>
+<div style="display:flex;flex-direction:column">
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">How much does Cashless cost?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">The app is free. The virtual card costs 3,000 FCFA to create, with a minimum balance of $5. Opening the Naira wallet costs 2,000 FCFA. Transfers between Cashless users are free.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">How do I send money to Nigeria?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Deposit your CFA francs via Mobile Money, tap “Exchange” to convert them into naira, then open your Naira wallet and choose “Transfer”. Enter the recipient’s bank and account number, then confirm.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">Visa or Mastercard: which card should I choose?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">The <b>Visa</b> card is recommended for Meta Ads, TikTok Ads, Amazon and shopping on online stores. The <b>Mastercard</b> card is recommended for Google Ads and in-store payments with Apple Pay and Google Pay. Both work on Alibaba, AliExpress and most international websites.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">How much does the virtual card cost?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Creating it costs 3,000 FCFA, once. When you create it, you top up at least $5, credited to your card. Each payment then costs 1 to 2% of its amount. There are no maintenance fees, monthly or yearly.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">How do I create my card?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">In the app, open the Cards tab and tap “Create a card”. Choose Visa or Mastercard, name your card, pick one of 6 colours, then pay the creation fee. Your card is in US dollars (USD) and ready to use.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">Can I receive money from abroad?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Yes, in naira, dollars and euros. Each wallet has its own account details: share them with the sender, and the money lands in the wallet for the currency sent. Naira can then be converted into CFA francs.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">How do I top up my account?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">With Mobile Money (MTN, Moov, Wave) or a bank card, right from the app: tap “Deposit”, choose your payment method and confirm.</p></details>
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:20px 0"><summary style="display:flex;justify-content:space-between;font-size:18px;font-weight:600;gap:16px">Is Cashless secure?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Yes. The e-money is issued by ID MONEY SA, data is encrypted and every sign-in uses two-factor authentication.</p></details>
+</div>
+</div>
+</section>
+
+<section id="telecharger" style="padding:0 0 80px">
+<div class="wrap">
+<div class="rv" style="position:relative;background:#C1FF99;border-radius:36px;padding:56px 56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:40px">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:620px"><h2 class="h sec-h" style="font-size:72px;color:#151F0D">Pay everywhere. Send everywhere.</h2><p style="margin:0;font-size:19px;line-height:1.55;color:#151F0D">Download Cashless: your transfers, currencies and virtual card in one app.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+<a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="../assets/appstore-en.png" alt="Download Cashless Africa on the App Store" style="height:58px;width:auto;display:block"></a>
+<a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play" style="height:58px;width:auto;display:block"></a>
+</div></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:10px;position:relative"><img src="../assets/qr.png" alt="QR code to download the Cashless app" style="width:168px;height:168px;background:#fff;border-radius:20px;padding:12px;box-sizing:border-box;display:block"><span style="font-size:13px;color:#151F0D;font-weight:600">Scan with your phone</span></div>
+</div>
+</div>
+</section>
+
+<footer style="background:#0C0C0C;color:#BDBDBD;padding:36px 0 56px;font-size:14px;flex:1">
+<div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+<div class="grid3" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'Titillium Web',sans-serif;font-size:28px;color:#fff">cashless</span><span style="line-height:1.5">The fintech built by Africa, for Africa and its diaspora.</span><span style="font-family:Urbanist,sans-serif;font-weight:800;color:#C1FF99;letter-spacing:.04em">Pay everywhere.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:#fff;font-weight:600">Products</span><a href="#carte" style="color:#BDBDBD;text-decoration:none">Virtual card</a><a href="#transfert" style="color:#BDBDBD;text-decoration:none">Send money to Nigeria</a><a href="#services" style="color:#BDBDBD;text-decoration:none">Services</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:#fff;font-weight:600">Company</span><a href="#apropos" style="color:#BDBDBD;text-decoration:none">About</a><a href="#carrieres" style="color:#BDBDBD;text-decoration:none">Careers</a><a href="#astuces" style="color:#BDBDBD;text-decoration:none">Cash tips</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:#fff;font-weight:600">Follow us</span><a href="https://www.instagram.com/cashless.africa" style="color:#BDBDBD;text-decoration:none">Instagram</a><a href="https://www.linkedin.com/company/cashlessafrica/" style="color:#BDBDBD;text-decoration:none">LinkedIn</a><a href="https://www.whatsapp.com/channel/0029VbBdccxH5JLraPEqxZ2C" style="color:#BDBDBD;text-decoration:none">WhatsApp channel</a></div>
+</div>
+<svg viewBox="0 0 174.425 35.3953" aria-hidden="true" focusable="false" style="width:100%;height:auto;display:block;margin-top:0" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ftfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"></stop><stop offset=".55" stop-color="#fff" stop-opacity=".08"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><g id="Frame 1321316704"><g id="Vector"><path d="M22.6398 35.1444C20.8572 35.1444 19.3726 34.9458 18.1842 34.5502C16.2367 33.8904 14.8261 32.8754 13.9525 31.5052C13.0772 30.1367 12.6412 28.2127 12.6412 25.7383V19.4025C12.6412 16.1353 13.4997 13.6525 15.2149 11.9524C16.9302 10.2539 19.142 9.40388 21.8487 9.40388C23.9932 9.40388 26.205 9.93243 28.4825 10.9878L27.4927 13.809C25.6108 13.0835 23.9292 12.7199 22.4429 12.7199C20.5627 12.7199 19.0528 13.2569 17.9132 14.3291C16.7753 15.4014 16.2047 16.9938 16.2047 19.1063V26.2837C16.2047 28.2313 16.8393 29.6418 18.1101 30.5155C19.381 31.3908 21.0054 31.8267 22.9866 31.8267C24.5369 31.8267 26.1208 31.6129 27.7385 31.1837L28.5801 34.3516C26.5332 34.8785 24.5537 35.1444 22.6398 35.1444Z" fill="url(#ftfade)"></path><path d="M41.4992 35.1947C38.0351 35.1947 35.2779 34.5517 33.2327 33.264C31.1859 31.9779 30.1641 29.65 30.1641 26.2851V22.1763C30.1641 18.909 31.302 16.7157 33.5795 15.593C34.6685 15.0661 36.0051 14.8002 37.589 14.8002C39.0417 14.8002 40.5095 15.0224 41.9941 15.4684C43.4788 15.9145 44.6991 16.4834 45.6569 17.177C45.6569 13.7784 43.3306 12.0783 38.6781 12.0783L38.9255 9.45411C42.0934 9.45411 44.4281 9.95741 45.9296 10.964C47.4311 11.9706 48.3552 13.1674 48.702 14.5527C49.0487 15.9381 49.2221 17.7206 49.2221 19.8988V34.6493C45.6586 35.0129 43.0832 35.1947 41.4992 35.1947ZM41.846 18.8838C40.4607 18.4377 39.1898 18.2155 38.0351 18.2155C35.1634 18.2155 33.7293 19.6345 33.7293 22.4725V26.3339C33.7293 30.096 36.303 31.9763 41.4521 31.9763C42.4739 31.9763 43.8777 31.8601 45.6603 31.6295V20.392C44.5056 19.8315 43.2347 19.3282 41.8494 18.8821L41.846 18.8838Z" fill="url(#ftfade)"></path><path d="M56.5965 31.0609C57.6855 31.7376 58.9732 32.0759 60.4579 32.0759C61.8112 32.0759 63.0064 31.7544 64.0466 31.1097C65.0852 30.4667 65.6053 29.5005 65.6053 28.2145C65.6053 27.3241 65.3495 26.5817 64.8378 25.9875C64.326 25.3933 63.683 24.9237 62.907 24.577C62.1311 24.2302 61.0672 23.8262 59.7139 23.365C58.0963 22.8045 56.8001 22.3012 55.8272 21.8551C54.8526 21.409 53.9958 20.7576 53.2535 19.8992C52.5112 19.0407 52.0567 17.9365 51.8917 16.5831L51.8429 15.9889C51.8429 14.8998 52.1476 13.836 52.7586 12.7958C53.3696 11.7555 54.3089 10.9071 55.5798 10.2456C56.8506 9.58576 58.443 9.25584 60.3569 9.25584C61.4123 9.25584 62.3448 9.36357 63.1545 9.57734C63.9625 9.7928 64.597 10.015 65.0599 10.2456C65.5212 10.4762 65.8023 10.626 65.9016 10.6917L64.7637 13.8108C64.6644 13.7451 64.4422 13.6121 64.0954 13.4152C63.7487 13.2166 63.2454 13.028 62.5855 12.8463C61.9257 12.6645 61.1834 12.5736 60.3586 12.5736C58.8066 12.5736 57.5862 12.9203 56.6958 13.6138C55.8053 14.3073 55.4249 15.2466 55.5579 16.435C55.6572 17.3254 56.1437 18.0274 57.0173 18.5391C57.8909 19.0508 59.2207 19.6197 61.0016 20.2476C62.7505 20.8418 64.1779 21.4107 65.2838 21.9561C66.3897 22.4998 67.329 23.2758 68.105 24.2824C68.8793 25.289 69.2681 26.6019 69.2681 28.2179C69.2681 30.2647 68.5258 31.9716 67.0412 33.3417C65.5565 34.7102 63.3615 35.3953 60.4579 35.3953C58.576 35.3953 56.9516 35.0738 55.5815 34.4291C54.2113 33.7861 53.1727 32.9361 52.4624 31.8807C51.752 30.8253 51.3649 29.6537 51.2992 28.366L54.7651 28.2179C54.8964 29.4399 55.5074 30.3876 56.5965 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M87.2386 18.2164C87.2386 16.2688 86.7101 14.8667 85.6547 14.0082C84.5976 13.1497 83.2459 12.7205 81.5963 12.7205C80.6385 12.7205 79.6656 12.8535 78.6758 13.1161C77.6861 13.3803 76.8276 13.7271 76.1021 14.1563V34.6501H72.5386V1.40724e-05H76.1021V10.8403C76.7956 10.411 77.6608 10.0727 78.7011 9.82526C79.7413 9.57782 80.822 9.45326 81.9431 9.45326C83.825 9.45326 85.3752 9.74952 86.5956 10.3437C87.9153 10.9379 88.9471 11.8284 89.6895 13.0167C90.4318 14.2051 90.8038 15.7066 90.8038 17.5212V34.6484H87.2403V18.2147L87.2386 18.2164Z" fill="url(#ftfade)"></path><path d="M96.1483 1.40724e-05H99.7118V34.6501H96.1483V1.40724e-05Z" fill="url(#ftfade)"></path><path d="M116.442 34.6511C114.923 35.0466 113.405 35.2453 111.888 35.2453C109.446 35.2453 107.507 34.6427 106.073 33.4391C104.637 32.2356 103.92 30.4277 103.92 28.019V17.8706C103.92 15.1975 104.753 13.1187 106.42 11.634C108.086 10.1494 110.288 9.40707 113.028 9.40707C115.768 9.40707 117.904 10.1427 119.438 11.6105C120.973 13.08 121.741 15.1167 121.741 17.7241V24.506L107.485 25.2483V27.822C107.485 29.2074 107.913 30.2476 108.771 30.9411C109.63 31.6347 110.801 31.9814 112.286 31.9814C114.43 31.9814 116.724 31.3216 119.167 30.0019L120.503 32.9224C119.315 33.6815 117.962 34.2589 116.445 34.6544L116.442 34.6511ZM116.491 13.7869C115.401 13.0446 114.23 12.6726 112.976 12.6726C111.325 12.6726 109.996 13.1187 108.992 14.0091C107.985 14.8996 107.482 16.2041 107.482 17.9194V21.8801L118.125 21.3364V17.5255C118.125 15.7766 117.58 14.5309 116.491 13.7886V13.7869Z" fill="url(#ftfade)"></path><path d="M129.263 31.0609C130.352 31.7376 131.64 32.0759 133.125 32.0759C134.478 32.0759 135.673 31.7544 136.713 31.1097C137.752 30.4667 138.272 29.5005 138.272 28.2145C138.272 27.3241 138.016 26.5817 137.505 25.9875C136.993 25.3933 136.35 24.9237 135.574 24.577C134.798 24.2302 133.734 23.8262 132.381 23.365C130.763 22.8045 129.467 22.3012 128.494 21.8551C127.519 21.409 126.663 20.7576 125.92 19.8992C125.178 19.0407 124.723 17.9365 124.558 16.5831L124.51 15.9889C124.51 14.8998 124.814 13.836 125.425 12.7958C126.036 11.7555 126.976 10.9071 128.247 10.2456C129.517 9.58576 131.11 9.25584 133.024 9.25584C134.079 9.25584 135.012 9.36357 135.821 9.57734C136.629 9.7928 137.264 10.015 137.727 10.2456C138.188 10.4762 138.469 10.626 138.568 10.6917L137.43 13.8108C137.331 13.7451 137.109 13.6121 136.762 13.4152C136.415 13.2166 135.912 13.028 135.252 12.8463C134.592 12.6645 133.85 12.5736 133.025 12.5736C131.473 12.5736 130.253 12.9203 129.363 13.6138C128.472 14.3073 128.092 15.2466 128.225 16.435C128.324 17.3254 128.81 18.0274 129.684 18.5391C130.558 19.0508 131.887 19.6197 133.668 20.2476C135.417 20.8418 136.845 21.4107 137.951 21.9561C139.057 22.4998 139.996 23.2758 140.772 24.2824C141.546 25.289 141.935 26.6019 141.935 28.2179C141.935 30.2647 141.193 31.9716 139.708 33.3417C138.223 34.7102 136.028 35.3953 133.125 35.3953C131.243 35.3953 129.618 35.0738 128.248 34.4291C126.878 33.7861 125.839 32.9361 125.129 31.8807C124.419 30.8253 124.032 29.6537 123.966 28.366L127.432 28.2179C127.563 29.4399 128.174 30.3876 129.263 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M149.112 31.0609C150.201 31.7376 151.489 32.0759 152.974 32.0759C154.327 32.0759 155.522 31.7544 156.562 31.1097C157.601 30.4667 158.121 29.5005 158.121 28.2145C158.121 27.3241 157.865 26.5817 157.354 25.9875C156.842 25.3933 156.199 24.9237 155.423 24.577C154.647 24.2302 153.583 23.8262 152.23 23.365C150.612 22.8045 149.316 22.3012 148.343 21.8551C147.368 21.409 146.512 20.7576 145.769 19.8992C145.027 19.0407 144.573 17.9365 144.408 16.5831L144.359 15.9889C144.359 14.8998 144.663 13.836 145.274 12.7958C145.885 11.7555 146.825 10.9071 148.096 10.2456C149.366 9.58576 150.959 9.25584 152.873 9.25584C153.928 9.25584 154.861 9.36357 155.67 9.57734C156.478 9.7928 157.113 10.015 157.576 10.2456C158.037 10.4762 158.318 10.626 158.417 10.6917L157.28 13.8108C157.18 13.7451 156.958 13.6121 156.611 13.4152C156.265 13.2166 155.761 13.028 155.101 12.8463C154.442 12.6645 153.699 12.5736 152.874 12.5736C151.322 12.5736 150.102 12.9203 149.212 13.6138C148.321 14.3073 147.941 15.2466 148.074 16.435C148.173 17.3254 148.66 18.0274 149.533 18.5391C150.407 19.0508 151.737 19.6197 153.517 20.2476C155.266 20.8418 156.694 21.4107 157.8 21.9561C158.906 22.4998 159.845 23.2758 160.621 24.2824C161.395 25.289 161.784 26.6019 161.784 28.2179C161.784 30.2647 161.042 31.9716 159.557 33.3417C158.072 34.7119 155.877 35.3953 152.974 35.3953C151.092 35.3953 149.467 35.0738 148.097 34.4291C146.727 33.7861 145.689 32.9361 144.978 31.8807C144.268 30.8253 143.881 29.6537 143.815 28.366L147.281 28.2179C147.412 29.4399 148.023 30.3876 149.112 31.0643V31.0609Z" fill="url(#ftfade)"></path></g></g></svg>
+<div style="border-top:1px solid #2A2A2A;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px"><span>E-money issued by ID MONEY SA · Fidjrossè, Cotonou, Benin</span><span><a href="#cgu" style="color:#BDBDBD">Terms</a> · <a href="#confidentialite" style="color:#BDBDBD">Privacy</a></span></div>
+</div>
+</footer>
+</div>
+</template>
+<template id="tpl-mobile">
+
+<style>
+html{background:#0C0C0C}body{margin:0;background:#fff;-webkit-text-size-adjust:100%}
+a{color:#0C0C0C}
+.mw{padding:0 20px;box-sizing:border-box}
+.h{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;line-height:.94;letter-spacing:-.01em;margin:0}
+.k{font-family:Urbanist,sans-serif;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mt{font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;line-height:1.1;letter-spacing:-.035em;margin:0;color:#0C0C0C}
+.mmark{background:linear-gradient(transparent 14%,#C1FF99 14%,#C1FF99 94%,transparent 94%);padding:0 .14em;border-radius:.18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;margin:0;list-style:none;scrollbar-width:none;scroll-padding-left:20px}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:none}
+.dots{display:flex;gap:6px;justify-content:center}.dots i{width:6px;height:6px;border-radius:3px;background:#D2D2CE}.dots i:first-child{width:18px;background:#0C0C0C}
+.dots.dk i{background:#3A3A3A}.dots.dk i:first-child{background:#C1FF99}
+.mpill{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:5px 12px 5px 5px;font-size:13px;color:#fff}
+.fanwrap{--open:0;position:relative;height:262px}
+.fanwrap .fan{position:absolute;left:50%;top:44px;width:180px;margin-left:-90px;transform-origin:50% 140%;transform:rotate(calc(var(--r) * var(--open)));filter:drop-shadow(0 14px 20px rgba(0,0,0,.22));}
+.fanwrap .fan img{display:block;width:100%;height:auto}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .pm{transform:rotate(45deg)}
+.mburger{width:44px;height:44px;border-radius:12px;border:1px solid #E4E2DF;background:#fff;display:flex;align-items:center;justify-content:center;padding:0}
+.mmenu{position:absolute;left:0;right:0;top:60px;background:#fff;border-bottom:1px solid #EEECEA;box-shadow:0 20px 30px -20px rgba(0,0,0,.25);padding:8px 20px 20px;display:flex;flex-direction:column}
+.mmenu a{display:flex;align-items:center;justify-content:space-between;min-height:52px;border-bottom:1px solid #F1F0EE;font-family:Urbanist,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+
+@keyframes rvUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.rv,section:not(#top) h2,section:not(#top) h3.h,section:not(#top) .mw>p,section:not(#top) .k{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+.tnote{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);border:1px solid rgba(255,255,255,.85);border-radius:16px;padding:9px 14px 9px 9px;box-shadow:0 12px 26px -14px rgba(21,31,13,.45);font-size:12px;color:#233318;align-self:flex-start}
+.tnote b{display:block;white-space:nowrap;font-family:Urbanist,sans-serif;font-weight:800;font-size:14px;color:#0C0C0C}
+.dd .ddbtn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 12px 0 8px;border-radius:999px;background:#fff;border:0;cursor:pointer;font-family:Inter,sans-serif;color:#0C0C0C;box-shadow:0 1px 2px rgba(0,0,0,.06);transition:box-shadow .2s}.dd .ddbtn:hover,.dd .ddbtn[aria-expanded="true"]{box-shadow:0 0 0 2px #0C0C0C}.ddlist{position:absolute;left:0;top:50px;z-index:30;width:250px;background:#fff;border-radius:20px;padding:8px;box-shadow:0 18px 50px -12px rgba(12,12,12,.28),0 0 0 1px rgba(12,12,12,.05);flex-direction:column;gap:2px;animation:ddIn .18s cubic-bezier(.2,.8,.2,1)}@keyframes ddIn{from{opacity:0;transform:translateY(-6px) scale(.97)}to{opacity:1;transform:none}}.ddopt{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;border-radius:14px;padding:10px;cursor:pointer;font-family:Inter,sans-serif;color:#0C0C0C;text-align:left}.ddopt:hover{background:#F6F6F5}.ddopt[aria-selected="true"]{background:#F3FBEC}
+.tav{width:34px;height:34px;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:15px;flex:none}
+@keyframes tnote{0%{opacity:0;transform:translateY(-14px) scale(.95)}12%,82%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-8px) scale(.97)}}
+.glass{background:rgba(255,255,255,.13);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid rgba(255,255,255,.24)}
+.gpill{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.14)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+.spane img{height:100%!important;object-fit:cover!important}
+.sico path,.sico rect{stroke-dasharray:1 1}
+.dots i{transition:width .3s,background .3s}
+@keyframes mfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+</style>
+
+<div ref="{{rootRef}}" style="font-family:Inter,sans-serif;color:#0C0C0C;background:#fff;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column">
+
+<header style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid #EEECEA">
+<nav class="mw" style="display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px" aria-label="Main navigation">
+<a href="#top" style="display:inline-flex;align-items:center;min-height:44px"><img src="../assets/logo.svg" alt="Cashless Africa" style="height:23px;width:auto;display:block"></a>
+<div style="display:flex;align-items:center;gap:8px">
+<a href="#telecharger" style="display:inline-flex;align-items:center;min-height:40px;background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px;padding:0 16px;border-radius:999px;text-decoration:none">Get the app</a>
+<button type="button" class="mburger" onClick="{{onMenu}}" aria-label="Open menu" aria-expanded="{{menuOpen}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="{{menuIcon}}"></path></svg></button>
+</div>
+</nav>
+<div class="mmenu" style="display:{{menuDisp}}">
+<a href="#carte" onClick="{{onClose}}">Virtual card <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#transfert" onClick="{{onClose}}">Transfers <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#convertisseur" onClick="{{onClose}}">FCFA <svg class="xic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-label="to and from" role="img" style="display:inline-block;vertical-align:-2px;margin:0 2px"><path d="M7 4L3 8l4 4"></path><path d="M3 8h14"></path><path d="M17 20l4-4-4-4"></path><path d="M21 16H7"></path></svg> naira <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#services" onClick="{{onClose}}">Services <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#astuces" onClick="{{onClose}}">Cash tips <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<div style="display:flex;gap:8px;padding-top:16px;font-size:14px;font-weight:600"><a href="../" lang="fr" style="min-height:40px;border:1px solid #E4E2DF;padding:0 14px;border-radius:999px;font-family:Inter,sans-serif;font-size:14px">FR</a><a href="./" lang="en" hreflang="en" aria-current="true" style="min-height:40px;border:0;padding:0 14px;border-radius:999px;background:#0C0C0C;color:#fff;font-family:Inter,sans-serif;font-size:14px">EN</a></div>
+</div>
+</header>
+
+<section id="top" style="background:#F7F7F5;padding:48px 0 48px">
+<div class="mw" style="display:flex;flex-direction:column;gap:18px">
+<h1 class="mt">Pay, send, receive, <span class="mmark">convert without borders.</span><span class="sr"> Cashless, the app to pay online with a Visa or Mastercard virtual card, send and receive money across Africa and change your CFA francs into naira.</span></h1>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#4A4A4A">Open a euro or dollar account, send or receive money in Nigeria and beyond, and pay online with your Visa or Mastercard virtual card.<br><strong style="color:#0C0C0C;font-weight:600">One app, topped up with Mobile Money or a bank card.</strong></p>
+<div style="display:flex;gap:10px;margin-top:4px"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="../assets/appstore-en.png" alt="Download Cashless Africa on the App Store" style="height:44px;width:auto;display:block"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play" style="height:44px;width:auto;display:block"></a></div>
+<figure style="position:relative;margin:10px 0 0;border-radius:24px;overflow:hidden;background:#0C0C0C;box-shadow:0 24px 44px -18px rgba(12,12,12,.4);display:flex;flex-direction:column">
+<div style="position:relative;aspect-ratio:3/4">
+<video ref="{{vidRef}}" src="../assets/villes.mp4" poster="../assets/villes-poster.jpg" muted="" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%"></video>
+<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,12,.85) 0%,rgba(12,12,12,.55) 28%,rgba(12,12,12,0) 44%)"></div>
+<figcaption style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:6px;color:#fff"><span class="k" style="color:#C1FF99;font-size:11px">Convert · Pay</span><h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:24px;line-height:1.1;letter-spacing:-.02em">Wherever you are, pay like a local.</h2><p style="margin:0;font-size:13px;line-height:1.45;color:#EDEDED">Change your money, then pay in the local currency: restaurants, supermarkets, taxis…</p></figcaption>
+</div>
+</figure>
+</div>
+</section>
+
+<section aria-label="Availability" style="padding:20px 0;border-bottom:1px solid #EEECEA">
+<div class="mw" style="display:flex;flex-direction:column">
+<div style="display:flex;flex-direction:column;gap:12px;padding:18px 0;border-bottom:1px solid #F1F0EE"><span class="k" style="color:#555;font-size:11px">Top up with</span><div style="display:flex;gap:10px;align-items:center"><img src="../assets/mtn.png" alt="MTN Mobile Money" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><img src="../assets/moov.png" alt="Moov Money" style="width:34px;height:34px;border-radius:8px;object-fit:contain;display:block"><img src="../assets/celtiis.png" alt="Celtiis" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><img src="../assets/wave.png" alt="Wave" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><span style="display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 10px;border-radius:8px;border:1px solid #E4E2DF;background:#fff;box-sizing:border-box;font-size:13px;font-weight:600;color:#0C0C0C;white-space:nowrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"></rect><path d="M2.5 10h19"></path><path d="M6.5 15h4"></path></svg>Bank card</span></div></div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:18px 0;border-bottom:1px solid #F1F0EE"><span class="k" style="color:#555;font-size:11px">Send and receive in these countries</span><ul style="display:flex;gap:9px;margin:0;padding:0;list-style:none"><li title="Benin" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-bj"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-bj)"><rect width="22" height="11" fill="#FCD116"/><rect y="11" width="22" height="11" fill="#E8112D"/><rect width="8.8" height="22" fill="#008751"/></g></svg><span class="sr">Benin</span></li><li title="Nigeria" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-ng"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-ng)"><rect width="22" height="22" fill="#fff"/><rect width="7.33" height="22" fill="#008751"/><rect x="14.67" width="7.33" height="22" fill="#008751"/></g></svg><span class="sr">Nigeria</span></li><li title="Togo" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-tg"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-tg)"><rect width="22" height="22" fill="#006A4E"/><rect y="4.4" width="22" height="4.4" fill="#FFCE00"/><rect y="13.2" width="22" height="4.4" fill="#FFCE00"/><rect width="13.2" height="13.2" fill="#D21034"/><path d="M6.6 2.4l1 2.8h3l-2.4 1.8.9 2.9-2.5-1.7-2.5 1.7.9-2.9L2.6 5.2h3z" fill="#fff"/></g></svg><span class="sr">Togo</span></li><li title="Côte d’Ivoire" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-ci"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-ci)"><rect width="7.33" height="22" fill="#F77F00"/><rect x="7.33" width="7.34" height="22" fill="#fff"/><rect x="14.67" width="7.33" height="22" fill="#009E60"/></g></svg><span class="sr">Côte d’Ivoire</span></li><li title="Senegal" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-sn"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-sn)"><rect width="7.33" height="22" fill="#00853F"/><rect x="7.33" width="7.34" height="22" fill="#FDEF42"/><rect x="14.67" width="7.33" height="22" fill="#E31B23"/><path d="M11 8.2l.8 2.3h2.4l-1.9 1.4.7 2.3-2-1.4-2 1.4.7-2.3-1.9-1.4h2.4z" fill="#00853F"/></g></svg><span class="sr">Senegal</span></li><li title="Niger" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-ne"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-ne)"><rect width="22" height="7.33" fill="#E05206"/><rect y="7.33" width="22" height="7.34" fill="#fff"/><rect y="14.67" width="22" height="7.33" fill="#0DB02B"/><circle cx="11" cy="11" r="2.6" fill="#E05206"/></g></svg><span class="sr">Niger</span></li><li title="DR Congo" style="display:flex"><svg width="34" height="34" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="m-bd-cd"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-bd-cd)"><rect width="22" height="22" fill="#007FFF"/><polygon points="0,17 17,0 22,0 22,5 5,22 0,22" fill="#F7D618"/><polygon points="0,19.5 19.5,0 22,0 22,2.5 2.5,22 0,22" fill="#CE1021"/></g></svg><span class="sr">DR Congo</span></li></ul></div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:18px 0"><span class="k" style="color:#555;font-size:11px">Currencies</span><div style="display:flex;gap:7px;flex-wrap:wrap;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px"><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:6px 12px">XOF</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:6px 12px">NGN</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:6px 12px">USD</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:6px 12px">EUR</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:6px 12px">TZS</span></div></div>
+</div>
+</section>
+
+<section id="usages" style="padding:64px 0;background:#F7F7F5">
+<div style="display:flex;flex-direction:column;gap:18px">
+<div class="mw" style="display:flex;flex-direction:column;gap:12px"><span class="k">Who it’s for</span><h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:#0C0C0C;font-size:28px">Cashless fits your life.</h2></div>
+<ul class="rail rv usages-rail" aria-label="Use cases"><li style="width:230px;box-sizing:border-box;background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Families</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Support your loved ones wherever they are: send them money in seconds with their Cashtag.</p></li><li style="width:230px;box-sizing:border-box;background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"></path><path d="M5 9v11h14V9"></path><path d="M10 20v-5h4v5"></path><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Merchants</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Pay your suppliers in Nigeria by changing your CFA francs into naira, right in the app.</p></li><li style="width:230px;box-sizing:border-box;background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"></rect><path d="M2 20h20"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Freelancers</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Get paid by your international clients into your dollar or euro account.</p></li><li style="width:230px;box-sizing:border-box;background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5v3a1 1 0 0 0 1 1h2.5L12 19V5L6.5 9.5H4a1 1 0 0 0-1 1z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18.5 6.5a8 8 0 0 1 0 11"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Ads and e-commerce</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Pay for your Meta and Google Ads campaigns and online shopping with your virtual card.</p></li><li style="width:230px;box-sizing:border-box;background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -18px rgba(12,12,12,.18)"><span style="width:44px;height:44px;border-radius:14px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2L16 11l3.5-3.5c1.2-1.2 1.4-2.8.5-3.5-.7-.9-2.3-.7-3.5.5L13 8 4.8 6.2l-1.3 1.3L10 11l-3 3H4l-1 1 3 2 2 3 1-1v-3l3-3 3.5 6.5z"></path></svg></span><div style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px;line-height:1.2">Travellers</div><p style="margin:0;font-size:14px;line-height:1.55;color:#555">Stay connected abroad with a data eSIM, bought and installed from the app.</p></li></ul>
+<div class="dots" aria-hidden="true" style="margin-top:4px"><i style="width:{{u0w}};background:{{u0c}}"></i><i style="width:{{u1w}};background:{{u1c}}"></i><i style="width:{{u2w}};background:{{u2c}}"></i><i style="width:{{u3w}};background:{{u3c}}"></i><i style="width:{{u4w}};background:{{u4c}}"></i></div>
+</div>
+</section>
+
+<section id="transfert" style="background:#EEECEA;padding:64px 0 36px">
+<div class="mw" style="display:flex;flex-direction:column;gap:16px">
+<span class="k">Transfers</span>
+<h2 class="h" style="font-size:34px">Send and receive money across Africa.</h2>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#3D3D3D">For family, a client or a supplier: to a Mobile Money wallet, another covered country or another Cashless user.</p>
+<ul class="rv" style="margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+<li style="background:#0C0C0C;color:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden">
+<span aria-hidden="true" style="position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(193,255,153,.28),rgba(193,255,153,0) 70%)"></span>
+<div style="display:flex;flex-wrap:wrap;gap:7px;position:relative"><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-bj"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-bj)"><rect width="22" height="11" fill="#FCD116"/><rect y="11" width="22" height="11" fill="#E8112D"/><rect width="8.8" height="22" fill="#008751"/></g></svg>Benin</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-ng"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-ng)"><rect width="22" height="22" fill="#fff"/><rect width="7.33" height="22" fill="#008751"/><rect x="14.67" width="7.33" height="22" fill="#008751"/></g></svg>Nigeria</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-tg"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-tg)"><rect width="22" height="22" fill="#006A4E"/><rect y="4.4" width="22" height="4.4" fill="#FFCE00"/><rect y="13.2" width="22" height="4.4" fill="#FFCE00"/><rect width="13.2" height="13.2" fill="#D21034"/><path d="M6.6 2.4l1 2.8h3l-2.4 1.8.9 2.9-2.5-1.7-2.5 1.7.9-2.9L2.6 5.2h3z" fill="#fff"/></g></svg>Togo</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-ci"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-ci)"><rect width="7.33" height="22" fill="#F77F00"/><rect x="7.33" width="7.34" height="22" fill="#fff"/><rect x="14.67" width="7.33" height="22" fill="#009E60"/></g></svg>Côte d’Ivoire</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-sn"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-sn)"><rect width="7.33" height="22" fill="#00853F"/><rect x="7.33" width="7.34" height="22" fill="#FDEF42"/><rect x="14.67" width="7.33" height="22" fill="#E31B23"/><path d="M11 8.2l.8 2.3h2.4l-1.9 1.4.7 2.3-2-1.4-2 1.4.7-2.3-1.9-1.4h2.4z" fill="#00853F"/></g></svg>Senegal</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-ne"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-ne)"><rect width="22" height="7.33" fill="#E05206"/><rect y="7.33" width="22" height="7.34" fill="#fff"/><rect y="14.67" width="22" height="7.33" fill="#0DB02B"/><circle cx="11" cy="11" r="2.6" fill="#E05206"/></g></svg>Niger</span><span class="mpill"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.15)"><clipPath id="m-tf-cd"><circle cx="11" cy="11" r="11"/></clipPath><g clip-path="url(#m-tf-cd)"><rect width="22" height="22" fill="#007FFF"/><polygon points="0,17 17,0 22,0 22,5 5,22 0,22" fill="#F7D618"/><polygon points="0,19.5 19.5,0 22,0 22,2.5 2.5,22 0,22" fill="#CE1021"/></g></svg>DR Congo</span></div>
+<div style="display:flex;flex-direction:column;gap:8px;position:relative"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:25px;line-height:1.15">Send and receive in covered countries</span><span style="font-size:14px;color:#C9C9C9;line-height:1.55">Right from your Cashless account.</span></div>
+</li>
+<li style="background:#fff;border-radius:24px;padding:20px 22px;display:flex;flex-direction:column;gap:4px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px">To Mobile Money</span><span style="font-size:14px;color:#555;line-height:1.5">In Benin, Côte d’Ivoire and the other covered countries.</span></li>
+<li style="background:#C1FF99;border-radius:24px;padding:20px 22px;display:flex;flex-direction:column;gap:10px"><div class="tnote" aria-hidden="true"><span class="tav">K</span><span><b>$kofi sent you 5,000 F</b>Just now · 0 F fees</span></div><div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:19px">Between Cashless users</span><span style="font-size:14px;color:#233318;line-height:1.5">Free and instant, with your contact’s Cashtag.</span></div></li>
+</ul>
+</div>
+</section>
+
+<section id="convertisseur" style="background:#EEECEA;padding:36px 0 64px">
+<div class="mw" style="display:flex;flex-direction:column;gap:16px">
+<span class="k" style="display:inline-flex;align-self:flex-start;background:#C1FF99;color:#151F0D;padding:6px 12px;border-radius:999px;font-size:11px">Exclusive</span>
+<h3 class="h" style="margin:0;font-size:30px;line-height:1">And for Nigeria, change your CFA francs into naira from home.</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#3D3D3D">Convert CFA francs to naira, or the other way round, right in the app, then send it to anyone or keep it in your wallet.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:600"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:7px 12px">✓ Rate shown before every exchange</span><span style="display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:7px 12px">✓ FCFA <svg class="xic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-label="to and from" role="img" style="display:inline-block;vertical-align:-2px;margin:0 2px"><path d="M7 4L3 8l4 4"></path><path d="M3 8h14"></path><path d="M17 20l4-4-4-4"></path><path d="M21 16H7"></path></svg> naira</span></div>
+<div class="rv" style="background:#fff;border-radius:26px;padding:18px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 70px rgba(12,12,12,.08);display:flex;flex-direction:column;gap:10px;width:100%;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px 8px"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:17px">Currency converter</span><span style="font-size:12px;font-weight:600;color:#1E7A2E;background:#E9FBDD;padding:5px 10px;border-radius:999px">Live rate</span></div>
+<div style="background:#F6F6F5;border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:12px">
+<label for="send" style="font-size:13px;color:#6B6B6B">You send</label>
+<div style="display:flex;align-items:center;gap:12px">
+<div class="dd" style="position:relative;flex:none"><button type="button" class="ddbtn" aria-haspopup="listbox" aria-expanded="{{ddFromOpen}}" aria-label="From currency: {{fromLbl}}" onClick="{{onDdFrom}}"><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{fromIsX}}"><clipPath id="sl-fromx"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-fromx)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{fromIsN}};border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="sl-fromn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-fromn)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="font-size:14px;font-weight:700">{{fromLbl}}</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition:transform .25s;transform:rotate({{ddFromRot}})"><path d="M6 9l6 6 6-6"></path></svg></button><div class="ddlist" role="listbox" aria-label="From currency" style="display:{{ddFromDisp}}"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A8A8A;padding:6px 10px 4px">Choose a currency</span><button type="button" role="option" class="ddopt" aria-selected="{{fromIsXSel}}" onClick="{{pickFromX}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block"><clipPath id="dd-fromx"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-fromx)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">FCFA</b><span style="font-size:12px;color:#6B6B6B">CFA franc · XOF</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{fromChkX}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button><button type="button" role="option" class="ddopt" aria-selected="{{fromIsNSel}}" onClick="{{pickFromN}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="dd-fromn"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-fromn)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">Naira</b><span style="font-size:12px;color:#6B6B6B">Nigerian naira · NGN</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{fromChkN}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button></div></div>
+<input id="send" type="number" min="0" value="{{amount}}" onInput="{{onAmount}}" style="flex:1;min-width:0;width:100%;text-align:right;border:0;outline:none;background:transparent;font-family:Urbanist,sans-serif;font-weight:800;font-size:30px;color:#0C0C0C">
+</div>
+</div>
+<div style="position:relative;height:0;display:flex;justify-content:center;z-index:1"><button type="button" onClick="{{onSwap}}" aria-label="Swap conversion direction" style="cursor:pointer;padding:0;position:absolute;top:-23px;width:46px;height:46px;border-radius:14px;background:#0C0C0C;border:4px solid #fff;box-sizing:border-box;display:flex;align-items:center;justify-content:center;transform:rotate({{swapRot}});transition:transform .5s cubic-bezier(.2,.8,.2,1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v16M8 20l-4-4M8 20l4-4M16 20V4M16 4l-4 4M16 4l4 4"></path></svg></button></div>
+<div style="background:#F6F6F5;border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;color:#6B6B6B">You receive</span>
+<div style="display:flex;align-items:center;gap:12px"><div class="dd" style="position:relative;flex:none"><button type="button" class="ddbtn" aria-haspopup="listbox" aria-expanded="{{ddToOpen}}" aria-label="To currency: {{toLbl}}" onClick="{{onDdTo}}"><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{toIsX}}"><clipPath id="sl-tox"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-tox)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><svg width="24" height="24" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:{{toIsN}};border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="sl-ton"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#sl-ton)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="font-size:14px;font-weight:700">{{toLbl}}</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition:transform .25s;transform:rotate({{ddToRot}})"><path d="M6 9l6 6 6-6"></path></svg></button><div class="ddlist" role="listbox" aria-label="To currency" style="display:{{ddToDisp}}"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A8A8A;padding:6px 10px 4px">Choose a currency</span><button type="button" role="option" class="ddopt" aria-selected="{{toIsXSel}}" onClick="{{pickToX}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block"><clipPath id="dd-tox"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-tox)"><rect width="22" height="11" fill="#FCD116"></rect><rect y="11" width="22" height="11" fill="#E8112D"></rect><rect width="8.8" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">FCFA</b><span style="font-size:12px;color:#6B6B6B">CFA franc · XOF</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{toChkX}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button><button type="button" role="option" class="ddopt" aria-selected="{{toIsNSel}}" onClick="{{pickToN}}"><svg width="30" height="30" viewBox="0 0 22 22" aria-hidden="true" style="flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><clipPath id="dd-ton"><circle cx="11" cy="11" r="11"></circle></clipPath><g clip-path="url(#dd-ton)"><rect width="22" height="22" fill="#fff"></rect><rect width="7.33" height="22" fill="#008751"></rect><rect x="14.67" width="7.33" height="22" fill="#008751"></rect></g></svg><span style="display:flex;flex-direction:column;align-items:flex-start;gap:1px"><b style="font-size:15px;font-weight:700">Naira</b><span style="font-size:12px;color:#6B6B6B">Nigerian naira · NGN</span></span><span style="margin-left:auto;width:22px;height:22px;border-radius:50%;background:#C1FF99;display:{{toChkN}};align-items:center;justify-content:center;flex:none"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#151F0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span></button></div></div><div style="display:flex;align-items:baseline;justify-content:flex-end;gap:8px;flex:1;min-width:0"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:30px;overflow-wrap:anywhere;text-align:right">{{received}}</span><span style="font-weight:700;font-size:16px">{{cur}}</span></div></div>
+</div>
+<div style="border:1px solid #EEECEA;border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:8px;margin-top:4px">
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span style="color:#6B6B6B">Exchange rate</span><span style="font-weight:600">{{rateLine}}</span></div>
+</div>
+<a href="#telecharger" style="display:flex;justify-content:center;align-items:center;gap:10px;height:54px;border-radius:999px;background:#0C0C0C;color:#fff;text-decoration:none;font-family:Urbanist,sans-serif;font-weight:700;font-size:17px;margin-top:6px">Convert in the app <span aria-hidden="true" style="color:#C1FF99">→</span></a>
+<span style="font-size:12px;color:#6B6B6B;text-align:center">Indicative amounts. The exact rate is shown in the app before every exchange.</span>
+</div>
+</div>
+</section>
+
+<section id="carte" style="padding:64px 0;overflow:hidden">
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="mw" style="display:flex;flex-direction:column;gap:16px"><span class="k">Virtual cards</span>
+<h2 class="h" style="font-size:34px">Pay online, anywhere in the world.</h2></div>
+<div class="fanwrap" ref="{{fanRef}}">
+<div aria-hidden="true" style="position:absolute;left:50%;top:50%;width:380px;height:380px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(193,255,153,.55) 0%,rgba(193,255,153,0) 66%)"></div>
+<span class="fan" style="--r:-36deg"><img src="../assets/card-grey.webp" alt="Grey Cashless virtual card"></span><span class="fan" style="--r:-22deg"><img src="../assets/card-purple.webp" alt="Purple Cashless virtual card"></span><span class="fan" style="--r:-8deg"><img src="../assets/card-blue.webp" alt="Blue Cashless virtual card"></span><span class="fan" style="--r:8deg"><img src="../assets/card-black.webp" alt="Black Cashless virtual card"></span><span class="fan" style="--r:22deg"><img src="../assets/card-pink.webp" alt="Pink Cashless virtual card"></span><span class="fan" style="--r:36deg"><img src="../assets/card-green.webp" alt="Green Cashless virtual card"></span>
+<div style="position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;gap:8px;white-space:nowrap"><span style="background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;box-shadow:0 8px 20px -10px rgba(12,12,12,.25)">6 colours to choose from</span><span style="background:#0C0C0C;color:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600">Visa or Mastercard</span></div>
+</div>
+<p class="mw" style="margin:4px 0 0;font-size:16px;line-height:1.55;color:#3D3D3D">Create your card in a few taps, no bank needed. Pick its colour, top it up with Mobile Money, and pay on Alibaba, AliExpress, Amazon and most international websites.</p>
+<ul class="rail cards-rail" aria-label="Card benefits">
+<li style="width:236px;background:#F6F6F5;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box"><span class="k" style="align-self:flex-start;font-size:10px;background:#0C0C0C;color:#fff;padding:4px 9px;border-radius:999px">Visa</span><div style="font-weight:600;font-size:15px">Ads and online shopping</div><div style="font-size:13px;color:#555;line-height:1.5">Meta Ads, TikTok Ads, Amazon and all online stores.</div></li>
+<li style="width:236px;background:#F6F6F5;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box"><span class="k" style="align-self:flex-start;font-size:10px;background:#C1FF99;color:#151F0D;padding:4px 9px;border-radius:999px">Mastercard</span><div style="font-weight:600;font-size:15px">Google Ads and mobile payments</div><div style="font-size:13px;color:#555;line-height:1.5">Google Ads, and in store with Apple Pay and Google Pay.</div></li>
+<li style="width:236px;background:#F6F6F5;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box"><div style="font-weight:600;font-size:15px">No maintenance fees</div><div style="font-size:13px;color:#555;line-height:1.5">No monthly or yearly subscription after creation.</div></li>
+<li style="width:236px;background:#F6F6F5;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box"><div style="font-weight:600;font-size:15px">Several cards, one account</div><div style="font-size:13px;color:#555;line-height:1.5">Create as many cards as you need and manage them from the app.</div></li>
+</ul>
+<div class="dots" aria-hidden="true"><i style="width:{{c0w}};background:{{c0c}}"></i><i style="width:{{c1w}};background:{{c1c}}"></i><i style="width:{{c2w}};background:{{c2c}}"></i><i style="width:{{c3w}};background:{{c3c}}"></i></div>
+</div>
+</section>
+
+<section style="background:#0C0C0C;color:#fff;padding:64px 0">
+<div style="display:flex;flex-direction:column;gap:28px">
+<div class="mw" style="display:flex;flex-direction:column;gap:14px"><span class="k" style="color:#C1FF99">Get started</span><h2 class="h" style="font-size:34px">Ready in three steps.</h2></div>
+<ol class="rail rv" ref="{{railRef}}" aria-label="The three steps"><li style="width:272px;border:1px solid #2A2A2A;border-radius:24px;padding:22px 22px 0;display:flex;flex-direction:column;gap:10px;overflow:hidden;box-sizing:border-box"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;color:#C1FF99;line-height:1">01</span><div style="font-size:17px;font-weight:600">Download the app</div><div style="color:#BDBDBD;line-height:1.5;font-size:14px;min-height:42px">Free on the App Store and Google Play.</div><div class="spane" style="margin:8px 6px 0;height:180px;border:6px solid #2A2A2A;border-bottom:0;border-radius:26px 26px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step1.webp" alt="Cashless app home screen" loading="lazy" style="width:100%;height:auto;display:block"></div></li><li style="width:272px;border:1px solid #2A2A2A;border-radius:24px;padding:22px 22px 0;display:flex;flex-direction:column;gap:10px;overflow:hidden;box-sizing:border-box"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;color:#C1FF99;line-height:1">02</span><div style="font-size:17px;font-weight:600">Create and verify your account</div><div style="color:#BDBDBD;line-height:1.5;font-size:14px;min-height:42px">A simple identity check, right in the app.</div><div class="spane" style="margin:8px 6px 0;height:180px;border:6px solid #2A2A2A;border-bottom:0;border-radius:26px 26px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step2.webp" alt="Account verification screen in the Cashless app" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block"></div></li><li style="width:272px;border:1px solid #2A2A2A;border-radius:24px;padding:22px 22px 0;display:flex;flex-direction:column;gap:10px;overflow:hidden;box-sizing:border-box"><span style="font-family:Urbanist,sans-serif;font-weight:800;font-size:40px;color:#C1FF99;line-height:1">03</span><div style="font-size:17px;font-weight:600">Top up and you’re set</div><div style="color:#BDBDBD;line-height:1.5;font-size:14px;min-height:42px">Top up with Mobile Money or a bank card, then pay, send and receive.</div><div class="spane" style="margin:8px 6px 0;height:180px;border:6px solid #2A2A2A;border-bottom:0;border-radius:26px 26px 0 0;overflow:hidden;background:#FAFAFA"><img src="../assets/step3.webp" alt="Account top-up screen in the Cashless app" loading="lazy" style="width:100%;height:auto;display:block"></div></li></ol>
+<div class="dots dk" aria-hidden="true"><i style="width:{{d0w}};background:{{d0c}}"></i><i style="width:{{d1w}};background:{{d1c}}"></i><i style="width:{{d2w}};background:{{d2c}}"></i></div>
+</div>
+</section>
+
+<section aria-label="Security" ref="{{secRef}}" class="{{secCls}}" style="padding:64px 0;background:#C1FF99">
+<div class="mw" style="display:flex;flex-direction:column;gap:16px">
+<span class="k">Security</span><h2 class="h" style="font-size:34px">Your money, protected.</h2>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#1F2A17">Cashless e-money is issued by ID MONEY SA. Every transaction is protected.</p>
+<div class="rv" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px">
+<div style="background:#fff;border-radius:20px;padding:18px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:12px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path><rect pathLength="1" x="9" y="11" width="6" height="5" rx="1"></rect><path pathLength="1" d="M10 11V9.5a2 2 0 0 1 4 0V11"></path></svg></span><div style="font-weight:600;font-size:15px;line-height:1.3">Protected data</div><div style="font-size:13px;color:#4A4A4A;margin-top:6px;line-height:1.5">Your information and payments are protected.</div></div><div style="background:#fff;border-radius:20px;padding:18px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:12px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path pathLength="1" d="M9.5 12l2 2 3.5-4"></path><path pathLength="1" d="M11 18.5h2"></path></svg></span><div style="font-weight:600;font-size:15px;line-height:1.3">Two-factor authentication</div><div style="font-size:13px;color:#4A4A4A;margin-top:6px;line-height:1.5">You confirm every sign-in.</div></div><div style="background:#fff;border-radius:20px;padding:18px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:12px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M3.5 12a8.5 8.5 0 1 0 2.5-6"></path><path pathLength="1" d="M3 4v4h4"></path><path pathLength="1" d="M12 8v4l3 2"></path></svg></span><div style="font-weight:600;font-size:15px;line-height:1.3">Your full history</div><div style="font-size:13px;color:#4A4A4A;margin-top:6px;line-height:1.5">Find every transaction in the app, at any time.</div></div><div style="background:#fff;border-radius:20px;padding:18px;box-shadow:0 12px 30px -12px rgba(12,12,12,.18)"><span aria-hidden="true" style="width:40px;height:40px;border-radius:12px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;margin-bottom:12px"><svg class="sico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect pathLength="1" x="3" y="6" width="18" height="13" rx="3"></rect><path pathLength="1" d="M3 10h18"></path><path pathLength="1" d="M16 14.5h2"></path><path pathLength="1" d="M7 3.5h10"></path></svg></span><div style="font-weight:600;font-size:15px;line-height:1.3">MTN, Moov and Wave</div><div style="font-size:13px;color:#4A4A4A;margin-top:6px;line-height:1.5">The providers you already use.</div></div>
+</div>
+</div>
+</section>
+
+<section id="services" style="background:#EEECEA;padding:64px 0">
+<div class="mw" style="display:flex;flex-direction:column;gap:16px">
+<span class="k">Also in the app</span><h2 class="h" style="font-size:34px">And much more, in the same app.</h2>
+<p style="margin:0;color:#555;line-height:1.55;font-size:16px">Airtime, data, bills, eSIM: pay for your everyday purchases with Cashless too.</p>
+<article style="margin-top:6px;min-height:300px;background:linear-gradient(180deg,rgba(12,12,12,.3) 0%,rgba(12,12,12,.55) 45%,rgba(12,12,12,.95) 100%),url(../assets/esim.webp) 30% 62%/cover #0C0C0C;color:#fff;border-radius:24px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="width:48px;height:48px;border-radius:14px;background:#C1FF99;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></span><span class="k" style="font-size:10px;background:rgba(12,12,12,.55);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;color:#C1FF99">Travel</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:26px;line-height:1.1">Travel eSIM</h3><p style="margin:0;color:#D0D0D0;line-height:1.55;font-size:14px">Stay connected abroad with a data eSIM, bought and installed from the app. Your usual number stays on your SIM.</p></div>
+</article>
+<article style="background:#fff;border-radius:22px;padding:18px;display:flex;gap:14px;align-items:flex-start"><span style="width:44px;height:44px;border-radius:13px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M10 6h4M12 17v.01"></path><path d="M9 11.5a4 4 0 0 1 6 0"></path></svg></span><div style="display:flex;flex-direction:column;gap:4px"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:18px;line-height:1.2">Airtime and data</h3><p style="margin:0;color:#555;line-height:1.5;font-size:14px">Top up airtime or a data bundle in seconds, for yourself or a loved one, straight from your Cashless balance.</p></div></article>
+<article style="background:#fff;border-radius:22px;padding:18px;display:flex;gap:14px;align-items:flex-start"><span style="width:44px;height:44px;border-radius:13px;background:#0C0C0C;display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C1FF99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"></path><path d="M9 7h6M9 11h6M9 15h3"></path></svg></span><div style="display:flex;flex-direction:column;gap:4px"><h3 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:18px;line-height:1.2">Bills</h3><p style="margin:0;color:#555;line-height:1.5;font-size:14px">Pay your everyday bills from your phone in a few taps, with no queues and no travel.</p></div></article>
+</div>
+</section>
+
+<section style="padding:64px 0 36px">
+<div class="mw" style="display:flex;flex-direction:column;gap:8px">
+<span class="k">FAQ</span><h2 class="h" style="font-size:34px;margin-bottom:6px">Your questions, answered.</h2>
+<div style="display:flex;flex-direction:column">
+<details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">How much does Cashless cost?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">The app is free. The virtual card costs 3,000 FCFA to create, with a minimum balance of $5. Opening the Naira wallet costs 2,000 FCFA. Transfers between Cashless users are free.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">How do I send money to Nigeria?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Deposit your CFA francs via Mobile Money, tap “Exchange” to convert them into naira, then open your Naira wallet and choose “Transfer”. Enter the recipient’s bank and account number, then confirm.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">Visa or Mastercard: which card should I choose?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">The <b>Visa</b> card is recommended for Meta Ads, TikTok Ads, Amazon and shopping on online stores. The <b>Mastercard</b> card is recommended for Google Ads and in-store payments with Apple Pay and Google Pay. Both work on Alibaba, AliExpress and most international websites.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">How much does the virtual card cost?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Creating it costs 3,000 FCFA, once. When you create it, you top up at least $5, credited to your card. Each payment then costs 1 to 2% of its amount. There are no maintenance fees, monthly or yearly.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">How do I create my card?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">In the app, open the Cards tab and tap “Create a card”. Choose Visa or Mastercard, name your card, pick one of 6 colours, then pay the creation fee. Your card is in US dollars (USD) and ready to use.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">Can I receive money from abroad?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Yes, in naira, dollars and euros. Each wallet has its own account details: share them with the sender, and the money lands in the wallet for the currency sent. Naira can then be converted into CFA francs.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">How do I top up my account?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">With Mobile Money (MTN, Moov, Wave) or a bank card, right from the app: tap “Deposit”, choose your payment method and confirm.</p></details><details data-faq="" style="border-bottom:1px solid #EEECEA;padding:18px 0"><summary style="display:flex;justify-content:space-between;font-size:16px;font-weight:600;gap:16px;align-items:flex-start;line-height:1.4">Is Cashless secure?<span class="pm" style="font-size:24px;line-height:1">+</span></summary><p style="margin:12px 0 0;color:#555;line-height:1.6">Yes. The e-money is issued by ID MONEY SA, data is encrypted and every sign-in uses two-factor authentication.</p></details>
+</div>
+</div>
+</section>
+
+<section id="telecharger" style="padding:0 0 64px">
+<div class="mw">
+<div class="rv" style="background:#C1FF99;border-radius:28px;padding:32px 22px;display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden">
+<h2 class="h" style="font-size:40px;color:#151F0D">Pay everywhere. Send everywhere.</h2>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#151F0D">Download Cashless: your transfers, currencies and virtual card in one app.</p>
+<div style="display:flex;gap:10px;margin-top:6px;flex-wrap:wrap"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="../assets/appstore-en.png" alt="Download Cashless Africa on the App Store" style="height:44px;width:auto;display:block"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play" style="height:44px;width:auto;display:block"></a></div>
+</div>
+</div>
+</section>
+
+<footer style="background:#0C0C0C;color:#BDBDBD;padding:44px 0 48px;font-size:14px;flex:1">
+<div class="mw" style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-family:'Titillium Web',sans-serif;font-size:26px;color:#fff">cashless</span><span style="line-height:1.5">The fintech built by Africa, for Africa and its diaspora.</span><span style="font-family:Urbanist,sans-serif;font-weight:800;color:#C1FF99;letter-spacing:.04em">Pay everywhere.</span></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px 16px">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="color:#fff;font-weight:600;margin-bottom:4px">Products</span><a href="#carte" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">Virtual card</a><a href="#transfert" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">Send to Nigeria</a><a href="#services" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">Services</a></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="color:#fff;font-weight:600;margin-bottom:4px">Company</span><a href="#apropos" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">About</a><a href="#carrieres" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">Careers</a><a href="#astuces" style="color:#BDBDBD;text-decoration:none;min-height:30px;display:flex;align-items:center">Cash tips</a></div>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a href="https://www.instagram.com/cashless.africa" style="color:#fff;text-decoration:none;border:1px solid #2A2A2A;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:13px">Instagram</a><a href="https://www.linkedin.com/company/cashlessafrica/" style="color:#fff;text-decoration:none;border:1px solid #2A2A2A;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:13px">LinkedIn</a><a href="https://www.whatsapp.com/channel/0029VbBdccxH5JLraPEqxZ2C" style="color:#fff;text-decoration:none;border:1px solid #2A2A2A;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:13px">WhatsApp channel</a></div>
+<svg viewBox="0 0 174.425 35.3953" aria-hidden="true" focusable="false" style="width:100%;height:auto;display:block;margin-top:0" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ftfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"></stop><stop offset=".55" stop-color="#fff" stop-opacity=".08"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><g id="Frame 1321316704"><g id="Vector"><path d="M22.6398 35.1444C20.8572 35.1444 19.3726 34.9458 18.1842 34.5502C16.2367 33.8904 14.8261 32.8754 13.9525 31.5052C13.0772 30.1367 12.6412 28.2127 12.6412 25.7383V19.4025C12.6412 16.1353 13.4997 13.6525 15.2149 11.9524C16.9302 10.2539 19.142 9.40388 21.8487 9.40388C23.9932 9.40388 26.205 9.93243 28.4825 10.9878L27.4927 13.809C25.6108 13.0835 23.9292 12.7199 22.4429 12.7199C20.5627 12.7199 19.0528 13.2569 17.9132 14.3291C16.7753 15.4014 16.2047 16.9938 16.2047 19.1063V26.2837C16.2047 28.2313 16.8393 29.6418 18.1101 30.5155C19.381 31.3908 21.0054 31.8267 22.9866 31.8267C24.5369 31.8267 26.1208 31.6129 27.7385 31.1837L28.5801 34.3516C26.5332 34.8785 24.5537 35.1444 22.6398 35.1444Z" fill="url(#ftfade)"></path><path d="M41.4992 35.1947C38.0351 35.1947 35.2779 34.5517 33.2327 33.264C31.1859 31.9779 30.1641 29.65 30.1641 26.2851V22.1763C30.1641 18.909 31.302 16.7157 33.5795 15.593C34.6685 15.0661 36.0051 14.8002 37.589 14.8002C39.0417 14.8002 40.5095 15.0224 41.9941 15.4684C43.4788 15.9145 44.6991 16.4834 45.6569 17.177C45.6569 13.7784 43.3306 12.0783 38.6781 12.0783L38.9255 9.45411C42.0934 9.45411 44.4281 9.95741 45.9296 10.964C47.4311 11.9706 48.3552 13.1674 48.702 14.5527C49.0487 15.9381 49.2221 17.7206 49.2221 19.8988V34.6493C45.6586 35.0129 43.0832 35.1947 41.4992 35.1947ZM41.846 18.8838C40.4607 18.4377 39.1898 18.2155 38.0351 18.2155C35.1634 18.2155 33.7293 19.6345 33.7293 22.4725V26.3339C33.7293 30.096 36.303 31.9763 41.4521 31.9763C42.4739 31.9763 43.8777 31.8601 45.6603 31.6295V20.392C44.5056 19.8315 43.2347 19.3282 41.8494 18.8821L41.846 18.8838Z" fill="url(#ftfade)"></path><path d="M56.5965 31.0609C57.6855 31.7376 58.9732 32.0759 60.4579 32.0759C61.8112 32.0759 63.0064 31.7544 64.0466 31.1097C65.0852 30.4667 65.6053 29.5005 65.6053 28.2145C65.6053 27.3241 65.3495 26.5817 64.8378 25.9875C64.326 25.3933 63.683 24.9237 62.907 24.577C62.1311 24.2302 61.0672 23.8262 59.7139 23.365C58.0963 22.8045 56.8001 22.3012 55.8272 21.8551C54.8526 21.409 53.9958 20.7576 53.2535 19.8992C52.5112 19.0407 52.0567 17.9365 51.8917 16.5831L51.8429 15.9889C51.8429 14.8998 52.1476 13.836 52.7586 12.7958C53.3696 11.7555 54.3089 10.9071 55.5798 10.2456C56.8506 9.58576 58.443 9.25584 60.3569 9.25584C61.4123 9.25584 62.3448 9.36357 63.1545 9.57734C63.9625 9.7928 64.597 10.015 65.0599 10.2456C65.5212 10.4762 65.8023 10.626 65.9016 10.6917L64.7637 13.8108C64.6644 13.7451 64.4422 13.6121 64.0954 13.4152C63.7487 13.2166 63.2454 13.028 62.5855 12.8463C61.9257 12.6645 61.1834 12.5736 60.3586 12.5736C58.8066 12.5736 57.5862 12.9203 56.6958 13.6138C55.8053 14.3073 55.4249 15.2466 55.5579 16.435C55.6572 17.3254 56.1437 18.0274 57.0173 18.5391C57.8909 19.0508 59.2207 19.6197 61.0016 20.2476C62.7505 20.8418 64.1779 21.4107 65.2838 21.9561C66.3897 22.4998 67.329 23.2758 68.105 24.2824C68.8793 25.289 69.2681 26.6019 69.2681 28.2179C69.2681 30.2647 68.5258 31.9716 67.0412 33.3417C65.5565 34.7102 63.3615 35.3953 60.4579 35.3953C58.576 35.3953 56.9516 35.0738 55.5815 34.4291C54.2113 33.7861 53.1727 32.9361 52.4624 31.8807C51.752 30.8253 51.3649 29.6537 51.2992 28.366L54.7651 28.2179C54.8964 29.4399 55.5074 30.3876 56.5965 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M87.2386 18.2164C87.2386 16.2688 86.7101 14.8667 85.6547 14.0082C84.5976 13.1497 83.2459 12.7205 81.5963 12.7205C80.6385 12.7205 79.6656 12.8535 78.6758 13.1161C77.6861 13.3803 76.8276 13.7271 76.1021 14.1563V34.6501H72.5386V1.40724e-05H76.1021V10.8403C76.7956 10.411 77.6608 10.0727 78.7011 9.82526C79.7413 9.57782 80.822 9.45326 81.9431 9.45326C83.825 9.45326 85.3752 9.74952 86.5956 10.3437C87.9153 10.9379 88.9471 11.8284 89.6895 13.0167C90.4318 14.2051 90.8038 15.7066 90.8038 17.5212V34.6484H87.2403V18.2147L87.2386 18.2164Z" fill="url(#ftfade)"></path><path d="M96.1483 1.40724e-05H99.7118V34.6501H96.1483V1.40724e-05Z" fill="url(#ftfade)"></path><path d="M116.442 34.6511C114.923 35.0466 113.405 35.2453 111.888 35.2453C109.446 35.2453 107.507 34.6427 106.073 33.4391C104.637 32.2356 103.92 30.4277 103.92 28.019V17.8706C103.92 15.1975 104.753 13.1187 106.42 11.634C108.086 10.1494 110.288 9.40707 113.028 9.40707C115.768 9.40707 117.904 10.1427 119.438 11.6105C120.973 13.08 121.741 15.1167 121.741 17.7241V24.506L107.485 25.2483V27.822C107.485 29.2074 107.913 30.2476 108.771 30.9411C109.63 31.6347 110.801 31.9814 112.286 31.9814C114.43 31.9814 116.724 31.3216 119.167 30.0019L120.503 32.9224C119.315 33.6815 117.962 34.2589 116.445 34.6544L116.442 34.6511ZM116.491 13.7869C115.401 13.0446 114.23 12.6726 112.976 12.6726C111.325 12.6726 109.996 13.1187 108.992 14.0091C107.985 14.8996 107.482 16.2041 107.482 17.9194V21.8801L118.125 21.3364V17.5255C118.125 15.7766 117.58 14.5309 116.491 13.7886V13.7869Z" fill="url(#ftfade)"></path><path d="M129.263 31.0609C130.352 31.7376 131.64 32.0759 133.125 32.0759C134.478 32.0759 135.673 31.7544 136.713 31.1097C137.752 30.4667 138.272 29.5005 138.272 28.2145C138.272 27.3241 138.016 26.5817 137.505 25.9875C136.993 25.3933 136.35 24.9237 135.574 24.577C134.798 24.2302 133.734 23.8262 132.381 23.365C130.763 22.8045 129.467 22.3012 128.494 21.8551C127.519 21.409 126.663 20.7576 125.92 19.8992C125.178 19.0407 124.723 17.9365 124.558 16.5831L124.51 15.9889C124.51 14.8998 124.814 13.836 125.425 12.7958C126.036 11.7555 126.976 10.9071 128.247 10.2456C129.517 9.58576 131.11 9.25584 133.024 9.25584C134.079 9.25584 135.012 9.36357 135.821 9.57734C136.629 9.7928 137.264 10.015 137.727 10.2456C138.188 10.4762 138.469 10.626 138.568 10.6917L137.43 13.8108C137.331 13.7451 137.109 13.6121 136.762 13.4152C136.415 13.2166 135.912 13.028 135.252 12.8463C134.592 12.6645 133.85 12.5736 133.025 12.5736C131.473 12.5736 130.253 12.9203 129.363 13.6138C128.472 14.3073 128.092 15.2466 128.225 16.435C128.324 17.3254 128.81 18.0274 129.684 18.5391C130.558 19.0508 131.887 19.6197 133.668 20.2476C135.417 20.8418 136.845 21.4107 137.951 21.9561C139.057 22.4998 139.996 23.2758 140.772 24.2824C141.546 25.289 141.935 26.6019 141.935 28.2179C141.935 30.2647 141.193 31.9716 139.708 33.3417C138.223 34.7102 136.028 35.3953 133.125 35.3953C131.243 35.3953 129.618 35.0738 128.248 34.4291C126.878 33.7861 125.839 32.9361 125.129 31.8807C124.419 30.8253 124.032 29.6537 123.966 28.366L127.432 28.2179C127.563 29.4399 128.174 30.3876 129.263 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M149.112 31.0609C150.201 31.7376 151.489 32.0759 152.974 32.0759C154.327 32.0759 155.522 31.7544 156.562 31.1097C157.601 30.4667 158.121 29.5005 158.121 28.2145C158.121 27.3241 157.865 26.5817 157.354 25.9875C156.842 25.3933 156.199 24.9237 155.423 24.577C154.647 24.2302 153.583 23.8262 152.23 23.365C150.612 22.8045 149.316 22.3012 148.343 21.8551C147.368 21.409 146.512 20.7576 145.769 19.8992C145.027 19.0407 144.573 17.9365 144.408 16.5831L144.359 15.9889C144.359 14.8998 144.663 13.836 145.274 12.7958C145.885 11.7555 146.825 10.9071 148.096 10.2456C149.366 9.58576 150.959 9.25584 152.873 9.25584C153.928 9.25584 154.861 9.36357 155.67 9.57734C156.478 9.7928 157.113 10.015 157.576 10.2456C158.037 10.4762 158.318 10.626 158.417 10.6917L157.28 13.8108C157.18 13.7451 156.958 13.6121 156.611 13.4152C156.265 13.2166 155.761 13.028 155.101 12.8463C154.442 12.6645 153.699 12.5736 152.874 12.5736C151.322 12.5736 150.102 12.9203 149.212 13.6138C148.321 14.3073 147.941 15.2466 148.074 16.435C148.173 17.3254 148.66 18.0274 149.533 18.5391C150.407 19.0508 151.737 19.6197 153.517 20.2476C155.266 20.8418 156.694 21.4107 157.8 21.9561C158.906 22.4998 159.845 23.2758 160.621 24.2824C161.395 25.289 161.784 26.6019 161.784 28.2179C161.784 30.2647 161.042 31.9716 159.557 33.3417C158.072 34.7119 155.877 35.3953 152.974 35.3953C151.092 35.3953 149.467 35.0738 148.097 34.4291C146.727 33.7861 145.689 32.9361 144.978 31.8807C144.268 30.8253 143.881 29.6537 143.815 28.366L147.281 28.2179C147.412 29.4399 148.023 30.3876 149.112 31.0643V31.0609Z" fill="url(#ftfade)"></path></g></g></svg>
+<div style="border-top:1px solid #2A2A2A;padding-top:20px;display:flex;flex-direction:column;gap:10px;font-size:12px;line-height:1.5"><span>E-money issued by ID MONEY SA · Fidjrossè, Cotonou, Benin</span><span><a href="#cgu" style="color:#BDBDBD">Terms</a> · <a href="#confidentialite" style="color:#BDBDBD">Privacy</a></span></div>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+/* Mini moteur de rendu pour la maquette : remplit les {{trous}} du modèle et les met à jour à chaque setState. */
+class DCLogic {
+  constructor(p) { this.props = p || {}; this.state = {}; }
+  setState(o) { Object.assign(this.state, typeof o === 'function' ? o(this.state) : o); if (this.__sched) this.__sched(); }
+}
+function DCMount(cfg) {
+  const app = document.getElementById('app');
+  const HOLE = /\{\{\s*([\w$]+)\s*\}\}/g;
+  const EVENTS = { onclick: 'click', oninput: 'input', onchange: 'change', onmousemove: 'mousemove', onmouseleave: 'mouseleave', onmouseenter: 'mouseenter', onpointerdown: 'pointerdown', onkeydown: 'keydown', onscroll: 'scroll' };
+  let cur = null;
+  function mount(kind) {
+    if (cur) { try { cur.inst.componentWillUnmount && cur.inst.componentWillUnmount(); } catch (e) { console.error(e); } }
+    const [tplId, Cls] = cfg[kind];
+    app.innerHTML = '';
+    app.appendChild(document.getElementById(tplId).content.cloneNode(true));
+    const inst = new Cls(cfg.props || {});
+    inst.state = inst.state || {};
+    let vals = inst.renderVals();
+    const binds = [];
+    const walker = document.createTreeWalker(app, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+    const texts = [];
+    for (let n = walker.currentNode; n; n = walker.nextNode()) {
+      if (n.nodeType === 3) { if (n.data.includes('{{')) texts.push(n); continue; }
+      if (n.tagName === 'STYLE' || n.tagName === 'SCRIPT') continue;
+      for (const at of Array.from(n.attributes)) {
+        if (!at.value.includes('{{')) continue;
+        const name = at.name.toLowerCase(), tpl = at.value;
+        const whole = tpl.match(/^\{\{\s*([\w$]+)\s*\}\}$/);
+        if (name === 'ref' && whole) { n.removeAttribute(at.name); binds.push({ ref: true, el: n, key: whole[1] }); continue; }
+        if (EVENTS[name] && whole) { n.removeAttribute(at.name); const key = whole[1]; n.addEventListener(EVENTS[name], (e) => { const f = vals[key]; if (typeof f === 'function') f(e); }); continue; }
+        if (name === 'value' && whole) { n.removeAttribute(at.name); binds.push({ prop: 'value', el: n, key: whole[1] }); continue; }
+        binds.push({ attr: at.name, el: n, tpl });
+      }
+    }
+    for (const t of texts) binds.push({ text: true, el: t, tpl: t.data });
+    const fill = (tpl) => tpl.replace(HOLE, (_, k) => { const v = vals[k]; return v == null || v === false ? '' : String(v); });
+    function apply(first) {
+      for (const b of binds) {
+        if (b.ref) { if (first) { const f = vals[b.key]; if (typeof f === 'function') f(b.el); } continue; }
+        if (b.prop) { const v = vals[b.key] == null ? '' : String(vals[b.key]); if (b.el.value !== v && document.activeElement !== b.el) b.el.value = v; else if (first) b.el.value = v; continue; }
+        const v = fill(b.tpl);
+        if (b.text) { if (b.el.data !== v) b.el.data = v; }
+        else if (b.el.getAttribute(b.attr) !== v) b.el.setAttribute(b.attr, v);
+      }
+    }
+    let pending = false;
+    inst.__sched = () => { if (pending) return; pending = true; Promise.resolve().then(() => { pending = false; vals = inst.renderVals(); apply(false); }); };
+    apply(true);
+    cur = { kind, inst };
+    if (inst.componentDidMount) inst.componentDidMount();
+  }
+  const mq = window.matchMedia('(max-width: ' + cfg.breakpoint + 'px)');
+  const pickKind = () => (mq.matches ? 'mobile' : 'desktop');
+  mount(pickKind());
+  mq.addEventListener('change', () => { const k = pickKind(); if (!cur || cur.kind !== k) mount(k); });
+}
+
+
+window.DC1 = class extends DCLogic {
+  constructor(p){ super(p); this.state = { amount: 100000, dir: 'x2n' }; }
+  componentDidMount() {
+    this.startVid();
+  }
+  startVid() {
+    const v = this.vid; if (!v) return;
+    v.muted = true; v.defaultMuted = true; v.setAttribute('muted', ''); v.playsInline = true; v.loop = true;
+    const go = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+    go(); v.addEventListener('loadeddata', go, { once: true }); v.addEventListener('canplay', go, { once: true });
+    if (!this.kick) { this.kick = go; document.addEventListener('pointerdown', go, { once: true }); document.addEventListener('scroll', go, { once: true, passive: true }); }
+  }
+  openDd(w) {
+    const next = this.state.dd === w ? null : w;
+    this.setState({ dd: next });
+    if (next && !this.ddOff) {
+      this.ddOff = (e) => { if (!(e.target.closest && e.target.closest('.dd'))) this.setState({ dd: null }); };
+      document.addEventListener('pointerdown', this.ddOff);
+    }
+  }
+  pick(dir) { this.setState({ dd: null }); this.go(this.state.amount, dir); }
+  calc(amount, dir) { const rate = this.props.rate ?? 2.265; const a = Number(amount) || 0; return Math.round(dir === 'x2n' ? a * rate : a / rate); }
+  go(amount, dir) {
+    const prev = this.state.dir;
+    if (dir !== prev) this.spin = (this.spin || 0) + 180;
+    this.disp = null;
+    this.setState({ amount, dir });
+  }
+  componentWillUnmount() { if (this.ddOff) document.removeEventListener('pointerdown', this.ddOff); if (this.loops) this.loops.forEach((a) => a.cancel()); if (this.fanRaf) cancelAnimationFrame(this.fanRaf); if (this.io) this.io.disconnect(); if (this.secIo) this.secIo.disconnect(); if (this.raf) cancelAnimationFrame(this.raf); }
+  setupFan(el) {
+    if (this.io) this.io.disconnect();
+    this.fan = el; if (!el) return;
+    if (typeof IntersectionObserver === 'undefined') { el.style.setProperty('--open', '1'); return; }
+    this.io = new IntersectionObserver((es) => { es.forEach((e) => {
+      if (e.intersectionRatio >= 0.3) { if (this.fanTo !== 1) this.tweenFan(1); }
+      else if (!e.isIntersecting) { if (this.fanRaf) cancelAnimationFrame(this.fanRaf); this.fanTo = 0; this.fanOpen = 0; el.style.setProperty('--open', '0'); }
+    }); }, { threshold: [0, 0.3, 0.6] });
+    this.io.observe(el);
+  }
+  tweenFan(to) {
+    const el = this.fan; if (!el) return; this.fanTo = to;
+    if (this.fanRaf) cancelAnimationFrame(this.fanRaf);
+    const from = this.fanOpen || 0, t0 = performance.now();
+    const step = (now) => { const k = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - k, 3); this.fanOpen = from + (to - from) * e; el.style.setProperty('--open', this.fanOpen.toFixed(3)); if (k < 1) this.fanRaf = requestAnimationFrame(step); };
+    this.fanRaf = requestAnimationFrame(step);
+  }
+  toggleFaq(d) {
+    const open = !d.open;
+    if (open && this.root) this.root.querySelectorAll('details[data-faq][open]').forEach((o) => { if (o !== d) this.animFaq(o, false); });
+    this.animFaq(d, open);
+  }
+  animFaq(d, open) {
+    const start = d.offsetHeight;
+    if (d._a) { d._a.cancel(); d._a = null; }
+    (d._b || []).forEach((x) => x.cancel()); d._b = null;
+    let end;
+    if (open) { d.open = true; end = d.offsetHeight; }
+    else { const cs = getComputedStyle(d), sm = d.querySelector('summary'); end = sm.offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth); }
+    if (!d.animate) { d.open = open; return; }
+    d.style.overflow = 'hidden'; d.style.boxSizing = 'border-box';
+    const dur = open ? 380 : 320, ease = 'cubic-bezier(.4,0,.2,1)';
+    const a = d.animate([{ height: start + 'px' }, { height: end + 'px' }], { duration: dur, easing: ease });
+    const body = [...d.children].filter((c) => c.tagName !== 'SUMMARY');
+    d._b = body.map((c) => c.animate(open
+      ? [{ opacity: 0, transform: 'translateY(-4px)', offset: 0 }, { opacity: 0, transform: 'translateY(-4px)', offset: 0.2 }, { opacity: 1, transform: 'none', offset: 1 }]
+      : [{ opacity: 1, offset: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 0, offset: 1 }], { duration: dur, easing: 'ease-out', fill: 'both' }));
+    const pm = d.querySelector('.pm');
+    if (pm) d._b.push(pm.animate([{ transform: open ? 'rotate(0deg)' : 'rotate(45deg)' }, { transform: open ? 'rotate(45deg)' : 'rotate(0deg)' }], { duration: dur, easing: ease, fill: 'both' }));
+    d._a = a;
+    a.onfinish = () => { d._a = null; d.style.overflow = ''; d.style.boxSizing = ''; if (!open) d.open = false; (d._b || []).forEach((x) => x.cancel()); d._b = null; };
+  }
+  startLoops() {
+    const r = this.root; if (!r || this.loops) return; this.loops = [];
+    const A = (el, kf, o) => { if (el && el.animate) this.loops.push(el.animate(kf, o)); };
+    r.querySelectorAll('.spane img').forEach((im, i) => A(im, [
+      { objectPosition: '50% 0%', offset: 0 }, { objectPosition: '50% 0%', offset: 0.12 },
+      { objectPosition: '50% 100%', offset: 0.5 }, { objectPosition: '50% 100%', offset: 0.7 },
+      { objectPosition: '50% 0%', offset: 1 }], { duration: 11000, iterations: Infinity, easing: 'ease-in-out', delay: -i * 3600 }));
+    r.querySelectorAll('.tnote').forEach((el) => A(el, [
+      { opacity: 0, transform: 'translateY(-14px) scale(.95)', offset: 0 }, { opacity: 1, transform: 'none', offset: 0.12 },
+      { opacity: 1, transform: 'none', offset: 0.82 }, { opacity: 0, transform: 'translateY(-8px) scale(.97)', offset: 0.94 },
+      { opacity: 0, transform: 'translateY(-8px) scale(.97)', offset: 1 }], { duration: 5500, iterations: Infinity, easing: 'cubic-bezier(.2,.8,.2,1)', delay: -700 }));
+    r.querySelectorAll('.h3chip').forEach((el, i) => A(el, [{ transform: 'translateY(0)' }, { transform: 'translateY(-7px)' }, { transform: 'translateY(0)' }], { duration: 6000, iterations: Infinity, easing: 'ease-in-out', delay: -i * 800 }));
+    r.querySelectorAll('.chat').forEach((c) => c.querySelectorAll('.sbub').forEach((b, i) => { const a = 0.04 + i * 0.13, e = a + 0.05; A(b, [
+      { opacity: 0, transform: 'translateY(10px)', offset: 0 }, { opacity: 0, transform: 'translateY(10px)', offset: a },
+      { opacity: 1, transform: 'none', offset: e }, { opacity: 1, transform: 'none', offset: 0.9 },
+      { opacity: 0, transform: 'none', offset: 0.97 }, { opacity: 0, transform: 'none', offset: 1 }], { duration: 11000, iterations: Infinity, easing: 'ease-out' }); }));
+    r.querySelectorAll('details[data-faq]').forEach((d) => { const s = d.querySelector('summary'); if (s) s.addEventListener('click', (e) => { e.preventDefault(); this.toggleFaq(d); }); });
+    r.querySelectorAll('.h3paths path').forEach((el) => A(el, [{ strokeDashoffset: 0 }, { strokeDashoffset: -200 }], { duration: 18000, iterations: Infinity }));
+  }
+
+  setupSec(el) {
+    if (this.secIo) this.secIo.disconnect();
+    this.secEl = el; if (!el || typeof IntersectionObserver === 'undefined') return;
+    this.secIo = new IntersectionObserver((es) => { es.forEach((e) => {
+      if (e.isIntersecting && !this.secShown) {
+        this.secShown = true;
+        el.querySelectorAll('.sico').forEach((svg, t) => svg.querySelectorAll('path,rect').forEach((p, i) => { if (p.animate) p.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 1500, delay: t * 150 + i * 220, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'backwards' }); }));
+      } else if (!e.isIntersecting) this.secShown = false;
+    }); }, { rootMargin: '0px 0px 80px 0px' });
+    this.secIo.observe(el);
+  }
+  renderVals() {
+    const rate = this.props.rate ?? 2.265;
+    const a = Number(this.state.amount) || 0;
+    const x2n = this.state.dir === 'x2n';
+    const fmt = (n, d) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    return {
+      amount: this.state.amount,
+      cur: x2n ? 'NGN' : 'XOF',
+      received: fmt(this.disp ?? Math.round(x2n ? a * rate : a / rate), 0),
+      swapRot: (this.spin || 0) + 'deg',
+      rateLine: '1 XOF ≈ ' + fmt(rate, 4) + ' NGN',
+      from: x2n ? 'XOF' : 'NGN', to: x2n ? 'NGN' : 'XOF',
+      fromIsX: x2n ? 'block' : 'none', fromIsN: x2n ? 'none' : 'block',
+      toIsX: x2n ? 'none' : 'block', toIsN: x2n ? 'block' : 'none',
+      fromLbl: x2n ? 'FCFA' : 'Naira', toLbl: x2n ? 'Naira' : 'FCFA',
+      ddFromOpen: this.state.dd === 'from' ? 'true' : 'false', ddToOpen: this.state.dd === 'to' ? 'true' : 'false',
+      ddFromDisp: this.state.dd === 'from' ? 'flex' : 'none', ddToDisp: this.state.dd === 'to' ? 'flex' : 'none',
+      ddFromRot: this.state.dd === 'from' ? '180deg' : '0deg', ddToRot: this.state.dd === 'to' ? '180deg' : '0deg',
+      onDdFrom: () => this.openDd('from'), onDdTo: () => this.openDd('to'),
+      fromIsXSel: x2n ? 'true' : 'false', fromIsNSel: x2n ? 'false' : 'true', toIsXSel: x2n ? 'false' : 'true', toIsNSel: x2n ? 'true' : 'false',
+      fromChkX: x2n ? 'flex' : 'none', fromChkN: x2n ? 'none' : 'flex', toChkX: x2n ? 'none' : 'flex', toChkN: x2n ? 'flex' : 'none',
+      pickFromX: () => this.pick('x2n'), pickFromN: () => this.pick('n2x'), pickToX: () => this.pick('n2x'), pickToN: () => this.pick('x2n'),
+      onSwap: () => this.go(this.state.amount, x2n ? 'n2x' : 'x2n'),
+      onAmount: (e) => this.go(e.target.value, this.state.dir),
+      vidRef: (el) => { if (el && el !== this.vid) { this.vid = el; this.startVid(); } },
+      secRef: (el) => { if (el !== this.secEl) this.setupSec(el); },
+      secCls: this.state.secIn ? 'sec-in' : '',
+      rootRef: (el) => { if (el && el !== this.root) { this.root = el; setTimeout(() => this.startLoops(), 0); } },
+      fanRef: (el) => { if (el !== this.fan) this.setupFan(el); },
+      onFanMove: (e) => {
+        if (!this.fan) return;
+        const r = this.fan.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        const st = this.fan.style;
+        st.setProperty('--tx', (x * 2 - 1).toFixed(3)); st.setProperty('--ty', (y * 2 - 1).toFixed(3));
+        st.setProperty('--gx', (x * 100).toFixed(1) + '%'); st.setProperty('--gy', (y * 100).toFixed(1) + '%');
+      },
+      onFanLeave: () => { if (!this.fan) return; const st = this.fan.style; st.setProperty('--tx', '0'); st.setProperty('--ty', '0'); st.setProperty('--gx', '50%'); st.setProperty('--gy', '30%'); }
+    };
+  }
+}
+
+
+window.DC2 = class extends DCLogic {
+  constructor(p){ super(p); this.state = { amount: 100000, dir: 'x2n', menu: false }; }
+  componentDidMount() {
+    this.startVid();
+  }
+  startVid() {
+    const v = this.vid; if (!v) return;
+    v.muted = true; v.defaultMuted = true; v.setAttribute('muted', ''); v.playsInline = true; v.loop = true;
+    const go = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+    go(); v.addEventListener('loadeddata', go, { once: true }); v.addEventListener('canplay', go, { once: true });
+    if (!this.kick) { this.kick = go; document.addEventListener('pointerdown', go, { once: true }); document.addEventListener('scroll', go, { once: true, passive: true }); }
+  }
+  openDd(w) {
+    const next = this.state.dd === w ? null : w;
+    this.setState({ dd: next });
+    if (next && !this.ddOff) {
+      this.ddOff = (e) => { if (!(e.target.closest && e.target.closest('.dd'))) this.setState({ dd: null }); };
+      document.addEventListener('pointerdown', this.ddOff);
+    }
+  }
+  pick(dir) { this.setState({ dd: null }); this.go(this.state.amount, dir); }
+  calc(amount, dir) { const rate = this.props.rate ?? 2.265; const a = Number(amount) || 0; return Math.round(dir === 'x2n' ? a * rate : a / rate); }
+  go(amount, dir) {
+    const prev = this.state.dir;
+    if (dir !== prev) this.spin = (this.spin || 0) + 180;
+    this.disp = null;
+    this.setState({ amount, dir });
+  }
+  componentWillUnmount() { if (this.urIo) this.urIo.disconnect(); if (this.ddOff) document.removeEventListener('pointerdown', this.ddOff); if (this.loops) this.loops.forEach((a) => a.cancel()); if (this.fanRaf) cancelAnimationFrame(this.fanRaf); if (this.io) this.io.disconnect(); if (this.secIo) this.secIo.disconnect(); if (this.railT) clearInterval(this.railT); if (this.raf) cancelAnimationFrame(this.raf); }
+  setupFan(el) {
+    if (this.io) this.io.disconnect();
+    this.fan = el; if (!el) return;
+    if (typeof IntersectionObserver === 'undefined') { el.style.setProperty('--open', '1'); return; }
+    this.io = new IntersectionObserver((es) => { es.forEach((e) => {
+      if (e.intersectionRatio >= 0.3) { if (this.fanTo !== 1) this.tweenFan(1); }
+      else if (!e.isIntersecting) { if (this.fanRaf) cancelAnimationFrame(this.fanRaf); this.fanTo = 0; this.fanOpen = 0; el.style.setProperty('--open', '0'); }
+    }); }, { threshold: [0, 0.3, 0.6] });
+    this.io.observe(el);
+  }
+  tweenFan(to) {
+    const el = this.fan; if (!el) return; this.fanTo = to;
+    if (this.fanRaf) cancelAnimationFrame(this.fanRaf);
+    const from = this.fanOpen || 0, t0 = performance.now();
+    const step = (now) => { const k = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - k, 3); this.fanOpen = from + (to - from) * e; el.style.setProperty('--open', this.fanOpen.toFixed(3)); if (k < 1) this.fanRaf = requestAnimationFrame(step); };
+    this.fanRaf = requestAnimationFrame(step);
+  }
+  toggleFaq(d) {
+    const open = !d.open;
+    if (open && this.root) this.root.querySelectorAll('details[data-faq][open]').forEach((o) => { if (o !== d) this.animFaq(o, false); });
+    this.animFaq(d, open);
+  }
+  animFaq(d, open) {
+    const start = d.offsetHeight;
+    if (d._a) { d._a.cancel(); d._a = null; }
+    (d._b || []).forEach((x) => x.cancel()); d._b = null;
+    let end;
+    if (open) { d.open = true; end = d.offsetHeight; }
+    else { const cs = getComputedStyle(d), sm = d.querySelector('summary'); end = sm.offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth); }
+    if (!d.animate) { d.open = open; return; }
+    d.style.overflow = 'hidden'; d.style.boxSizing = 'border-box';
+    const dur = open ? 380 : 320, ease = 'cubic-bezier(.4,0,.2,1)';
+    const a = d.animate([{ height: start + 'px' }, { height: end + 'px' }], { duration: dur, easing: ease });
+    const body = [...d.children].filter((c) => c.tagName !== 'SUMMARY');
+    d._b = body.map((c) => c.animate(open
+      ? [{ opacity: 0, transform: 'translateY(-4px)', offset: 0 }, { opacity: 0, transform: 'translateY(-4px)', offset: 0.2 }, { opacity: 1, transform: 'none', offset: 1 }]
+      : [{ opacity: 1, offset: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 0, offset: 1 }], { duration: dur, easing: 'ease-out', fill: 'both' }));
+    const pm = d.querySelector('.pm');
+    if (pm) d._b.push(pm.animate([{ transform: open ? 'rotate(0deg)' : 'rotate(45deg)' }, { transform: open ? 'rotate(45deg)' : 'rotate(0deg)' }], { duration: dur, easing: ease, fill: 'both' }));
+    d._a = a;
+    a.onfinish = () => { d._a = null; d.style.overflow = ''; d.style.boxSizing = ''; if (!open) d.open = false; (d._b || []).forEach((x) => x.cancel()); d._b = null; };
+  }
+  startLoops() {
+    const r = this.root; if (!r || this.loops) return; this.loops = [];
+    const A = (el, kf, o) => { if (el && el.animate) this.loops.push(el.animate(kf, o)); };
+    r.querySelectorAll('.spane img').forEach((im, i) => A(im, [
+      { objectPosition: '50% 0%', offset: 0 }, { objectPosition: '50% 0%', offset: 0.12 },
+      { objectPosition: '50% 100%', offset: 0.5 }, { objectPosition: '50% 100%', offset: 0.7 },
+      { objectPosition: '50% 0%', offset: 1 }], { duration: 11000, iterations: Infinity, easing: 'ease-in-out', delay: -i * 3600 }));
+    r.querySelectorAll('.tnote').forEach((el) => A(el, [
+      { opacity: 0, transform: 'translateY(-14px) scale(.95)', offset: 0 }, { opacity: 1, transform: 'none', offset: 0.12 },
+      { opacity: 1, transform: 'none', offset: 0.82 }, { opacity: 0, transform: 'translateY(-8px) scale(.97)', offset: 0.94 },
+      { opacity: 0, transform: 'translateY(-8px) scale(.97)', offset: 1 }], { duration: 5500, iterations: Infinity, easing: 'cubic-bezier(.2,.8,.2,1)', delay: -700 }));
+    r.querySelectorAll('.h3chip').forEach((el, i) => A(el, [{ transform: 'translateY(0)' }, { transform: 'translateY(-7px)' }, { transform: 'translateY(0)' }], { duration: 6000, iterations: Infinity, easing: 'ease-in-out', delay: -i * 800 }));
+    r.querySelectorAll('.chat').forEach((c) => c.querySelectorAll('.sbub').forEach((b, i) => { const a = 0.04 + i * 0.13, e = a + 0.05; A(b, [
+      { opacity: 0, transform: 'translateY(10px)', offset: 0 }, { opacity: 0, transform: 'translateY(10px)', offset: a },
+      { opacity: 1, transform: 'none', offset: e }, { opacity: 1, transform: 'none', offset: 0.9 },
+      { opacity: 0, transform: 'none', offset: 0.97 }, { opacity: 0, transform: 'none', offset: 1 }], { duration: 11000, iterations: Infinity, easing: 'ease-out' }); }));
+    r.querySelectorAll('details[data-faq]').forEach((d) => { const s = d.querySelector('summary'); if (s) s.addEventListener('click', (e) => { e.preventDefault(); this.toggleFaq(d); }); });
+    const ur = r.querySelector('.usages-rail');
+    const track = (el, key, n) => { if (el) el.addEventListener('scroll', () => { const w = (el.firstElementChild ? el.firstElementChild.offsetWidth : 230) + 12; const max = el.scrollWidth - el.clientWidth; const i = el.scrollLeft >= max - 4 ? n - 1 : Math.max(0, Math.min(n - 1, Math.round(el.scrollLeft / w))); if (i !== (this.state[key] || 0)) this.setState({ [key]: i }); }, { passive: true }); };
+    track(ur, 'usIdx', 5);
+    track(r.querySelector('.cards-rail'), 'cdIdx', 4);
+    if (ur && typeof IntersectionObserver !== 'undefined') {
+      this.urIo = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting && ur.scrollLeft < 4 && !this.urNudged) {
+          this.urNudged = true;
+          [...ur.children].forEach((li) => li.animate && li.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-56px)', offset: 0.45 }, { transform: 'translateX(0)' }], { duration: 1100, delay: 350, easing: 'cubic-bezier(.4,0,.2,1)' }));
+        } else if (!e.isIntersecting) this.urNudged = false;
+      }), { threshold: 0.6 });
+      this.urIo.observe(ur);
+    }
+    r.querySelectorAll('.h3paths path').forEach((el) => A(el, [{ strokeDashoffset: 0 }, { strokeDashoffset: -200 }], { duration: 18000, iterations: Infinity }));
+  }
+
+  setupRail(el) {
+    this.rail = el; if (!el) return;
+    const w = () => (el.firstElementChild ? el.firstElementChild.offsetWidth : 272) + 12;
+    el.addEventListener('pointerdown', () => { this.railHold = Date.now() + 7000; }, { passive: true });
+    el.addEventListener('scroll', () => { const i = Math.max(0, Math.min(2, Math.round(el.scrollLeft / w()))); if (i !== (this.state.stepIdx || 0)) this.setState({ stepIdx: i }); }, { passive: true });
+    if (!this.railT) this.railT = setInterval(() => {
+      const r = this.rail; if (!r || Date.now() < (this.railHold || 0)) return;
+      const max = r.scrollWidth - r.clientWidth; const next = r.scrollLeft + w() > max + 4 ? 0 : r.scrollLeft + w();
+      r.scrollTo({ left: next, behavior: 'smooth' });
+    }, 3200);
+  }
+  setupSec(el) {
+    if (this.secIo) this.secIo.disconnect();
+    this.secEl = el; if (!el || typeof IntersectionObserver === 'undefined') return;
+    this.secIo = new IntersectionObserver((es) => { es.forEach((e) => {
+      if (e.isIntersecting && !this.secShown) {
+        this.secShown = true;
+        el.querySelectorAll('.sico').forEach((svg, t) => svg.querySelectorAll('path,rect').forEach((p, i) => { if (p.animate) p.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 1500, delay: t * 150 + i * 220, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'backwards' }); }));
+      } else if (!e.isIntersecting) this.secShown = false;
+    }); }, { rootMargin: '0px 0px 80px 0px' });
+    this.secIo.observe(el);
+  }
+  renderVals() {
+    const rate = this.props.rate ?? 2.265;
+    const a = Number(this.state.amount) || 0;
+    const x2n = this.state.dir === 'x2n';
+    const fmt = (n, d) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    const ios = typeof navigator !== 'undefined' && /iPhone|iPad|iPod/.test(navigator.userAgent);
+    return {
+      amount: this.state.amount,
+      cur: x2n ? 'NGN' : 'XOF',
+      received: fmt(this.disp ?? Math.round(x2n ? a * rate : a / rate), 0),
+      swapRot: (this.spin || 0) + 'deg',
+      rateLine: '1 XOF ≈ ' + fmt(rate, 4) + ' NGN',
+      from: x2n ? 'XOF' : 'NGN', to: x2n ? 'NGN' : 'XOF',
+      fromIsX: x2n ? 'block' : 'none', fromIsN: x2n ? 'none' : 'block',
+      toIsX: x2n ? 'none' : 'block', toIsN: x2n ? 'block' : 'none',
+      fromLbl: x2n ? 'FCFA' : 'Naira', toLbl: x2n ? 'Naira' : 'FCFA',
+      ddFromOpen: this.state.dd === 'from' ? 'true' : 'false', ddToOpen: this.state.dd === 'to' ? 'true' : 'false',
+      ddFromDisp: this.state.dd === 'from' ? 'flex' : 'none', ddToDisp: this.state.dd === 'to' ? 'flex' : 'none',
+      ddFromRot: this.state.dd === 'from' ? '180deg' : '0deg', ddToRot: this.state.dd === 'to' ? '180deg' : '0deg',
+      onDdFrom: () => this.openDd('from'), onDdTo: () => this.openDd('to'),
+      fromIsXSel: x2n ? 'true' : 'false', fromIsNSel: x2n ? 'false' : 'true', toIsXSel: x2n ? 'false' : 'true', toIsNSel: x2n ? 'true' : 'false',
+      fromChkX: x2n ? 'flex' : 'none', fromChkN: x2n ? 'none' : 'flex', toChkX: x2n ? 'none' : 'flex', toChkN: x2n ? 'flex' : 'none',
+      pickFromX: () => this.pick('x2n'), pickFromN: () => this.pick('n2x'), pickToX: () => this.pick('n2x'), pickToN: () => this.pick('x2n'),
+      onSwap: () => this.go(this.state.amount, x2n ? 'n2x' : 'x2n'),
+      onAmount: (e) => this.go(e.target.value, this.state.dir),
+      vidRef: (el) => { if (el && el !== this.vid) { this.vid = el; this.startVid(); } },
+      railRef: (el) => { if (el && el !== this.rail) this.setupRail(el); },
+      u0w: (this.state.usIdx || 0) === 0 ? '18px' : '6px', u0c: (this.state.usIdx || 0) === 0 ? '#0C0C0C' : '#D2D2CE', u1w: (this.state.usIdx || 0) === 1 ? '18px' : '6px', u1c: (this.state.usIdx || 0) === 1 ? '#0C0C0C' : '#D2D2CE', u2w: (this.state.usIdx || 0) === 2 ? '18px' : '6px', u2c: (this.state.usIdx || 0) === 2 ? '#0C0C0C' : '#D2D2CE', u3w: (this.state.usIdx || 0) === 3 ? '18px' : '6px', u3c: (this.state.usIdx || 0) === 3 ? '#0C0C0C' : '#D2D2CE', u4w: (this.state.usIdx || 0) === 4 ? '18px' : '6px', u4c: (this.state.usIdx || 0) === 4 ? '#0C0C0C' : '#D2D2CE',
+      c0w: (this.state.cdIdx || 0) === 0 ? '18px' : '6px', c0c: (this.state.cdIdx || 0) === 0 ? '#0C0C0C' : '#D2D2CE', c1w: (this.state.cdIdx || 0) === 1 ? '18px' : '6px', c1c: (this.state.cdIdx || 0) === 1 ? '#0C0C0C' : '#D2D2CE', c2w: (this.state.cdIdx || 0) === 2 ? '18px' : '6px', c2c: (this.state.cdIdx || 0) === 2 ? '#0C0C0C' : '#D2D2CE', c3w: (this.state.cdIdx || 0) === 3 ? '18px' : '6px', c3c: (this.state.cdIdx || 0) === 3 ? '#0C0C0C' : '#D2D2CE',
+      d0w: (this.state.stepIdx || 0) === 0 ? '18px' : '6px', d1w: this.state.stepIdx === 1 ? '18px' : '6px', d2w: this.state.stepIdx === 2 ? '18px' : '6px',
+      d0c: (this.state.stepIdx || 0) === 0 ? '#C1FF99' : '#3A3A3A', d1c: this.state.stepIdx === 1 ? '#C1FF99' : '#3A3A3A', d2c: this.state.stepIdx === 2 ? '#C1FF99' : '#3A3A3A',
+      rootRef: (el) => { if (el && el !== this.root) { this.root = el; setTimeout(() => this.startLoops(), 0); } },
+      secRef: (el) => { if (el !== this.secEl) this.setupSec(el); },
+      secCls: this.state.secIn ? 'sec-in' : '',
+      fanRef: (el) => { if (el !== this.fan) this.setupFan(el); },
+      menuOpen: this.state.menu ? 'true' : 'false',
+      menuDisp: this.state.menu ? 'flex' : 'none',
+      menuIcon: this.state.menu ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
+      onMenu: () => this.setState({ menu: !this.state.menu }),
+      onClose: () => this.setState({ menu: false }),
+      storeUrl: ''
+    };
+  }
+}
+
+DCMount({ breakpoint: 820, desktop: ['tpl-desktop', window.DC1], mobile: ['tpl-mobile', window.DC2], props: { rate: 2.265 } });
+</script>
+</body>
+</html>
