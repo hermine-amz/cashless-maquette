@@ -58,21 +58,26 @@ section[id]{scroll-margin-top:80px}
 .htop{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;position:relative;z-index:3}
 .hero h1{font-family:Urbanist,sans-serif;font-weight:800;font-size:84px;line-height:1.04;letter-spacing:-.045em;margin:0;max-width:1000px}
 .hero h1 mark{background:linear-gradient(transparent 12%,#C1FF99 12%,#C1FF99 94%,transparent 94%);color:inherit;padding:0 .12em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.stage{position:relative;max-width:1100px;margin:40px auto 0}
-.frame{position:relative;aspect-ratio:1100/600;border-radius:32px;overflow:hidden;background:#D9D6D1;box-shadow:0 40px 80px -40px rgba(12,12,12,.35)}
-.scene{position:absolute;width:120%;left:-15.4%;top:0;margin-top:-23.1%;aspect-ratio:1600/1500}
-.scene img{position:absolute;display:block;user-select:none;-webkit-user-drag:none}
-.scene .base{inset:0;width:100%;height:100%}
-.hc{opacity:0;z-index:0}
-.hc.on{opacity:1;z-index:2;transition:opacity .6s ease}
-.hc.prev{opacity:1;z-index:1}
-.fl{position:absolute;z-index:4;display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 18px 40px -16px rgba(12,12,12,.3);border:1px solid #EEECEA}
+.stage{position:relative;max-width:1100px;height:560px;margin:24px auto 0}
+.bigw{position:absolute;left:50%;top:50%;transform:translate(-50%,-56%);width:100vw;text-align:center;pointer-events:none;z-index:0}
+.bigw span{display:block;font-family:'Titillium Web',sans-serif;font-weight:700;font-size:clamp(150px,23vw,360px);line-height:.8;letter-spacing:-.05em;color:#0C0C0C;white-space:nowrap}
+.bigw .s{clip-path:inset(0 0 46% 0)}
+.bigw .b{position:absolute;inset:0;filter:blur(16px);opacity:.55;clip-path:inset(54% 0 0 0)}
+.halo{position:absolute;left:50%;top:50%;width:620px;height:420px;transform:translate(-50%,-50%);border-radius:50%;filter:blur(40px);opacity:.55;transition:background .8s ease;z-index:1}
+.c3{position:absolute;left:50%;top:50%;width:470px;margin:-143px 0 0 -235px;aspect-ratio:800/486;perspective:1300px;z-index:2}
+.c3 .tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.c3 .hc{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;z-index:0;filter:drop-shadow(0 40px 40px rgba(12,12,12,.35));user-select:none;-webkit-user-drag:none}
+.c3 .hc.on{opacity:1;z-index:2;transition:opacity .7s ease}
+.c3 .hc.prev{opacity:1;z-index:1}
+.c3 .gl{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;-webkit-mask:url(../assets/card-green.webp) center/100% 100% no-repeat;mask:url(../assets/card-green.webp) center/100% 100% no-repeat}
+.c3 .shine{position:absolute;top:-10%;bottom:-10%;left:0;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-120%) skewX(-18deg)}
+.fl{position:absolute;z-index:4;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 18px 40px -18px rgba(12,12,12,.3),inset 0 1px 0 rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.7)}
 .fl i{width:40px;height:40px;border-radius:12px;background:#0C0C0C;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
 .fl.f1 i,.fl.f3 i{background:#C1FF99;color:#0C0C0C}
 .fl b{display:block;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px}
 .fl small{display:block;font-size:12px;color:#777;font-weight:500}
 .fl em{font-style:normal;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px;margin-left:8px}
-.fl.f0{left:-3%;top:14%}.fl.f1{right:-3%;top:10%}.fl.f2{left:4%;bottom:12%}.fl.f3{right:3%;bottom:18%}
+.fl.f0{left:4%;top:8%}.fl.f1{right:3%;top:16%}.fl.f2{left:9%;bottom:10%}.fl.f3{right:8%;bottom:6%}
 .hbot{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:44px;position:relative;z-index:3}
 .hbot .lead{max-width:680px}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:24px 0 28px;padding:0;list-style:none}
@@ -185,13 +190,14 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
   .pill{font-size:14px;padding:10px 16px}
   .hero{padding:20px 0 56px}
   .hero h1{font-size:44px;line-height:1.08}
-  .stage{margin-top:24px}
-  .frame{aspect-ratio:4/5;border-radius:24px}
-  .scene{width:230%;left:-75.4%;margin-top:-34%}
+  .stage{height:400px;margin-top:12px}
+  .bigw span{font-size:27vw}
+  .halo{width:320px;height:260px}
+  .c3{width:280px;margin:-85px 0 0 -140px}
   .fl{padding:8px 10px 8px 8px;border-radius:14px;gap:8px}
   .fl i{width:28px;height:28px;border-radius:9px}.fl i svg{width:15px;height:15px}
   .fl b{font-size:12px}.fl small{display:none}.fl em{font-size:12px;margin-left:2px}
-  .fl.f0{left:10px;top:14px}.fl.f1{right:10px;top:66px}.fl.f2,.fl.f3{display:none}
+  .fl.f0{left:0;top:8px}.fl.f1{right:0;bottom:14px;top:auto}.fl.f2,.fl.f3{display:none}
   .hbot{margin-top:32px}
   .lead{font-size:16px}
   .chips li{font-size:13px;padding:7px 12px}
@@ -252,7 +258,9 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <ol class="crumbs"><li><a href="../">Accueil</a></li><li aria-current="page">Carte virtuelle</li></ol>
 <div class="htop"><p class="k">Carte virtuelle Visa et Mastercard</p><h1>Payez en ligne, <mark>partout dans le monde.</mark></h1></div>
 <div class="stage">
-<div class="frame"><div class="scene"><img class="base" src="../assets/hand.webp" alt="Une main tient la carte virtuelle Cashless" width="1600" height="1500" fetchpriority="high"><img class="hc on" src="../assets/hand-card-green.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"><img class="hc" src="../assets/hand-card-black.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"><img class="hc" src="../assets/hand-card-blue.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"><img class="hc" src="../assets/hand-card-pink.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"><img class="hc" src="../assets/hand-card-purple.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"><img class="hc" src="../assets/hand-card-grey.webp" alt="" aria-hidden="true" style="left:40.250%;top:33.867%;width:28.562%;height:21.800%"></div></div>
+<div class="bigw" aria-hidden="true"><span class="s">cashless</span><span class="b">cashless</span></div>
+<div class="halo" aria-hidden="true"></div>
+<div class="c3"><div class="tilt"><img class="hc on" src="../assets/card-green.webp" data-c="#3DDC84" alt="Carte virtuelle Cashless verte" width="800" height="486" fetchpriority="high"><img class="hc" src="../assets/card-black.webp" data-c="#141414" alt="Carte virtuelle Cashless noire" width="800" height="486"><img class="hc" src="../assets/card-blue.webp" data-c="#2D5BFF" alt="Carte virtuelle Cashless bleue" width="800" height="486"><img class="hc" src="../assets/card-pink.webp" data-c="#F25CB0" alt="Carte virtuelle Cashless rose" width="800" height="486"><img class="hc" src="../assets/card-purple.webp" data-c="#8B3DFF" alt="Carte virtuelle Cashless violette" width="800" height="486"><img class="hc" src="../assets/card-grey.webp" data-c="#9A9A9A" alt="Carte virtuelle Cashless grise" width="800" height="486"><div class="gl" aria-hidden="true"><i class="shine"></i></div></div></div>
 <div class="fl f0" aria-hidden="true"><i><svg viewBox="0 4.03 24 15.94" width="20" height="20" fill="currentColor"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></i><span><b>Meta Ads</b><small>Payé</small></span><em>−45,00 $</em></div><div class="fl f1" aria-hidden="true"><i><svg viewBox="0 1.1 24 21.8" width="20" height="20" fill="currentColor"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.525.13.12.174.09.336-.12.48-.256.19-.6.41-1.006.654-1.244.743-2.64 1.316-4.185 1.726a17.617 17.617 0 01-10.951-.577 17.88 17.88 0 01-5.43-3.35c-.1-.074-.151-.15-.151-.22 0-.047.021-.09.051-.13zm6.565-6.218c0-1.005.247-1.863.743-2.577.495-.71 1.17-1.25 2.04-1.615.796-.335 1.756-.575 2.912-.72.39-.046 1.033-.103 1.92-.174v-.37c0-.93-.105-1.558-.3-1.875-.302-.43-.78-.65-1.44-.65h-.182c-.48.046-.896.196-1.246.46-.35.27-.575.63-.675 1.096-.06.3-.206.465-.435.51l-2.52-.315c-.248-.06-.372-.18-.372-.39 0-.046.007-.09.022-.15.247-1.29.855-2.25 1.82-2.88.976-.616 2.1-.975 3.39-1.05h.54c1.65 0 2.957.434 3.888 1.29.135.15.27.3.405.48.12.165.224.314.283.45.075.134.15.33.195.57.06.254.105.42.135.51.03.104.062.3.076.615.01.313.02.493.02.553v5.28c0 .376.06.72.165 1.036.105.313.21.54.315.674l.51.674c.09.136.136.256.136.36 0 .12-.06.226-.18.314-1.2 1.05-1.86 1.62-1.963 1.71-.165.135-.375.15-.63.045a6.062 6.062 0 01-.526-.496l-.31-.347a9.391 9.391 0 01-.317-.42l-.3-.435c-.81.886-1.603 1.44-2.4 1.665-.494.15-1.093.227-1.83.227-1.11 0-2.04-.343-2.76-1.034-.72-.69-1.08-1.665-1.08-2.94l-.05-.076zm3.753-.438c0 .566.14 1.02.425 1.364.285.34.675.512 1.155.512.045 0 .106-.007.195-.02.09-.016.134-.023.166-.023.614-.16 1.08-.553 1.424-1.178.165-.28.285-.58.36-.91.09-.32.12-.59.135-.8.015-.195.015-.54.015-1.005v-.54c-.84 0-1.484.06-1.92.18-1.275.36-1.92 1.17-1.92 2.43l-.035-.02zm9.162 7.027c.03-.06.075-.11.132-.17.362-.243.714-.41 1.05-.5a8.094 8.094 0 011.612-.24c.14-.012.28 0 .41.03.65.06 1.05.168 1.172.33.063.09.099.228.099.39v.15c0 .51-.149 1.11-.424 1.8-.278.69-.664 1.248-1.156 1.68-.073.06-.14.09-.197.09-.03 0-.06 0-.09-.012-.09-.044-.107-.12-.064-.24.54-1.26.806-2.143.806-2.64 0-.15-.03-.27-.087-.344-.145-.166-.55-.257-1.224-.257-.243 0-.533.016-.87.046-.363.045-.7.09-1 .135-.09 0-.148-.014-.18-.044-.03-.03-.036-.047-.02-.077 0-.017.006-.03.02-.063v-.06z"/></svg></i><span><b>Amazon</b><small>Payé</small></span><em>−23,90 $</em></div><div class="fl f2" aria-hidden="true"><i><svg viewBox="0 1.07 24 21.86" width="20" height="20" fill="currentColor"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg></i><span><b>Google Ads</b><small>Payé</small></span><em>−120,00 $</em></div><div class="fl f3" aria-hidden="true"><i><svg viewBox="0 6 24 12" width="20" height="20" fill="currentColor"><path d="M14.391 16.22c-.963.044-.865-.459-.302-1.234 1.32-1.768 3.82-4.236 3.906-5.982.151-2.283-2.143-3.026-4.501-3.004-1.645.022-3.344.492-4.501.906C5 8.315 2.489 10.576.909 13.076-.768 15.554-.216 17.923 3.322 18c2.716-.109 4.48-.862 6.32-1.802.01 0-5.086 1.453-6.958.383l-.008-.002c-.193-.11-.404-.264-.457-.683-.012-.885 1.46-1.802 2.283-2.097v-1.533a5.374 5.374 0 0 0 1.955.366 5.378 5.378 0 0 0 3.472-1.265c.037.13.056.278.044.447h.371c.048-.394-.172-.706-.172-.706-.333-.529-.915-.52-.915-.52s.315.137.529.466a4.953 4.953 0 0 1-4.665.932l1.21-1.2-.336-.874c2.435-.852 4.48-1.507 7.812-2.085l-.746-.624.389-.24c2.01.568 3.325.985 3.253 2.051a2.672 2.672 0 0 1-.202.611c-.584 1.158-2.326 3.09-3.029 3.898-.465.535-.92 1.06-1.245 1.562-.335.503-.54.971-.551 1.42.043 3.504 10.334-1.64 12.324-3.003-2.943 1.266-6.113 2.489-9.609 2.718Z"/></svg></i><span><b>Alibaba</b><small>Payé</small></span><em>−12,50 $</em></div>
 </div>
 <div class="hbot">
@@ -338,9 +346,27 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
   if (b) b.addEventListener('click', function(){ var o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
   document.querySelectorAll('.mmenu a').forEach(function(a){ a.addEventListener('click', function(){ m.classList.remove('open'); b.setAttribute('aria-expanded', false); }); });
   document.addEventListener('pointerdown', function(e){ var d = document.querySelector('.lang[open]'); if (d && !d.contains(e.target)) d.open = false; });
-  // hero: hand photo, card colour changes every 2 s
-  var hcs = document.querySelectorAll('.hc'), cur = 0;
-  setInterval(function(){ var old = hcs[cur]; hcs.forEach(function(h){ h.classList.remove('prev'); }); old.classList.remove('on'); old.classList.add('prev'); cur = (cur + 1) % hcs.length; hcs[cur].classList.add('on'); }, 2000);
+  // hero: 3D card, colour changes every 2 s with a light sweep
+  var hcs = document.querySelectorAll('.c3 .hc'), cur = 0, halo = document.querySelector('.halo'), shine = document.querySelector('.c3 .shine');
+  function setHalo(i){ halo.style.background = 'radial-gradient(closest-side,' + hcs[i].dataset.c + ',transparent)'; }
+  setHalo(0);
+  setInterval(function(){
+    var old = hcs[cur]; hcs.forEach(function(h){ h.classList.remove('prev'); }); old.classList.remove('on'); old.classList.add('prev');
+    cur = (cur + 1) % hcs.length; hcs[cur].classList.add('on'); setHalo(cur);
+    shine.animate([{ transform: 'translateX(-120%) skewX(-18deg)' }, { transform: 'translateX(220%) skewX(-18deg)' }], { duration: 900, easing: 'cubic-bezier(.4,0,.2,1)' });
+  }, 2000);
+  var stage = document.querySelector('.stage'), tilt = document.querySelector('.c3 .tilt');
+  var idle = tilt.animate([
+    { transform: 'rotateY(-16deg) rotateX(10deg) rotateZ(-4deg) translateY(0)' },
+    { transform: 'rotateY(14deg) rotateX(4deg) rotateZ(2deg) translateY(-14px)' },
+    { transform: 'rotateY(-16deg) rotateX(10deg) rotateZ(-4deg) translateY(0)' }
+  ], { duration: 8000, iterations: Infinity, easing: 'ease-in-out' });
+  stage.addEventListener('pointermove', function(e){
+    if (e.pointerType === 'touch') return;
+    var r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    idle.pause(); tilt.style.transform = 'rotateY(' + (x * 40).toFixed(2) + 'deg) rotateX(' + (-y * 26).toFixed(2) + 'deg) translateZ(20px)';
+  });
+  stage.addEventListener('pointerleave', function(){ tilt.style.transform = ''; idle.play(); });
   document.querySelectorAll('.fl').forEach(function(f, i){
     f.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(' + (i % 2 ? 12 : -12) + 'px)' }, { transform: 'translateY(0)' }], { duration: 4200 + i * 700, iterations: Infinity, easing: 'ease-in-out', delay: i * 300 });
   });
