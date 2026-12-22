@@ -480,6 +480,18 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .amts li:last-child{background:#0C0C0C;color:#fff;border-color:#0C0C0C}
 .cuph{justify-self:center;align-self:stretch;width:min(320px,100%);min-height:420px;overflow:hidden;border:9px solid #1E1E1E;border-bottom:0;border-radius:50px 50px 0 0;background:#1E1E1E;box-shadow:0 30px 70px -30px rgba(12,12,12,.45)}
 .cuph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:40px 40px 0 0}
+/* étapes repliables */
+.cst{margin:20px 0 0;display:flex;flex-direction:column;gap:8px;max-width:560px}
+.cs{background:#fff;border:1px solid #EEECEA;border-radius:14px}
+.cs summary{list-style:none;display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer}
+.cs summary::-webkit-details-marker{display:none}
+.cs summary em{flex:none;font-style:normal;width:28px;height:28px;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:14px}
+.cs summary b{flex:1;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px}
+.cs .pm{flex:none;transition:transform .3s}.cs[open] .pm{transform:rotate(45deg)}
+.cs p{margin:0;padding:0 14px 12px 54px;font-size:14px;line-height:1.5;color:#555}
+.cfrom{display:inline-flex;margin:16px 0 0;padding:9px 16px;border-radius:999px;background:#0C0C0C;color:#fff;font-size:15px}.cfrom b{color:#C1FF99;margin-left:.3em}
+.cr .cuph{position:relative;min-height:0;height:auto}.cr .cuph img{position:absolute;inset:0}
+@media (max-width:1080px){.cr .cuph{height:380px}}
 /* esim */
 .es{background:#0C0C0C;color:#fff}.es.sec{padding:64px 0 0;overflow:hidden}.es .k{color:#C1FF99}.es .lead{color:#BDBDBD}
 .es-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:stretch}
@@ -557,8 +569,8 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <section class="sec cr" id="credit">
 <div class="wrap cr-g">
 <div class="cr-t"><div class="sec-h rv"><p class="k">Crédit & internet</p><h2 class="h">Rechargez un numéro en quelques secondes.</h2><p class="lead">Du crédit d’appel ou un forfait internet, pour votre numéro ou celui d’un proche.</p></div>
-<ol class="cst"><li class="rv" data-d="0"><span><b>Choisissez le pays</b><small>Crédit : Bénin, Côte d’Ivoire, Nigeria. Internet : Côte d’Ivoire, Nigeria.</small></span></li><li class="rv" data-d="80"><span><b>Sélectionnez le réseau</b><small>MTN ou Moov.</small></span></li><li class="rv" data-d="160"><span><b>Entrez le numéro</b><small>Le vôtre ou celui d’un proche.</small></span></li><li class="rv" data-d="240"><span><b>Choisissez le montant ou le forfait</b><small>Puis appuyez sur « Continuer ».</small></span></li></ol>
-<p class="amt-l">Montants proposés pour le crédit</p><ul class="amts"><li>500 XOF</li><li>700 XOF</li><li>1 000 XOF</li><li>1 200 XOF</li><li>1 500 XOF</li><li>2 000 XOF</li><li>3 000 XOF</li><li>5 000 XOF</li><li>Autre</li></ul></div>
+<div class="cst"><details class="cs rv" data-d="0"><summary><em>1</em><b>Choisissez le pays</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Crédit : Bénin, Côte d’Ivoire, Nigeria. Internet : Côte d’Ivoire, Nigeria.</p></details><details class="cs rv" data-d="70"><summary><em>2</em><b>Sélectionnez le réseau</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>MTN ou Moov.</p></details><details class="cs rv" data-d="140"><summary><em>3</em><b>Entrez le numéro</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Le vôtre ou celui d’un proche.</p></details><details class="cs rv" data-d="210"><summary><em>4</em><b>Choisissez le montant ou le forfait</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Puis appuyez sur « Continuer ».</p></details></div>
+<p class="cfrom rv">Crédit à partir de <b>500 XOF</b></p></div>
 <div class="cuph rv" aria-hidden="true"><img src="../assets/svc-credit.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div>
 </div>
 </section>
