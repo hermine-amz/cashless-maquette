@@ -15,7 +15,7 @@
 .mq-banner a{color:inherit;font-weight:600}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:72px}
 </style>
-<style>.avail .grid3{display:flex!important;justify-content:space-between;gap:28px!important}.avail .grid3>div{flex:none;gap:12px!important}.avail .grid3>div>div,.avail .grid3 ul{flex-wrap:nowrap!important;gap:8px!important}.avail .k{white-space:nowrap}.avail img{width:28px!important;height:28px!important;border-radius:7px!important}.avail li svg{width:28px;height:28px}.avail span[style*="height:36px"]{height:28px!important;font-size:12.5px!important;padding:0 10px 0 8px!important;gap:6px!important}.avail span[style*="height:36px"] svg{width:16px;height:16px}#usages ul>li,#transfert .bento>li,#services article,#carte .grid3>div[style*="#F9F9F9"],[style*="0 12px 30px -12px rgba(12,12,12,.18)"]{box-shadow:0 2px 6px rgba(12,12,12,.06),0 26px 50px -22px rgba(12,12,12,.30)!important;transition:box-shadow .25s}#convertisseur .rv{box-shadow:0 1px 2px rgba(12,12,12,.05),0 30px 60px -30px rgba(12,12,12,.35)!important}#telecharger .rv{box-shadow:0 30px 60px -30px rgba(12,12,12,.4)}#usages ul>li:hover,#transfert .bento>li:hover,#services article:hover{box-shadow:0 4px 10px rgba(12,12,12,.07),0 34px 60px -22px rgba(12,12,12,.38)!important}.avail .grid3>div:last-child>div{gap:6px!important}.avail .grid3>div:last-child>div span{padding:4px 11px!important;font-size:13px}</style></head>
+<style>.avail .grid3{display:flex!important;justify-content:space-between;gap:28px!important}.avail .grid3>div{flex:none;gap:12px!important}.avail .grid3>div>div,.avail .grid3 ul{flex-wrap:nowrap!important;gap:8px!important}.avail .k{white-space:nowrap}.avail img{width:28px!important;height:28px!important;border-radius:7px!important}.avail li svg{width:28px;height:28px}.avail span[style*="height:36px"]{height:28px!important;font-size:12.5px!important;padding:0 10px 0 8px!important;gap:6px!important}.avail span[style*="height:36px"] svg{width:16px;height:16px}#usages ul>li,#transfert .bento>li,#services article,#carte .grid3>div[style*="#F9F9F9"],[style*="0 12px 30px -12px rgba(12,12,12,.18)"]{box-shadow:0 2px 6px rgba(12,12,12,.06),0 26px 50px -22px rgba(12,12,12,.30)!important;transition:box-shadow .25s}#convertisseur .rv{box-shadow:0 1px 2px rgba(12,12,12,.05),0 30px 60px -30px rgba(12,12,12,.35)!important}#telecharger .rv{box-shadow:0 30px 60px -30px rgba(12,12,12,.4)}#usages ul>li:hover,#transfert .bento>li:hover,#services article:hover{box-shadow:0 4px 10px rgba(12,12,12,.07),0 34px 60px -22px rgba(12,12,12,.38)!important}.avail .grid3>div:last-child>div{gap:6px!important}.avail .grid3>div:last-child>div span{padding:4px 11px!important;font-size:13px}</style><style>.vband{background:#0C0C0C}.vband .h3video{height:min(76vh,760px);min-height:460px;margin:0;border-radius:0;box-shadow:none}.vband .h3video figcaption{left:max(32px,calc((100% - 1136px)/2))!important;right:max(32px,calc((100% - 1136px)/2))!important;bottom:48px!important}.vband .h3video h2{font-size:46px!important;max-width:640px!important}.vband .h3video p{font-size:17px!important}@media (max-width:860px){.vband .h3video{height:60vh;min-height:360px;border-radius:0}.vband .h3video h2{font-size:34px!important}}.mvband figure{margin:0!important;border-radius:0!important;box-shadow:none!important}.mvband figcaption{position:static!important;padding:22px 20px 28px}.mvband .mvgrad{display:none}.mvband figure>div{aspect-ratio:4/5!important}</style></head>
 <body>
 <div id="app"></div>
 <template id="tpl-desktop">
@@ -133,6 +133,10 @@ details[open] .pm{transform:rotate(45deg)}
 <a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store" style="height:44px;width:auto;display:block"></a>
 <a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="assets/googleplay.png" alt="Télécharger Cashless Africa sur Google Play" style="height:44px;width:auto;display:block"></a>
 </div>
+</div>
+</section>
+
+<section class="vband">
 <figure class="h3video">
 <video ref="{{vidRef}}" src="assets/villes.mp4" poster="assets/villes-poster.jpg" muted="" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%"></video>
 <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,12,.78) 0%,rgba(12,12,12,.25) 38%,rgba(12,12,12,0) 60%)"></div>
@@ -142,9 +146,7 @@ details[open] .pm{transform:rotate(45deg)}
 <p style="margin:0;font-size:16px;line-height:1.5;max-width:360px;color:#E6E6E6">Convertissez, puis payez dans la monnaie du pays : restaurant, supermarché, taxi et bien plus.</p>
 </figcaption>
 </figure>
-</div>
 </section>
-
 <section class="avail" aria-label="Disponibilité" style="border-top:1px solid #EEECEA;border-bottom:1px solid #EEECEA;padding:28px 0">
 <div class="wrap grid3" style="gap:40px;align-items:start">
 <div style="display:flex;flex-direction:column;gap:16px"><span class="k" style="color:#555">Rechargez avec</span>
@@ -409,16 +411,19 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <h1 class="mt">Payez, envoyez, recevez, <span class="mmark">convertissez sans frontières.</span><span class="sr"> Cashless, l’app pour payer en ligne avec une carte virtuelle Visa ou Mastercard, envoyer et recevoir de l’argent en Afrique et changer vos FCFA en naira.</span></h1>
 <p style="margin:0;font-size:16px;line-height:1.55;color:#4A4A4A">Ouvrez un compte en euros ou en dollars, envoyez ou recevez de l’argent au Nigeria comme partout ailleurs, payez en ligne avec votre carte virtuelle Visa ou Mastercard.<br><strong style="color:#0C0C0C;font-weight:600">Une seule app, rechargée par Mobile Money ou carte bancaire.</strong></p>
 <div style="display:flex;gap:10px;margin-top:4px"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" style="display:inline-flex;min-height:44px"><img src="assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store" style="height:44px;width:auto;display:block"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;min-height:44px"><img src="assets/googleplay.png" alt="Télécharger Cashless Africa sur Google Play" style="height:44px;width:auto;display:block"></a></div>
-<figure style="position:relative;margin:10px 0 0;border-radius:24px;overflow:hidden;background:#0C0C0C;box-shadow:0 24px 44px -18px rgba(12,12,12,.4);display:flex;flex-direction:column">
-<div style="position:relative;aspect-ratio:3/4">
-<video ref="{{vidRef}}" src="assets/villes.mp4" poster="assets/villes-poster.jpg" muted="" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%"></video>
-<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,12,.85) 0%,rgba(12,12,12,.55) 28%,rgba(12,12,12,0) 44%)"></div>
-<figcaption style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:6px;color:#fff"><span class="k" style="color:#C1FF99;font-size:11px">Convertissez · Payez</span><h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:24px;line-height:1.1;letter-spacing:-.02em">Où que vous soyez, payez comme un résident local.</h2><p style="margin:0;font-size:13px;line-height:1.45;color:#EDEDED">Changez votre argent, puis payez dans la monnaie du pays : restaurant, supermarché, taxi…</p></figcaption>
-</div>
-</figure>
 </div>
 </section>
 
+<section class="mvband" style="background:#0C0C0C">
+<figure style="position:relative;margin:10px 0 0;border-radius:24px;overflow:hidden;background:#0C0C0C;box-shadow:0 24px 44px -18px rgba(12,12,12,.4);display:flex;flex-direction:column">
+<div style="position:relative;aspect-ratio:3/4">
+<video ref="{{vidRef}}" src="assets/villes.mp4" poster="assets/villes-poster.jpg" muted="" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%"></video>
+<div class="mvgrad" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,12,.85) 0%,rgba(12,12,12,.55) 28%,rgba(12,12,12,0) 44%)"></div>
+
+</div>
+<figcaption style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:6px;color:#fff"><span class="k" style="color:#C1FF99;font-size:11px">Convertissez · Payez</span><h2 style="margin:0;font-family:Urbanist,sans-serif;font-weight:800;font-size:24px;line-height:1.1;letter-spacing:-.02em">Où que vous soyez, payez comme un résident local.</h2><p style="margin:0;font-size:13px;line-height:1.45;color:#EDEDED">Changez votre argent, puis payez dans la monnaie du pays : restaurant, supermarché, taxi…</p></figcaption>
+</figure>
+</section>
 <section aria-label="Disponibilité" style="padding:20px 0;border-bottom:1px solid #EEECEA">
 <div class="mw" style="display:flex;flex-direction:column">
 <div style="display:flex;flex-direction:column;gap:12px;padding:18px 0;border-bottom:1px solid #F1F0EE"><span class="k" style="color:#555;font-size:11px">Rechargez avec</span><div style="display:flex;gap:10px;align-items:center"><img src="assets/mtn.png" alt="MTN Mobile Money" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><img src="assets/moov.png" alt="Moov Money" style="width:34px;height:34px;border-radius:8px;object-fit:contain;display:block"><img src="assets/celtiis.png" alt="Celtiis" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><img src="assets/wave.png" alt="Wave" style="width:34px;height:34px;border-radius:8px;object-fit:cover;display:block"><span style="display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 10px;border-radius:8px;border:1px solid #E4E2DF;background:#fff;box-sizing:border-box;font-size:13px;font-weight:600;color:#0C0C0C;white-space:nowrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"></rect><path d="M2.5 10h19"></path><path d="M6.5 15h4"></path></svg>Carte bancaire</span></div></div>
