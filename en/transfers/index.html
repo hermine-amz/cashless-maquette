@@ -254,11 +254,9 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .tul li i svg{width:26px;height:26px}
 .tul b{display:block;font-family:Urbanist,sans-serif;font-weight:800;font-size:19px}
 .tul small{display:block;font-size:15px;line-height:1.5;color:#555;margin-top:2px}
-.tuph{justify-self:center;position:relative;width:min(310px,100%);padding:9px;border-radius:52px;background:#0E0E0E;box-shadow:0 0 0 1.5px #3C3C3C,0 0 0 4px #1A1A1A,0 60px 90px -45px rgba(12,12,12,.55)}
-.tuph img{display:block;width:100%;height:auto;border-radius:43px}
-.tuph::before{content:"";position:absolute;top:21px;left:50%;width:86px;height:25px;margin-left:-43px;border-radius:14px;background:#0E0E0E}
-.tuph::after{content:"";position:absolute;left:-6px;top:140px;width:3px;height:56px;border-radius:2px;background:#2A2A2A;box-shadow:0 72px 0 #2A2A2A,0 -46px 0 0 #2A2A2A}
-@media (max-width:900px){.tu-g{grid-template-columns:1fr;gap:40px}.tuph{width:260px;padding:8px;border-radius:44px}.tuph img{border-radius:36px}.tuph::before{top:18px;width:72px;height:21px;margin-left:-36px}}
+.tuph{justify-self:center;width:min(460px,100%);border-radius:28px;overflow:hidden;background:#FAFAFA;border:1px solid #E6E4E1;box-shadow:0 40px 80px -40px rgba(12,12,12,.35)}
+.tuph img{display:block;width:100%;height:auto}
+@media (max-width:900px){.tu-g{grid-template-columns:1fr;gap:32px}.tuph{width:100%;max-width:420px;border-radius:22px}}
 /* carte du monde */
 .wmw{margin:0 0 20px;border-radius:26px;background:#F7F7F5;border:1px solid #EEECEA;padding:26px 22px 14px;overflow:hidden}
 .wmi{position:relative}
@@ -494,7 +492,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <div class="wrap tu-g">
 <div><div class="sec-h rv"><p class="k">Top up</p><h2 class="h">Top up your account in seconds.</h2><p class="lead">Tap “Deposit”, enter the amount, then choose how to pay.</p></div>
 <ul class="tul"><li class="rv" data-d="0"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></i><span><b>With Mobile Money</b><small>From your MTN, Moov or Celtiis account.</small></span></li><li class="rv" data-d="90"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13l-3.5-3.5M20 15H7l3.5 3.5"/></svg></i><span><b>By conversion</b><small>Convert money from another of your wallets into your FCFA balance.</small></span></li><li class="rv" data-d="180"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg></i><span><b>With a bank card</b><small>With your Visa or Mastercard.</small></span></li></ul></div>
-<div class="tuph rv" aria-hidden="true"><img src="../../assets/scr-topup.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div>
+<div class="tuph rv" aria-hidden="true"><img src="../../assets/scr-topup-crop.webp?v=1" alt="" width="504" height="594" loading="lazy"></div>
 </div>
 </section>
 <section class="sec price" id="tarifs">
