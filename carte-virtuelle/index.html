@@ -13,7 +13,7 @@
 <meta property="og:image" content="../assets/card-green.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:#0C0C0C}
@@ -162,7 +162,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #222;padding-top:20px;font-size:13px}
 .fb a{color:#BDBDBD;text-decoration:none;margin-left:16px}
 /* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media (max-width:1080px){
   .pg,.sg,.mg{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -252,6 +252,20 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .mmg .mmh{display:block;font:800 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A;padding:10px 0 2px}
 .mmg a{display:flex!important;align-items:center;justify-content:space-between;min-height:46px!important;padding-left:12px;border-bottom:0!important;font-family:Urbanist,sans-serif;font-weight:700;font-size:16px!important;text-decoration:none;color:#0C0C0C}
 .mmg>div{padding-bottom:10px}
+</style><style>/* perf */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s;animation-timing-function:ease}
+[id]{scroll-margin-top:92px}
+@media (max-width:860px){[id]{scroll-margin-top:76px}}
+.rv.in{will-change:auto!important}
+@keyframes rvUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:640px){
+ header,.hd{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(255,255,255,.97)!important}
+ .rv{will-change:auto!important}
+}
+.mmenu{display:flex!important;transition:opacity .22s ease,transform .26s cubic-bezier(.2,.8,.2,1),visibility .26s}
+.mmenu:not(.open):not([data-open="true"]){opacity:0;visibility:hidden;transform:translateY(-10px);pointer-events:none}
+.mmenu.open,.mmenu[data-open="true"]{opacity:1;visibility:visible;transform:none}
 </style></head>
 <body>
 <header class="hd">
@@ -273,7 +287,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <h1>Payez en ligne, <mark>partout dans le monde.</mark></h1>
 <p class="lead">Créez votre carte Visa ou Mastercard en quelques minutes depuis l’app Cashless, sans passer par une banque. Rechargez-la par Mobile Money et payez vos publicités et vos achats sur les sites internationaux.</p>
 <ul class="chips"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>3 000 FCFA à la création</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Aucun frais d’entretien</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Carte en dollars (USD)</li></ul>
-<div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../assets/googleplay.png" alt="Télécharger Cashless Africa sur Google Play"></a></div>
+<div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../assets/googleplay.webp" alt="Télécharger Cashless Africa sur Google Play"></a></div>
 </div>
 <div class="fanw"><div class="fan2" role="img" aria-label="Carte virtuelle Cashless : verte, noire, bleue, rose, violette, grise"><div class="f2c" style="--a:-26deg;transition-delay:0ms;z-index:1"><img src="../assets/card-pink.webp" alt="" width="800" height="486"></div><div class="f2c" style="--a:-16deg;transition-delay:90ms;z-index:2"><img src="../assets/card-purple.webp" alt="" width="800" height="486"></div><div class="f2c" style="--a:-6deg;transition-delay:180ms;z-index:3"><img src="../assets/card-blue.webp" alt="" width="800" height="486"></div><div class="f2c" style="--a:4deg;transition-delay:270ms;z-index:4"><img src="../assets/card-grey.webp" alt="" width="800" height="486"></div><div class="f2c" style="--a:14deg;transition-delay:360ms;z-index:5"><img src="../assets/card-black.webp" alt="" width="800" height="486"></div><div class="f2c" style="--a:24deg;transition-delay:450ms;z-index:6"><img src="../assets/card-green.webp" alt="" width="800" height="486" fetchpriority="high"></div></div></div>
 </div>
@@ -327,7 +341,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <div class="wrap">
 <div class="dlc rv">
 <img class="deco" src="../assets/card-purple.webp" alt="" loading="lazy">
-<div style="position:relative"><h2 class="h">Créez votre carte aujourd’hui.</h2><p>Téléchargez Cashless, vérifiez votre compte et payez en ligne en quelques minutes.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../assets/googleplay.png" alt="Télécharger Cashless Africa sur Google Play"></a></div></div>
+<div style="position:relative"><h2 class="h">Créez votre carte aujourd’hui.</h2><p>Téléchargez Cashless, vérifiez votre compte et payez en ligne en quelques minutes.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../assets/googleplay.webp" alt="Télécharger Cashless Africa sur Google Play"></a></div></div>
 <div class="qr"><img src="../assets/qr.svg" alt="QR code pour télécharger l’app Cashless" loading="lazy">Scannez avec votre téléphone</div>
 </div>
 </div>
@@ -392,5 +406,5 @@ document.addEventListener('click',function(e){var b=e.target.closest('.mega>butt
  if(!e.target.closest('.mpanel'))closeAll(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.mega').forEach(function(m){m.classList.remove('open');m.classList.add('closed');});}});
 document.addEventListener('mouseover',function(e){var m=e.target.closest('.mega');if(m)m.classList.remove('closed');});
-})();</script></body>
+})();</script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/cashless-maquette/*"},{"not":{"href_matches":"*#*"}}]},"eagerness":"moderate"}]}</script></body>
 </html>

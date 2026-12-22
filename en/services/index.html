@@ -12,7 +12,7 @@
 <meta property="og:description" content="Top up airtime, buy a data bundle, pay for electricity, water or TV, and stay connected abroad with an eSIM, all from your Cashless account.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:#0C0C0C}
@@ -161,7 +161,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #222;padding-top:20px;font-size:13px}
 .fb a{color:#BDBDBD;text-decoration:none;margin-left:16px}
 /* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media (max-width:1080px){
   .pg,.sg,.mg{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -607,6 +607,20 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .mmg .mmh{display:block;font:800 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A;padding:10px 0 2px}
 .mmg a{display:flex!important;align-items:center;justify-content:space-between;min-height:46px!important;padding-left:12px;border-bottom:0!important;font-family:Urbanist,sans-serif;font-weight:700;font-size:16px!important;text-decoration:none;color:#0C0C0C}
 .mmg>div{padding-bottom:10px}
+</style><style>/* perf */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s;animation-timing-function:ease}
+[id]{scroll-margin-top:92px}
+@media (max-width:860px){[id]{scroll-margin-top:76px}}
+.rv.in{will-change:auto!important}
+@keyframes rvUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:640px){
+ header,.hd{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(255,255,255,.97)!important}
+ .rv{will-change:auto!important}
+}
+.mmenu{display:flex!important;transition:opacity .22s ease,transform .26s cubic-bezier(.2,.8,.2,1),visibility .26s}
+.mmenu:not(.open):not([data-open="true"]){opacity:0;visibility:hidden;transform:translateY(-10px);pointer-events:none}
+.mmenu.open,.mmenu[data-open="true"]{opacity:1;visibility:visible;transform:none}
 </style></head>
 <body>
 <header class="hd">
@@ -624,7 +638,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <main>
 <section class="sh2" id="top">
 <div class="wrap">
-<div class="sh2-t rv in"><h1><span class="ln">Airtime, data, </span><span class="ln">bills and <span class="nt">eSIM</span>,</span><span class="ln"><mark>all in one place.</mark></span></h1><p class="lead">Buy airtime or a data bundle, pay for electricity or TV, and stay connected when you travel. Everything is paid from your Cashless account, in a few taps.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../../assets/appstore-en.png" alt="Download Cashless Africa on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play"></a></div></div>
+<div class="sh2-t rv in"><h1><span class="ln">Airtime, data, </span><span class="ln">bills and <span class="nt">eSIM</span>,</span><span class="ln"><mark>all in one place.</mark></span></h1><p class="lead">Buy airtime or a data bundle, pay for electricity or TV, and stay connected when you travel. Everything is paid from your Cashless account, in a few taps.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../../assets/appstore-en.webp" alt="Download Cashless Africa on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../../assets/googleplay-en.webp" alt="Get Cashless Africa on Google Play"></a></div></div>
 <div class="ways sh2-g" id="services"><article class="wy rv" data-d="0"><span class="tag">Airtime</span><h3>Top up airtime</h3><p>For you or a loved one, in Benin, Côte d’Ivoire and Nigeria, on MTN or Moov.</p><div class="ph" aria-hidden="true"><img class="shot" src="../../assets/svc-credit.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div><a class="go" href="#credit" aria-label="Top up airtime"></a></article><article class="wy rv" data-d="90"><span class="tag">Data</span><h3>Buy a data bundle</h3><p>Choose the network, the number and the bundle. In Côte d’Ivoire and Nigeria.</p><div class="ph" aria-hidden="true"><img class="shot" src="../../assets/svc-internet.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div><a class="go" href="#credit" aria-label="Buy a data bundle"></a></article><article class="wy rv" data-d="180"><span class="tag"><span class="nt">eSIM</span></span><h3>An <span class="nt">eSIM</span> for travel</h3><p>Stay connected in more than 100 countries, without swapping your SIM card.</p><div class="ph" aria-hidden="true"><img class="shot" src="../../assets/svc-esim.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div><a class="go" href="#esim" aria-label="An eSIM for travel"></a></article><article class="wy rv" data-d="270"><span class="tag">Bills</span><h3>Pay your bills</h3><p>Electricity, water and TV in 7 countries, with no queue.</p><div class="ph" aria-hidden="true"><img class="shot" src="../../assets/svc-bills.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div><a class="go" href="#factures" aria-label="Pay your bills"></a></article></div>
 </div>
 </section>
@@ -672,7 +686,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 <section class="sec dl" id="telecharger" style="background:#F7F7F5">
 <div class="wrap">
 <div class="dlc rv">
-<div style="position:relative;z-index:1"><h2 class="h">Pay your next bill with Cashless.</h2><p>Download the app, top up your balance and pay for your services in a few taps.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../../assets/appstore-en.png" alt="Download Cashless Africa on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../../assets/googleplay-en.png" alt="Get Cashless Africa on Google Play"></a></div></div>
+<div style="position:relative;z-index:1"><h2 class="h">Pay your next bill with Cashless.</h2><p>Download the app, top up your balance and pay for your services in a few taps.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../../assets/appstore-en.webp" alt="Download Cashless Africa on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../../assets/googleplay-en.webp" alt="Get Cashless Africa on Google Play"></a></div></div>
 <div class="qr"><img src="../../assets/qr.svg" alt="QR code to download the Cashless app" loading="lazy">Scan with your phone</div>
 </div>
 </div>
@@ -743,5 +757,5 @@ document.addEventListener('click',function(e){var b=e.target.closest('.mega>butt
  if(!e.target.closest('.mpanel'))closeAll(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.mega').forEach(function(m){m.classList.remove('open');m.classList.add('closed');});}});
 document.addEventListener('mouseover',function(e){var m=e.target.closest('.mega');if(m)m.classList.remove('closed');});
-})();</script></body>
+})();</script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/cashless-maquette/*"},{"not":{"href_matches":"*#*"}}]},"eagerness":"moderate"}]}</script></body>
 </html>
