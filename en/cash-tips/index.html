@@ -649,7 +649,12 @@ header.hid{transform:translateY(-102%)}
 @media (min-width:1101px){html body header nav.wrap.wrap{padding-left:24px!important;padding-right:32px!important}}
 a.bz{white-space:nowrap}nav a.navtop.bz{display:inline-flex!important;align-items:center}
 </style>
-<link rel="icon" href="../../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon.png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png"></head>
+<script id="dltab">(function(){var pc=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);if(!pc)return;
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[href="#telecharger"]');if(!a||innerWidth<821)return;a.target='_blank';a.rel='noopener';e.stopImmediatePropagation();},true);
+/* le nouvel onglet arrive bien sur la section, meme si la page finit de se construire apres */
+if(location.hash==='#telecharger'){var stop=0,t0=Date.now();['wheel','pointerdown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){stop=1},{once:true,passive:true})});
+(function go(){if(stop||Date.now()-t0>3500)return;var e=[].slice.call(document.querySelectorAll('#telecharger')).filter(function(x){return x.offsetHeight})[0];
+if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><link rel="icon" href="../../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon.png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png"></head>
 <body>
 <header class="hd">
 <nav class="wrap" aria-label="Navigation">
@@ -699,8 +704,8 @@ a.bz{white-space:nowrap}nav a.navtop.bz{display:inline-flex!important;align-item
   document.addEventListener('pointerdown', function(e){ var d = document.querySelector('.lang[open]'); if (d && !d.contains(e.target)) d.open = false; });
   // marquee
   var ul = document.querySelector('.mq ul');
-  if (ul) { ul.innerHTML += ul.innerHTML; ul.querySelectorAll('li').forEach(function(li, i){ if (i >= ul.children.length / 2) li.setAttribute('aria-hidden', 'true'); });
-    ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 28000, iterations: Infinity }); }
+  if (ul) { var n0 = ul.children.length; ul.innerHTML = ul.innerHTML.repeat(6); ul.querySelectorAll('li').forEach(function(li, i){ if (i >= n0) li.setAttribute('aria-hidden', 'true'); });
+    ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 84000, iterations: Infinity }); }
   // steps dots
   var sg = document.querySelector('.sg'), dots = document.querySelectorAll('.dots i');
   if (sg) sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
