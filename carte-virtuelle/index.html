@@ -298,7 +298,18 @@ addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('h
 /* le nouvel onglet arrive bien sur la section, meme si la page finit de se construire apres */
 if(location.hash==='#telecharger'){var stop=0,t0=Date.now();['wheel','pointerdown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){stop=1},{once:true,passive:true})});
 (function go(){if(stop||Date.now()-t0>3500)return;var e=[].slice.call(document.querySelectorAll('#telecharger')).filter(function(x){return x.offsetHeight})[0];
-if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"></head>
+if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><style id="eventail">
+@media (min-width:1101px){
+.hero{--wl:max(40px,calc((100vw - 1200px)/2));--c:clamp(260px,min(calc((100svh - 120px)*.8),calc((100vw - 490px - var(--wl))/2.033)),580px)}
+.hero .f2c{width:var(--c);left:min(63%,calc(100vw - 40px - max(0px,calc((100vw - 1200px)/2)) - var(--c)*1.474));top:calc(48% - var(--c)*.427)}
+.hero .htxt{left:max(0px,calc(40px - max(0px,calc((100vw - 1200px)/2))))}}
+@media (max-width:1100px){
+.hero{--c:min(calc((100vw - 28px)/1.9),340px)}
+.hero .hg{height:auto;display:flex;flex-direction:column}.hero .htxt{position:relative;max-width:none}
+.hero .fan2{--k:1.2}
+.hero .fanw{position:relative;inset:auto;order:-1;height:calc(var(--c)*1.16 + 52px);margin-bottom:12px}
+.hero .f2c{width:var(--c);left:50%;margin-left:calc(var(--c)*-.4665);top:calc(var(--c)*.186 + 8px)}}
+</style><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"></head>
 <body>
 <header class="hd">
 <nav class="wrap" aria-label="Navigation">
