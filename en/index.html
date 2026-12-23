@@ -168,12 +168,9 @@ li>.stf{margin:auto 6px 0;border-width:6px;border-radius:26px 26px 0 0}
 .stf .dl{display:flex;flex-direction:column;align-items:center;container-type:inline-size;margin-top:1%}
 .stf .dl b{font:800 7cqw/1 Urbanist,sans-serif;margin:3cqw 0 4cqw}
 .stf .ic{box-sizing:border-box;width:37cqw;height:37cqw;padding:2cqw;border-radius:4cqw;background:#fff;box-shadow:0 2cqw 6cqw rgba(12,12,12,.16),0 0 0 1px rgba(12,12,12,.05)}
-.stf .bd{display:flex;gap:3cqw}.stf .bd img{height:11.5cqw;width:auto;display:block}.plus{padding-left:18px!important;padding-right:18px!important;white-space:nowrap}.mpill.plus{order:9}</style><script id="dltab">(function(){var pc=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);if(!pc)return;
-addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[href="#telecharger"]');if(!a||innerWidth<821)return;a.target='_blank';a.rel='noopener';e.stopImmediatePropagation();},true);
-/* le nouvel onglet arrive bien sur la section, meme si la page finit de se construire apres */
-if(location.hash==='#telecharger'){var stop=0,t0=Date.now();['wheel','pointerdown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){stop=1},{once:true,passive:true})});
-(function go(){if(stop||Date.now()-t0>3500)return;var e=[].slice.call(document.querySelectorAll('#telecharger')).filter(function(x){return x.offsetHeight})[0];
-if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><style id="bza">
+.stf .bd{display:flex;gap:3cqw}.stf .bd img{height:11.5cqw;width:auto;display:block}.plus{padding-left:18px!important;padding-right:18px!important;white-space:nowrap}.mpill.plus{order:9}</style><script id="dltab">/* store v1 */(function(){var u=navigator.userAgent,ap=/iPhone|iPad|iPod|Macintosh/.test(u),mob=/Android|iPhone|iPad|iPod|Mobile/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);
+function f(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;if(ap)a.href='https://apps.apple.com/fr/app/cashless-africa/id6758164587';if(!mob){a.target='_blank'}}
+['pointerover','pointerdown','touchstart','focusin','click'].forEach(function(t){addEventListener(t,f,{capture:true,passive:true})})})()</script><style id="bza">
 .bza{background:#fff;padding:72px 60px 0}
 html body .bza~section:not(#telecharger){padding-top:112px!important}
 .bza-c{max-width:1440px;margin:0 auto;box-sizing:border-box;border-radius:28px;overflow:hidden;background:linear-gradient(#0C0C0C,#0C0C0C 45%,#242424);color:#fff;text-align:center;padding:56px 24px 72px}
@@ -289,7 +286,7 @@ details[open] .pm{transform:rotate(45deg)}
 </div>
 <div style="display:flex;align-items:center;gap:16px">
 <details class="lang" style="position:relative"><summary aria-label="Choose language" style="list-style:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border-radius:999px;border:1px solid #E4E2DF;font-size:14px;font-weight:600;cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>EN<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary><div style="position:absolute;right:0;top:46px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.12);padding:6px;min-width:150px;display:flex;flex-direction:column;z-index:20"><a href="../" lang="fr" hreflang="fr" style="padding:10px 12px;border-radius:10px;font-size:14px;text-decoration:none;color:#0C0C0C">Français</a><a href="./" lang="en" aria-current="true" style="display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#F4F3F1;font-size:14px;font-weight:600;text-decoration:none;color:#0C0C0C">English <span>✓</span></a></div></details>
-<a href="#telecharger" style="background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;text-decoration:none">Get the app</a>
+<a data-store rel="noopener" href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;text-decoration:none">Get the app</a>
 </div>
 </nav>
 </header>
@@ -552,7 +549,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <nav class="mw" style="display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px" aria-label="Main navigation">
 <a href="#top" style="display:inline-flex;align-items:center;min-height:44px"><img src="../assets/logo.svg" alt="Cashless Africa" style="height:23px;width:auto;display:block"></a>
 <div style="display:flex;align-items:center;gap:8px">
-<a href="#telecharger" style="display:inline-flex;align-items:center;min-height:40px;background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px;padding:0 16px;border-radius:999px;text-decoration:none">Get the app</a>
+<a data-store rel="noopener" href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" style="display:inline-flex;align-items:center;min-height:40px;background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px;padding:0 16px;border-radius:999px;text-decoration:none">Get the app</a>
 <button type="button" class="mburger" onClick="{{onMenu}}" aria-label="Open menu" aria-expanded="{{menuOpen}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="{{menuIcon}}"></path></svg></button>
 </div>
 </nav>
