@@ -493,7 +493,7 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .cs summary::-webkit-details-marker{display:none}
 .cs summary em{flex:none;font-style:normal;width:28px;height:28px;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:14px}
 .cs summary b{flex:1;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px}
-.cs .pm{flex:none;transition:transform .3s}.cs[open] .pm{transform:rotate(45deg)}
+.cs .pm{flex:none;transition:transform .5s cubic-bezier(.4,0,.2,1),background .5s,border-color .5s}.cs.cl .pm{transform:none!important;background:#fff!important;border-color:#E4E2DF!important}.cs[open] .pm{transform:rotate(45deg)}
 .cs p{margin:0;padding:0 14px 12px 54px;font-size:14px;line-height:1.5;color:#555}
 .cfrom{display:inline-flex;margin:16px 0 0;padding:9px 16px;border-radius:999px;background:#0C0C0C;color:#fff;font-size:15px}.cfrom b{color:#C1FF99;margin-left:.3em}
 .cr .cuph{--f:linear-gradient(#000 50%,rgba(0,0,0,.6) 69%,rgba(0,0,0,.14) 88%,transparent 98%);-webkit-mask-image:var(--f);mask-image:var(--f);align-self:start;margin-top:4px;min-height:0;height:480px;width:min(300px,100%)}.cr .cuph img{height:auto;object-fit:initial}
@@ -692,7 +692,7 @@ if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,
 <section class="sec cr" id="credit">
 <div class="wrap cr-g">
 <div class="cr-t"><div class="sec-h rv"><h2 class="h">Top up a number in seconds.</h2><p class="lead">Call credit or a data bundle, for your own number or a loved one’s.</p></div>
-<div class="cst"><details name="etapes-credit" class="cs rv" data-d="0"><summary><em>1</em><b>Choose the country</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Airtime: Benin, Côte d’Ivoire, Nigeria. Data: Côte d’Ivoire, Nigeria. And many more countries.</p></details><details name="etapes-credit" class="cs rv" data-d="70"><summary><em>2</em><b>Pick the network</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>MTN or Moov.</p></details><details name="etapes-credit" class="cs rv" data-d="140"><summary><em>3</em><b>Enter the number</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Yours or a loved one’s.</p></details><details name="etapes-credit" class="cs rv" data-d="210"><summary><em>4</em><b>Choose the amount or bundle</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Then tap “Continue”.</p></details></div>
+<div class="cst"><details class="cs rv" data-d="0"><summary><em>1</em><b>Choose the country</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Airtime: Benin, Côte d’Ivoire, Nigeria. Data: Côte d’Ivoire, Nigeria. And many more countries.</p></details><details class="cs rv" data-d="70"><summary><em>2</em><b>Pick the network</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>MTN or Moov.</p></details><details class="cs rv" data-d="140"><summary><em>3</em><b>Enter the number</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Yours or a loved one’s.</p></details><details class="cs rv" data-d="210"><summary><em>4</em><b>Choose the amount or bundle</b><span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Then tap “Continue”.</p></details></div>
 </div>
 <div class="cuph rv" aria-hidden="true"><img src="../../assets/svc-credit.webp?v=2" alt="" width="504" height="1091" loading="lazy"></div>
 </div>
@@ -735,13 +735,49 @@ html body .es.sec{position:relative;padding:88px 0 72px!important;overflow:hidde
 </div>
 </section>
 
-<section class="sec steps svsteps" id="etapes">
+<section class="sec steps svsteps te" id="etapes">
 <div class="wrap">
 <div class="sec-h rv"><h2 class="h">A service paid in four steps.</h2></div>
-<ol class="sg"><li class="rv" data-d="0"><h3>Top up your balance</h3><p>With Mobile Money or a bank card, from “Deposit”.</p></li><li class="rv" data-d="90"><h3>Open “Services”</h3><p>Choose Airtime, Data, <span class="nt">eSIMs</span> or Bills.</p></li><li class="rv" data-d="180"><h3>Fill in the details</h3><p>Country, network, number, bundle or meter number.</p></li><li class="rv" data-d="270"><h3>Confirm</h3><p>The amount is taken from your Cashless account.</p></li></ol>
-<div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+<ol class="tg"><li class="st on"><button type="button" aria-pressed="true" aria-label="Step 1">1</button><h3>Top up your balance</h3><p>With Mobile Money or a bank card, from “Deposit”.</p></li><li class="st"><button type="button" aria-pressed="false" aria-label="Step 2">2</button><h3>Open “Services”</h3><p>Choose Airtime, Data, <span class="nt">eSIMs</span> or Bills.</p></li><li class="st"><button type="button" aria-pressed="false" aria-label="Step 3">3</button><h3>Fill in the details</h3><p>Country, network, number, bundle or meter number.</p></li><li class="st"><button type="button" aria-pressed="false" aria-label="Step 4">4</button><h3>Confirm</h3><p>The amount is taken from your Cashless account.</p></li><li class="tp" role="presentation" aria-hidden="true"><div><div class="ts"><img src="../../assets/svc-tel-1-en.webp" alt="" width="705" height="1414" loading="lazy" class=on><img src="../../assets/svc-tel-2-en.webp" alt="" width="705" height="1414" loading="lazy"><img src="../../assets/svc-tel-3-en.webp" alt="" width="705" height="1414" loading="lazy"><img src="../../assets/svc-tel-4-en.webp" alt="" width="705" height="1414" loading="lazy"></div></div></li></ol>
+<div class="tb" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 </div>
-</section>
+</section><style>/* te v1 */
+html body .te.sec{padding:96px 0!important;overflow:hidden}
+.te .sec-h{max-width:none;margin:0 0 52px!important;text-align:center;align-items:center}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) 276px minmax(0,1fr);grid-template-rows:1fr 1fr;column-gap:clamp(36px,6vw,92px);margin:0;padding:0;list-style:none}
+.tg li{position:relative;align-self:center;cursor:pointer;color:#8A8A8A;transition:color .5s}
+.tg li:nth-child(1),.tg li:nth-child(2){grid-column:1;justify-self:end;text-align:right}.tg li:nth-child(3),.tg li:nth-child(4){grid-column:3}
+.tg li:nth-child(1),.tg li:nth-child(3){grid-row:1}.tg li:nth-child(2),.tg li:nth-child(4){grid-row:2}
+.tg li button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1.5px solid #4A4A4A;font:800 19px Urbanist,sans-serif;transition:background .5s,color .5s,border-color .5s}
+.tg li button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tg h3{margin:18px 0 8px;font-family:Urbanist,sans-serif;font-weight:800;font-size:26px;line-height:1.15}.tg p{margin:0;font-size:16px;line-height:1.55;max-width:300px}.tg li:nth-child(-n+2) p{margin-left:auto}
+.tg p,.te .h{text-wrap:balance}
+.tg li.on{color:#fff}.tg li.on p{color:#BDBDBD}.tg li.on button{background:#C1FF99;border-color:#C1FF99;color:#0C0C0C}
+.tp{grid-column:2;grid-row:1/3;position:relative;border-radius:46px;padding:2px;background:linear-gradient(100deg,#8b8b8e,#3a3a3c 9%,#59595c 50%,#38383a 91%,#8b8b8e);cursor:default}
+.tp::before,.tp::after{content:"";position:absolute;width:3px;border-radius:3px;background:#4b4b4e}.tp::before{left:-3px;top:112px;height:28px;box-shadow:0 48px 0 #4b4b4e,0 86px 0 #4b4b4e}.tp::after{right:-3px;top:140px;height:56px}
+.tp>div{position:relative;border-radius:44px;padding:7px;background:#050505}.tp>div::after{content:"";position:absolute;z-index:4;top:15px;left:50%;width:72px;height:21px;margin-left:-36px;border-radius:20px;background:#000}
+.ts{position:relative;overflow:hidden;border-radius:37px;aspect-ratio:504/1010;background:#FAFAFA}
+.ts img{position:absolute;inset:0;width:100%;height:100%;display:block;transform:translateX(100%);visibility:hidden}
+.ts img.on{transform:none;visibility:visible;z-index:2}
+.ts.go img{transition:transform .75s cubic-bezier(.45,.05,.15,1),visibility 0s .75s}.ts.go img.on{transition:transform .75s cubic-bezier(.45,.05,.15,1),visibility 0s}
+.ts img.av{transform:translateX(-32%);z-index:1}
+@media (max-width:900px){html body .te.sec{padding:72px 0!important}.te .sec-h{margin-bottom:32px!important}
+.tg{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;justify-items:center;row-gap:26px}.tp{grid-column:1;grid-row:1;width:226px;border-radius:39px}.tp>div{border-radius:37px;padding:6px}.ts{border-radius:31px}.tp>div::after{top:12px;width:60px;height:17px;margin-left:-30px}
+.tg li.st{grid-column:1;grid-row:2;align-self:start;justify-self:center;text-align:center;opacity:0;transform:translateX(34px);pointer-events:none;transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}.tg li.st.on{opacity:1;transform:none;pointer-events:auto}.tg li.st.av{transform:translateX(-34px)}
+.tg h3{margin-top:14px;font-size:23px}.tg li.st p{margin:0 auto}}
+.tb{display:none;justify-content:center;gap:4px;margin-top:20px}.tb i{padding:9px 3px;cursor:pointer}.tb i::before{content:"";display:block;width:8px;height:6px;border-radius:4px;background:#4A4A4A;transition:width .4s,background .4s}.tb i.on::before{width:26px;background:#C1FF99}
+@media (max-width:900px){.tb{display:flex}}
+</style><script>/* te v1 : une etape a la fois, 3,6 s chacune, seulement quand la section est visible */(function(){var S=document.querySelector('.te');if(!S)return;
+var q=function(x){return [].slice.call(S.querySelectorAll(x))},L=q('.st'),I=q('.ts img'),B=q('.tb i'),T=S.querySelector('.ts'),k=0,t=0,vu=false;
+function show(n){if(n===k)return;var o=k;k=n;
+I[n].style.transition='none';I[n].classList.remove('av');I[n].style.transform=n>o||(o===3&&!n)?'translateX(100%)':'translateX(-32%)';void I[n].offsetWidth;I[n].style.transition='';I[n].style.transform='';
+I.forEach(function(e,i){e.classList.toggle('on',i===n);e.classList.toggle('av',i===o)});
+L.forEach(function(e,i){e.classList.toggle('on',i===n);e.classList.toggle('av',i===o)});L.forEach(function(e,i){e.querySelector('button').setAttribute('aria-pressed',i===n)});
+B.forEach(function(e,i){e.classList.toggle('on',i===n)});}
+function go(){clearInterval(t);if(vu)t=setInterval(function(){show((k+1)%4)},3600);}
+L.forEach(function(e,i){e.addEventListener('click',function(){show(i);go()})});B.forEach(function(e,i){e.addEventListener('click',function(){show(i);go()})});
+var x0=null;T.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});T.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>36){show((k+(d<0?1:3))%4);go()}},{passive:true});
+T.classList.add('go');new IntersectionObserver(function(v){vu=v[0].isIntersecting;go()},{threshold:.35}).observe(T);})();</script>
 
 <section class="sec faq" id="faq">
 <div class="wrap faq-g">
@@ -786,7 +822,7 @@ html body .es.sec{position:relative;padding:88px 0 72px!important;overflow:hidde
     ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 84000, iterations: Infinity }); }
   // steps dots
   var sg = document.querySelector('.sg'), dots = document.querySelectorAll('.dots i');
-  sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
+  if (sg) sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
     var i = sg.scrollLeft >= max - 4 ? dots.length - 1 : Math.round(sg.scrollLeft / w); dots.forEach(function(d, j){ d.classList.toggle('on', j === i); }); }, { passive: true });
   // faq: one open at a time, animated
   var ds = document.querySelectorAll('.faq details');
@@ -807,8 +843,16 @@ html body .es.sec{position:relative;padding:88px 0 72px!important;overflow:hidde
   document.querySelectorAll('.rv').forEach(function(el, i){ el.style.transitionDelay = (el.dataset.d || 0) + 'ms'; io.observe(el); });
 })();
 
-/* etapes du credit : une seule ouverte a la fois */
-(function(){var d=document.querySelectorAll('.cst .cs');d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x&&y.open)y.open=false;});});});})();
+/* etapes du credit : une seule ouverte a la fois ; les deux hauteurs glissent ensemble, en douceur */
+(function(){var D=[].slice.call(document.querySelectorAll('.cst .cs'));
+function mv(d,open){var p=d.querySelector('p'),a=d._a,from=0;
+if(a){from=p.getBoundingClientRect().height;a.cancel()}else if(!open)from=p.offsetHeight;
+d._o=open;if(open)d.open=true;d.classList.toggle('cl',!open);
+var h=p.offsetHeight,pb=getComputedStyle(p).paddingBottom,to=open?h:0;p.style.overflow='hidden';p.style.boxSizing='border-box';
+a=d._a=p.animate([{height:from+'px',paddingBottom:from?pb:'0px',opacity:from?Math.min(1,from/h):0},{height:to+'px',paddingBottom:open?pb:'0px',opacity:open?1:0}],{duration:520,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'});
+a.onfinish=function(){d._a=null;if(!open)d.open=false;d.classList.remove('cl');a.cancel();p.style.overflow=p.style.boxSizing=''}}
+D.forEach(function(d){d.querySelector('summary').addEventListener('click',function(e){e.preventDefault();var o=d._a?!d._o:!d.open;
+D.forEach(function(y){if(y!==d&&(y._a?y._o:y.open))mv(y,false)});mv(d,o)})})})();
 (function(){
   var fs = document.querySelector('.fsel'), cur = fs.querySelector('.fcur'), opts = fs.querySelectorAll('[role=option]');
   opts.forEach(function(o){ o.addEventListener('click', function(){

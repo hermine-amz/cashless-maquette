@@ -716,7 +716,7 @@ if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,
     ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 84000, iterations: Infinity }); }
   // steps dots
   var sg = document.querySelector('.sg'), dots = document.querySelectorAll('.dots i');
-  if (sg) sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
+  if (sg) if (sg) sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
     var i = sg.scrollLeft >= max - 4 ? dots.length - 1 : Math.round(sg.scrollLeft / w); dots.forEach(function(d, j){ d.classList.toggle('on', j === i); }); }, { passive: true });
   // faq: one open at a time, animated
   var ds = document.querySelectorAll('.faq details');
