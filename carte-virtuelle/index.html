@@ -128,6 +128,7 @@ section[id]{scroll-margin-top:80px}
 .sg li::before{counter-increment:st;content:counter(st);width:44px;height:44px;border-radius:999px;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:20px;margin-bottom:auto}
 .sg h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;line-height:1.2;margin:24px 0 0}
 .sg p{margin:0;color:#BDBDBD;font-size:15px;line-height:1.55}
+html body #creer .sg li{min-height:0}html body #creer .sg li::before{margin-bottom:0}html body #creer .sg h3{margin-top:18px}
 /* more */
 .mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .mc2{border:1px solid #EEECEA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
@@ -351,35 +352,47 @@ if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,
 </div>
 </section>
 
-<section class="cbd" id="couleurs"><div class="wrap"><div><h2><span>Des couleurs</span> <span>au choix.</span></h2></div><div class="cbg" aria-hidden="true"><img src="../assets/card-pink.webp" alt="" data-bg="#D4529C" width="800" height="486" class="on"><img src="../assets/card-green.webp" alt="" data-bg="#0E9C45" width="800" height="486"><img src="../assets/card-blue.webp" alt="" data-bg="#2467B8" width="800" height="486"><img src="../assets/card-purple.webp" alt="" data-bg="#74207B" width="800" height="486"><img src="../assets/card-grey.webp" alt="" data-bg="#7B7E85" width="800" height="486"><img src="../assets/card-black.webp" alt="" data-bg="#3D3D3D" width="800" height="486"></div></div></section><style>/* bande couleurs */
-.cbd{position:relative;overflow:hidden;color:#fff;background:#D4529C;transition:background-color .8s ease}
-.cbd .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:32px;min-height:450px}
-.cbd h2{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(36px,5.2vw,72px);line-height:1;margin:0}
-.cbd h2 span{display:block;white-space:nowrap}.cbd h2 span+span{opacity:.62}
-.cbg{position:relative;align-self:stretch;perspective:1500px}
-.cbg{--z:-22deg}
-.cbg img{position:absolute;left:50%;top:50%;width:min(440px,96%);height:auto;margin:0;opacity:0;transform:translate(-50%,-50%) translate(62%,16%) rotateY(-46deg) rotateZ(30deg) scale(.8);filter:drop-shadow(0 40px 46px rgba(0,0,0,.34))}
-.cbg img.on{opacity:1;z-index:2;transform:translate(-50%,-50%) rotateX(18deg) rotateY(-13deg) rotateZ(var(--z));transition:transform .95s cubic-bezier(.18,.82,.22,1),opacity .4s ease}
-.cbg img.out{opacity:0;transform:translate(-50%,-50%) translate(-52%,-10%) rotateX(28deg) rotateY(22deg) rotateZ(-42deg) scale(.78);transition:transform .95s cubic-bezier(.18,.82,.22,1),opacity .5s ease}
-@media (max-width:820px){.cbd .wrap{grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-top:52px;padding-bottom:34px}.cbg{height:min(66vw,420px)}.cbg{--z:-17deg}.cbg img{width:min(72vw,440px)}}
+<section class="cbd" id="couleurs"><div class="wrap"><h2><span>Des couleurs</span> <span>au choix.</span></h2><div class="cbg" aria-hidden="true"><div class="cbs3"><div class="cbc on" data-bg="#2B2A2F"><img src="../assets/bande-black.webp" alt="" width="800" height="486"><i></i><i></i></div><div class="cbc" data-bg="#A5A5AD"><img src="../assets/bande-grey.webp" alt="" width="800" height="486"><i></i><i></i></div><div class="cbc" data-bg="#1D9956"><img src="../assets/bande-green.webp" alt="" width="800" height="486"><i></i><i></i></div><div class="cbc" data-bg="#E755A5"><img src="../assets/bande-pink.webp" alt="" width="800" height="486"><i></i><i></i></div><div class="cbc" data-bg="#1A3D8A"><img src="../assets/bande-blue.webp" alt="" width="800" height="486"><i></i><i></i></div><div class="cbc" data-bg="#74207B"><img src="../assets/bande-purple.webp" alt="" width="800" height="486"><i></i><i></i></div></div></div></div></section><style>/* bande couleurs */
+.cbd{position:relative;overflow:hidden;color:#fff;background:#2B2A2F}
+.cbd .wrap{position:relative;height:clamp(420px,36vw,540px);display:flex;align-items:center}
+.cbd h2{position:relative;z-index:2;font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(36px,5.2vw,72px);line-height:1;margin:0}
+.cbd h2 span{display:block;white-space:nowrap}.cbd h2 span+span{opacity:.78}
+.cbg{position:absolute;right:0;top:0;height:100%;aspect-ratio:1.6}
+.cbs3{position:absolute;left:0;top:0;width:1000px;height:1000px;transform-origin:0 0}
+.cbc{position:absolute;left:0;top:0;width:800px;height:486px;transform-origin:0 0;visibility:hidden;border-radius:38px;overflow:hidden;backface-visibility:hidden}
+.cbc.on{visibility:visible}.cbc img{display:block;width:800px;height:486px;max-width:none}
+.cbc i{position:absolute;inset:0;opacity:0;background:radial-gradient(75% 105% at 6% 14%,rgba(255,255,255,.92),rgba(255,255,255,.62) 42%,rgba(255,255,255,0))}
+.cbc i+i{opacity:.6;background:radial-gradient(90% 75% at 32% -6%,rgba(255,255,255,.55),rgba(255,255,255,.2) 55%,rgba(255,255,255,0))}
+@media (max-width:820px){.cbd .wrap{height:auto;display:block;padding-top:48px}.cbd h2{text-align:center}
+.cbg{position:relative;right:auto;left:50%;aspect-ratio:auto;--f:min(100vw,480px);width:var(--f);margin-left:calc(var(--f)/-2);height:calc(var(--f)*1.09);margin-top:14px}}
 </style><script>/* bande couleurs */(function(){var s=document.getElementById('couleurs');if(!s)return;
-var im=[].slice.call(s.querySelectorAll('.cbg img')),k=0,t=0,vis=false;
-function go(n){if(n===k)return;im.forEach(function(x){x.classList.remove('out');});im[k].classList.remove('on');im[k].classList.add('out');im[n].classList.add('on');
-s.style.backgroundColor=im[n].dataset.bg;k=n;}
-function plan(){clearInterval(t);if(vis)t=setInterval(function(){go((k+1)%im.length);},1500);}
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;plan();},{threshold:.25}).observe(s);})();</script>
+var P=["matrix3d(0.7405165,0.7910226,0,7.907432e-05,-0.8554817,0.5183377,0,-0.0002640977,0,0,1,0,660,118.8,0,1)", "matrix3d(0.8333162,0.7417264,0,5.904447e-05,-0.8256931,0.6596406,0,-0.0002067473,0,0,1,0,658.1,82.4,0,1)", "matrix3d(0.8915439,0.6922462,0,3.286602e-05,-0.7819295,0.7685158,0,-0.0001566117,0,0,1,0,658.2,55,0,1)", "matrix3d(0.9241821,0.6479609,0,5.603648e-06,-0.7369146,0.8487191,0,-0.0001160013,0,0,1,0,660.1,34.8,0,1)", "matrix3d(0.9411321,0.6122316,0,-1.791686e-05,-0.6973605,0.9063718,0,-8.523073e-05,0,0,1,0,663.3,20.1,0,1)", "matrix3d(0.9486102,0.5855147,0,-3.677222e-05,-0.6658083,0.9463956,0,-6.267472e-05,0,0,1,0,666.8,9.6,0,1)", "matrix3d(0.9501446,0.5661017,0,-5.136475e-05,-0.6422227,0.9727341,0,-4.67499e-05,0,0,1,0,670,2.6,0,1)", "matrix3d(0.950001,0.553365,0,-6.099719e-05,-0.6263453,0.9890674,0,-3.678382e-05,0,0,1,0,672.7,-2,0,1)", "matrix3d(0.9481837,0.5449762,0,-6.776063e-05,-0.6155761,0.9987086,0,-3.006535e-05,0,0,1,0,674.8,-4.7,0,1)", "matrix3d(0.9471143,0.5397259,0,-7.180644e-05,-0.6084856,1.004928,0,-2.574149e-05,0,0,1,0,676.5,-6.5,0,1)", "matrix3d(0.9454366,0.5352171,0,-7.552622e-05,-0.602821,1.009411,0,-2.203996e-05,0,0,1,0,678.2,-7.9,0,1)", "matrix3d(0.9440308,0.5308588,0,-7.897199e-05,-0.5963505,1.014506,0,-1.792116e-05,0,0,1,0,679.8,-9.3,0,1)", "matrix3d(0.9419229,0.5261305,0,-8.277078e-05,-0.5906269,1.018532,0,-1.473254e-05,0,0,1,0,681.5,-10.6,0,1)", "matrix3d(0.9400127,0.5216723,0,-8.657329e-05,-0.5840948,1.023422,0,-1.061405e-05,0,0,1,0,683.1,-12,0,1)", "matrix3d(0.9381684,0.5173428,0,-9.014651e-05,-0.5780897,1.027929,0,-6.861635e-06,0,0,1,0,684.9,-13.4,0,1)", "matrix3d(0.9365055,0.5131079,0,-9.358538e-05,-0.5719059,1.032572,0,-3.248756e-06,0,0,1,0,686.6,-14.9,0,1)", "matrix3d(0.9345081,0.5088772,0,-9.705648e-05,-0.5662242,1.036868,0,7.482217e-08,0,0,1,0,688.5,-16.3,0,1)", "matrix3d(0.9322959,0.5044357,0,-0.0001007965,-0.5598763,1.041223,0,3.944092e-06,0,0,1,0,690.3,-17.6,0,1)"],T=["matrix3d(0.2679059,0.4787201,0,5.119654e-06,-0.4536439,0.1632627,0,-0.0001481882,0,0,1,0,208.5,297.6,0,1)", "matrix3d(0.3177668,0.4659583,0,3.235502e-06,-0.4642478,0.2406688,0,-0.0001138767,0,0,1,0,215.8,272.8,0,1)", "matrix3d(0.3540421,0.4505455,0,-3.374688e-06,-0.4628666,0.3003874,0,-8.392124e-05,0,0,1,0,221.5,254.1,0,1)", "matrix3d(0.3783378,0.435063,0,-1.293453e-05,-0.4552419,0.3443624,0,-5.953085e-05,0,0,1,0,226.2,240.1,0,1)", "matrix3d(0.3957288,0.4234163,0,-1.961875e-05,-0.4468302,0.3765847,0,-4.044791e-05,0,0,1,0,230.1,229.9,0,1)", "matrix3d(0.4063507,0.4138485,0,-2.612532e-05,-0.4390148,0.3988554,0,-2.660399e-05,0,0,1,0,233.3,222.7,0,1)", "matrix3d(0.4124347,0.4065564,0,-3.219148e-05,-0.4323085,0.4139806,0,-1.610537e-05,0,0,1,0,235.7,217.8,0,1)", "matrix3d(0.4157382,0.4015166,0,-3.621497e-05,-0.4278643,0.4234147,0,-9.842175e-06,0,0,1,0,237.5,214.6,0,1)", "matrix3d(0.4181389,0.3990025,0,-3.76117e-05,-0.4248976,0.4290074,0,-6.3444e-06,0,0,1,0,238.9,212.6,0,1)", "matrix3d(0.4194635,0.3970852,0,-3.899234e-05,-0.4227549,0.432878,0,-3.513517e-06,0,0,1,0,239.9,211.3,0,1)", "matrix3d(0.4202253,0.3956848,0,-4.008668e-05,-0.4212517,0.435534,0,-1.610693e-06,0,0,1,0,240.9,210.2,0,1)", "matrix3d(0.4212384,0.3941727,0,-4.116388e-05,-0.4192853,0.4388969,0,1.481044e-06,0,0,1,0,241.8,209.2,0,1)", "matrix3d(0.4216064,0.3920763,0,-4.310579e-05,-0.4173648,0.441242,0,3.138278e-06,0,0,1,0,242.7,208.2,0,1)", "matrix3d(0.422546,0.390863,0,-4.38779e-05,-0.4156205,0.4442377,0,5.362393e-06,0,0,1,0,243.7,207.1,0,1)", "matrix3d(0.4227948,0.3889174,0,-4.578606e-05,-0.4136605,0.4468329,0,7.615617e-06,0,0,1,0,244.7,206.1,0,1)", "matrix3d(0.4234772,0.387277,0,-4.737047e-05,-0.4114454,0.450218,0,1.076605e-05,0,0,1,0,245.6,205,0,1)", "matrix3d(0.42411,0.3858,0,-4.842486e-05,-0.4097153,0.4524389,0,1.21352e-05,0,0,1,0,246.6,204,0,1)", "matrix3d(0.4247094,0.3840772,0,-4.972303e-05,-0.4077287,0.4552482,0,1.441077e-05,0,0,1,0,247.6,203,0,1)"],L=[0, 0.25, 0.55, 0.85, 1, 0.85, 0.6, 0.42, 0.3, 0.22, 0.17, 0.13, 0.1, 0.08, 0.06, 0.04, 0.02, 0],N=[0, 0, 0.1, 0.3, 0.5, 0.7, 0.85, 1, 1, 1, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.65, 0.6],g=s.querySelector('.cbg'),st=s.querySelector('.cbs3'),c=[].slice.call(s.querySelectorAll('.cbc')),k=-1,vis=false,run=null,ok=false,D=620,E=600/18/D;
+var tel=matchMedia('(max-width:820px)');
+function size(){var m=tel.matches;/* 1000 unites = la hauteur de l image video */
+if(m){var f=g.clientWidth/.5625;st.style.transform='translateY('+(-f*.19)+'px) scale('+f/1000+')';}
+else{var h=g.clientHeight;st.style.transform='translateX('+(-h*.0)+'px) scale('+h/1000+')';}}
+function key(a,p){return a.map(function(v,i){var o={offset:i*E};o[p]=v;return o;}).concat([(function(){var o={offset:1};o[p]=a[a.length-1];return o;})()]);}
+function next(){if(!vis||!ok){run=null;return;}if(k>=0)c[k].classList.remove('on');k=(k+1)%c.length;var e=c[k],M=tel.matches?T:P,li=e.querySelectorAll('i');
+s.style.backgroundColor=e.dataset.bg;e.classList.add('on');
+e.animate(key(M,'transform'),{duration:D,fill:'both'});li[0].animate(key(L,'opacity'),{duration:D,fill:'both'});
+run=li[1].animate(key(N,'opacity'),{duration:D,fill:'both'});run.onfinish=next;}
+function rest(){var e=c[0];e.style.transform=(tel.matches?T:P)[17];}
+size();rest();addEventListener('resize',function(){size();rest();});
+Promise.all(c.map(function(e){var i=e.querySelector('img');return i.decode?i.decode().catch(function(){}):0;})).then(function(){ok=true;if(vis&&!run)next();});
+if('IntersectionObserver' in window)new IntersectionObserver(function(v){vis=v[v.length-1].isIntersecting;if(vis&&!run)next();},{threshold:.2}).observe(s);else{vis=true;next();}
+})();</script>
 
 <section class="sec price" id="tarifs">
 <div class="wrap">
 <div class="sec-h rv"><h2 class="h">Des frais clairs, sans surprise.</h2></div>
-<div class="pg"><div class="pc rv" data-d="80"><b>5 $ minimum</b><span>Première recharge</span><p>Crédités sur votre carte dès la création.</p></div><div class="pc rv" data-d="160"><b>1 à 2 %</b><span>Par paiement</span><p>Un petit pourcentage du montant payé.</p></div><div class="pc rv hl" data-d="240"><b>0 FCFA</b><span>Frais d’entretien</span><p>Ni abonnement mensuel, ni frais annuels.</p></div></div>
+<div class="pg"><div class="pc rv" data-d="80"><b>5 $ minimum</b><span>Première recharge</span><p>Crédités sur votre carte dès la création. Vous pouvez payer tout de suite.</p></div><div class="pc rv" data-d="160"><b>1 à 2 %</b><span>Par paiement</span><p>Un petit pourcentage du montant payé, uniquement quand vous réglez un achat.</p></div><div class="pc rv hl" data-d="240"><b>0 FCFA</b><span>Frais d’entretien</span><p>Ni abonnement mensuel, ni frais annuels. Garder votre carte ne coûte rien.</p></div></div>
 </div>
 </section>
 
 <section class="sec steps" id="creer">
 <div class="wrap">
 <div class="sec-h rv"><h2 class="h">Votre carte en quatre étapes.</h2></div>
-<ol class="sg"><li class="rv" data-d="0"><h3>Ouvrez l’onglet Cartes</h3><p>Dans l’app Cashless, appuyez sur « Créer une carte ». Il vous faut un compte vérifié.</p></li><li class="rv" data-d="90"><h3>Choisissez Visa ou Mastercard</h3><p>Selon ce que vous payez le plus : publicité, e-commerce ou paiement mobile.</p></li><li class="rv" data-d="180"><h3>Personnalisez-la</h3><p>Donnez un nom à votre carte et choisissez parmi 6 couleurs.</p></li><li class="rv" data-d="270"><h3>Rechargez</h3><p>Au moins 5 $ de recharge, et votre carte est prête.</p></li></ol>
+<ol class="sg"><li class="rv" data-d="0"><h3>Ouvrez l’onglet Cartes</h3><p>Dans l’app Cashless, appuyez sur « Créer une carte ». Il vous faut un compte vérifié.</p></li><li class="rv" data-d="90"><h3>Visa ou Mastercard</h3><p>Selon vos besoins : publicité, <span style="white-space:nowrap">e-commerce</span> ou paiement mobile.</p></li><li class="rv" data-d="180"><h3>Personnalisez-la</h3><p>Donnez un nom à votre carte et choisissez parmi 6 couleurs.</p></li><li class="rv" data-d="270"><h3>Rechargez</h3><p>Au moins 5 $ de recharge, et votre carte est prête.</p></li></ol>
 <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 </div>
 </section>
