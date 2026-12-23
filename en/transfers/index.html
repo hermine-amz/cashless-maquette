@@ -508,7 +508,12 @@ header.hid{transform:translateY(-102%)}
 @media (min-width:1101px){html body header nav.wrap.wrap{padding-left:24px!important;padding-right:32px!important}}
 a.bz{white-space:nowrap}nav a.navtop.bz{display:inline-flex!important;align-items:center}
 </style>
-<link rel="icon" href="../../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon.png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png"></head>
+<script id="dltab">(function(){var pc=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);if(!pc)return;
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[href="#telecharger"]');if(!a||innerWidth<821)return;a.target='_blank';a.rel='noopener';e.stopImmediatePropagation();},true);
+/* le nouvel onglet arrive bien sur la section, meme si la page finit de se construire apres */
+if(location.hash==='#telecharger'){var stop=0,t0=Date.now();['wheel','pointerdown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){stop=1},{once:true,passive:true})});
+(function go(){if(stop||Date.now()-t0>3500)return;var e=[].slice.call(document.querySelectorAll('#telecharger')).filter(function(x){return x.offsetHeight})[0];
+if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><link rel="icon" href="../../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon.png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png"></head>
 <body>
 <header class="hd">
 <nav class="wrap" aria-label="Navigation">
@@ -581,13 +586,11 @@ new IntersectionObserver(function(e){e=e[e.length-1];vis=e.isIntersecting;if(vis
 #pays{overflow:hidden;overflow:clip}
 #pays .where-h{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .bub{--s:120px;position:relative;flex:none;width:calc(var(--s)*3.62);height:180px;margin-right:clamp(0px,4vw,70px)}
-.bub i{position:absolute;left:0;top:calc(50% - var(--s)/2);width:var(--s);height:var(--s);border-radius:50%;will-change:transform;filter:drop-shadow(0 14px 20px rgba(21,31,13,.24))}
-.bub .flg{display:block;width:100%;height:100%;border-radius:50%}
-.bub i::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 24%,rgba(255,255,255,.42),rgba(255,255,255,.1) 34%,rgba(255,255,255,0) 52%),radial-gradient(circle at 42% 36%,rgba(0,0,0,0) 56%,rgba(0,0,0,.26) 100%);box-shadow:inset 0 2px 3px rgba(255,255,255,.4),inset 0 -5px 9px rgba(0,0,0,.2)}
+.bub i{position:absolute;left:0;top:calc(50% - var(--s)/2);width:var(--s);height:var(--s);border-radius:50%;overflow:hidden;will-change:transform;box-shadow:0 8px 16px -4px rgba(21,31,13,.22)}
+.bub .flg{display:block;width:100%;height:100%;border-radius:0;box-shadow:none;transform:scale(1.1)}
+.bub i::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,0) 45%,rgba(0,0,0,.07))}
 @media (max-width:1100px){.bub{--s:98px;height:150px}}
 @media (max-width:860px){#pays .where-h{flex-direction:column;align-items:flex-start;gap:18px}.bub{--s:min(98px,24.5vw);order:-1;margin:0 auto}}
-html body #pays{padding:40px 0 28px!important}html body #pays .where-h{margin-bottom:14px!important}
-@media (max-width:860px){html body #pays{padding:28px 0 22px!important}html body #pays .where-h{gap:8px;margin-bottom:16px!important}.bub{height:132px}}
 /* section des frais plus compacte (demande du 23/12/2026) */
 html body #tarifs{padding:44px 0 56px!important}html body #tarifs .sec-h{margin-bottom:26px!important}
 @media (min-width:1000px){html body #tarifs .sec-h,html body #tarifs .sec-h .h{max-width:none!important;white-space:nowrap}}
@@ -598,7 +601,8 @@ function size(){S=el[0].offsetWidth;W=b.clientWidth;}
 /* le rayon (1,42 x la taille) laisse deux voisins separes au moment ou ils changent d ordre */
 function put(){var R=S*1.42;el.forEach(function(e,i){var o=a+i*2*Math.PI/n,d=Math.cos(o),k=(d+1)/2,x=Math.sin(o)*R,y=-S*.09*(1-k)+Math.sin(o*2)*S*.15;
 e.style.transform='translate3d('+((W-S)/2+x).toFixed(2)+'px,'+y.toFixed(2)+'px,0) rotate('+(Math.sin(o)*13).toFixed(2)+'deg) scale('+(.64+.36*k).toFixed(4)+')';
-e.style.zIndex=Math.round(k*200)+1;});}
+e.style.zIndex=Math.round(k*200)+1;
+/* flou dans le rond : net devant, leger derriere */var f=Math.round(Math.max(0,.72-k)*S*.055*4)/4;if(e._f!==f){e._f=f;e.firstElementChild.style.filter=f?'blur('+f+'px)':'none';}});}
 function tick(now){raf=0;if(!vis)return;var dt=Math.min(60,now-(last||now))/1000;last=now;a-=dt*2*Math.PI/8.5;put();raf=requestAnimationFrame(tick);}
 size();put();addEventListener('resize',function(){size();put();});
 function on(v){vis=v;if(v&&!raf){last=0;raf=requestAnimationFrame(tick);}}
@@ -758,8 +762,8 @@ document.addEventListener('pointerdown',function(e){if(focus&&!(e.target.closest
   document.addEventListener('pointerdown', function(e){ var d = document.querySelector('.lang[open]'); if (d && !d.contains(e.target)) d.open = false; });
   // marquee
   var ul = document.querySelector('.mq ul');
-  if (ul) { ul.innerHTML += ul.innerHTML; ul.querySelectorAll('li').forEach(function(li, i){ if (i >= ul.children.length / 2) li.setAttribute('aria-hidden', 'true'); });
-    ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 28000, iterations: Infinity }); }
+  if (ul) { var n0 = ul.children.length; ul.innerHTML = ul.innerHTML.repeat(6); ul.querySelectorAll('li').forEach(function(li, i){ if (i >= n0) li.setAttribute('aria-hidden', 'true'); });
+    ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 84000, iterations: Infinity }); }
   // steps dots
   var sg = document.querySelector('.sg'), dots = document.querySelectorAll('.dots i');
   sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
