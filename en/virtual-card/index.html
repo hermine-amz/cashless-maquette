@@ -153,10 +153,10 @@ details[open] .pm{transform:rotate(45deg);background:#C1FF99;border-color:#C1FF9
 .qr{background:#fff;border-radius:24px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:10px;color:#0C0C0C;font-size:13px;font-weight:600}
 .qr img{width:196px;height:196px;display:block}
 .dlc .deco{position:absolute;pointer-events:none}
-/* la carte sort du bas du bloc, inclinee : le C, cashless et la puce restent lisibles */
-@media (min-width:861px){.dlc .deco{left:auto;right:281px;top:auto;bottom:-49px;width:190px;transform:rotate(-12deg)}}
-@media (min-width:1080px){.dlc .deco{width:270px;right:341px;bottom:-54px}}
-@media (min-width:1200px){.dlc .deco{width:320px;right:334px;bottom:-66px}}
+/* la carte descend du haut du bloc, comme au debut, un peu plus visible */
+@media (min-width:861px){.dlc .deco{left:auto;right:296px;top:-36px;width:150px;transform:rotate(18deg)}}
+@media (min-width:1080px){.dlc .deco{width:200px;right:306px;top:-58px}}
+@media (min-width:1200px){.dlc .deco{width:210px;right:330px;top:-50px}html[lang=en] .dlc .deco{right:318px;top:-62px}}
 /* footer */
 footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
