@@ -571,19 +571,20 @@ new IntersectionObserver(function(e){e=e[e.length-1];vis=e.isIntersecting;if(vis
 #pays{overflow:hidden;overflow:clip}
 #pays .where-h{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .bub{--s:150px;--st:112px;position:relative;flex:none;width:calc(var(--st)*2 + var(--s));height:190px;margin-right:clamp(0px,4vw,70px)}
-.bub i{position:absolute;left:0;top:20px;width:var(--s);height:var(--s);border-radius:50%;opacity:0;filter:drop-shadow(0 14px 20px rgba(21,31,13,.24))}
-.bub i.mv{transition:transform 1s cubic-bezier(.65,0,.25,1),opacity .8s ease}
+.bub i{position:absolute;left:0;top:20px;width:var(--s);height:var(--s);border-radius:50%;will-change:transform;filter:drop-shadow(0 14px 20px rgba(21,31,13,.24))}
 .bub .flg{display:block;width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 5px #C1FF99}
 @media (max-width:1100px){.bub{--s:116px;--st:86px;height:150px}}
 @media (max-width:860px){#pays .where-h{flex-direction:column;align-items:flex-start;gap:18px}.bub{order:-1;margin:0 auto}}
-</style><script>/* drapeaux qui avancent */(function(){var b=document.querySelector('.bub');if(!b)return;
-var el=[].slice.call(b.children),n=el.length,q=[0,1,2],nx=3,id=0;
-function put(e,s){var off=s<0||s>2;e.style.transform='translateX(calc(var(--st) * '+s+')) rotate('+e._r+'deg) scale('+(off?.7:1)+')';e.style.opacity=off?0:1;e.style.zIndex=10-s;}
-function fresh(e,s){e._r=(Math.random()*16-8).toFixed(1);e.classList.remove('mv');put(e,s);void e.offsetWidth;e.classList.add('mv');}
-el.forEach(function(e,i){fresh(e,Math.min(i,3));});
-function tick(){put(el[q.shift()],-1);q.forEach(function(k,s){put(el[k],s);});var e=el[nx];fresh(e,3);put(e,2);q.push(nx);nx=(nx+1)%n;}
-if(!('IntersectionObserver' in window)){setInterval(tick,1250);return;}
-new IntersectionObserver(function(v){v=v[v.length-1].isIntersecting;if(v&&!id)id=setInterval(tick,1250);else if(!v&&id){clearInterval(id);id=0;}},{threshold:.15}).observe(b);
+</style><script>/* drapeaux en cercle */(function(){var b=document.querySelector('.bub');if(!b)return;
+var el=[].slice.call(b.children),n=el.length,S=150,W=374,a=0,raf=0,last=0,vis=false;
+function size(){S=el[0].offsetWidth;W=b.clientWidth;}
+function put(){var R=(W-S*.8)/2+S*.06;el.forEach(function(e,i){var o=a+i*2*Math.PI/n,d=Math.cos(o),k=(d+1)/2,x=Math.sin(o)*R,y=-S*.09*(1-k)+Math.sin(o*2)*S*.075;
+e.style.transform='translate3d('+((W-S)/2+x).toFixed(2)+'px,'+y.toFixed(2)+'px,0) rotate('+(Math.sin(o)*9).toFixed(2)+'deg) scale('+(.6+.4*k).toFixed(4)+')';
+e.style.zIndex=Math.round(k*200)+1;});}
+function tick(now){raf=0;if(!vis)return;var dt=Math.min(60,now-(last||now))/1000;last=now;a-=dt*2*Math.PI/12;put();raf=requestAnimationFrame(tick);}
+size();put();addEventListener('resize',function(){size();put();});
+function on(v){vis=v;if(v&&!raf){last=0;raf=requestAnimationFrame(tick);}}
+if('IntersectionObserver' in window)new IntersectionObserver(function(v){on(v[v.length-1].isIntersecting);}).observe(b);else on(true);
 })();</script>
 </section>
 
