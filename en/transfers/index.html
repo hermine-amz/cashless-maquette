@@ -586,6 +586,8 @@ new IntersectionObserver(function(e){e=e[e.length-1];vis=e.isIntersecting;if(vis
 .bub i::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 24%,rgba(255,255,255,.42),rgba(255,255,255,.1) 34%,rgba(255,255,255,0) 52%),radial-gradient(circle at 42% 36%,rgba(0,0,0,0) 56%,rgba(0,0,0,.26) 100%);box-shadow:inset 0 2px 3px rgba(255,255,255,.4),inset 0 -5px 9px rgba(0,0,0,.2)}
 @media (max-width:1100px){.bub{--s:98px;height:150px}}
 @media (max-width:860px){#pays .where-h{flex-direction:column;align-items:flex-start;gap:18px}.bub{--s:min(98px,24.5vw);order:-1;margin:0 auto}}
+html body #pays{padding:40px 0 28px!important}html body #pays .where-h{margin-bottom:14px!important}
+@media (max-width:860px){html body #pays{padding:28px 0 22px!important}html body #pays .where-h{gap:8px;margin-bottom:16px!important}.bub{height:132px}}
 </style><script>/* drapeaux en cercle */(function(){var b=document.querySelector('.bub');if(!b)return;
 var el=[].slice.call(b.children),n=el.length,S=150,W=374,a=0,raf=0,last=0,vis=false;
 function size(){S=el[0].offsetWidth;W=b.clientWidth;}
