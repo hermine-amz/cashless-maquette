@@ -560,24 +560,24 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 </style><style>/* contact allégé */
 .cth{padding:96px 0 0}
 .ctn.sec{padding:72px 0 120px}
-.ctn .ctg{grid-template-columns:1.15fr 1fr;gap:32px;align-items:stretch}
+.ctn .ctg{grid-template-columns:minmax(0,1fr) 380px;gap:32px;align-items:start}
 .ctn .ctf{padding:44px;box-shadow:0 24px 60px -40px rgba(12,12,12,.22)!important}
 .ctn .ctf form{gap:24px 20px}
 .ctn .ctf h2{margin-bottom:28px;font-size:26px}
 .csafe{display:flex;gap:10px;align-items:flex-start;margin:4px 0 0;padding-top:22px;border-top:1px solid #F0EEEB;font-size:13.5px;line-height:1.55;color:#666}
 .csafe svg{flex:none;width:18px;height:18px;margin-top:1px}
 .ctn .ctf .demo{margin-top:-10px}
-.cchat{background:#0C0C0C;color:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:28px;min-width:0}
-.cch{display:flex;align-items:center;gap:14px}
-.cav{width:46px;height:46px;border-radius:50%;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font:700 26px/1 'Titillium Web',sans-serif;padding-bottom:4px;box-sizing:border-box;flex:none}
-.cch b{display:block;font:800 18px Urbanist,sans-serif}
-.cch div span{display:block;font-size:13.5px;color:#A9A9A9;margin-top:3px}
-.ccb{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.cchat{background:#0C0C0C;color:#fff;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:20px;min-width:0;position:sticky;top:96px}
+.cch{display:flex;align-items:center;gap:12px}
+.cav{width:40px;height:40px;border-radius:50%;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font:700 23px/1 'Titillium Web',sans-serif;padding-bottom:4px;box-sizing:border-box;flex:none}
+.cch b{display:block;font:800 16px Urbanist,sans-serif}
+.cch div span{display:block;font-size:12.5px;color:#A9A9A9;margin-top:3px}
+.ccb{display:flex;flex-direction:column;gap:10px}
 .cm{position:relative;max-width:82%;align-self:flex-start}
 .cm.u{align-self:flex-end}
-.cm p{margin:0;padding:13px 17px;border-radius:20px;font-size:15px;line-height:1.5;background:#222;color:#F4F4F4;border-bottom-left-radius:6px}
+.cm p{margin:0;padding:10px 14px;border-radius:17px;font-size:14px;line-height:1.45;background:#222;color:#F4F4F4;border-bottom-left-radius:6px}
 .cm.u p{background:#C1FF99;color:#0C0C0C;border-radius:20px;border-bottom-right-radius:6px}
-.cty{position:absolute;left:0;bottom:0;display:flex;gap:5px;padding:16px 17px;border-radius:20px;border-bottom-left-radius:6px;background:#222;opacity:0;visibility:hidden;transition:opacity .2s}
+.cty{position:absolute;left:0;bottom:0;display:flex;gap:5px;padding:14px 15px;border-radius:20px;border-bottom-left-radius:6px;background:#222;opacity:0;visibility:hidden;transition:opacity .2s}
 .cty i{width:7px;height:7px;border-radius:50%;background:#A9A9A9;animation:cdot 1s ease-in-out infinite}
 .cty i:nth-child(2){animation-delay:.15s}.cty i:nth-child(3){animation-delay:.3s}
 @keyframes cdot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
@@ -586,15 +586,16 @@ footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
 .cchat.play .cm.on p{opacity:1;transform:none}
 .cchat.play .cm.ty .cty{opacity:1;visibility:visible}
 .ccf{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.ccf a{background:#fff;color:#0C0C0C;text-decoration:none;font:800 15px Urbanist,sans-serif;padding:13px 22px;border-radius:999px;transition:background .2s}
+.ccf a{background:#fff;color:#0C0C0C;text-decoration:none;font:800 14px Urbanist,sans-serif;padding:11px 18px;border-radius:999px;transition:background .2s}
 .ccf a:hover{background:#C1FF99}
-.ccf span{font-size:12.5px;color:#8F8F8F}
+.ccf span{font-size:12px;color:#8F8F8F}
 .cline{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:40px;margin-top:72px;padding-top:40px;border-top:1px solid #E9E7E4}
 .cline b{display:block;font:800 16px Urbanist,sans-serif;margin-bottom:10px}
 .cline a,.cline p{display:block;margin:0;font-size:15px;line-height:1.6;color:#555;text-decoration:none}
 .cline a{padding:3px 0}.cline a:hover{color:#0C0C0C;text-decoration:underline;text-underline-offset:4px}
-@media (max-width:960px){.ctn .ctg{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.cth{padding:56px 0 0}.ctn.sec{padding:40px 0 72px}.ctn .ctg{gap:24px}.ctn .ctf{padding:26px 22px}.cchat{padding:24px 20px;border-radius:22px}.cm{max-width:88%}.cline{grid-template-columns:1fr;gap:28px;margin-top:48px;padding-top:32px}.cline a{padding:7px 0}}
+@media (max-width:1100px){.ctn .ctg{grid-template-columns:minmax(0,1fr) 330px;gap:24px}}
+@media (max-width:860px){.ctn .ctg{grid-template-columns:minmax(0,1fr)}.cchat{position:static}}
+@media (max-width:640px){.cth{padding:56px 0 0}.ctn.sec{padding:40px 0 72px}.ctn .ctg{gap:24px}.ctn .ctf{padding:26px 22px}.cm{max-width:88%}.cline{grid-template-columns:1fr;gap:28px;margin-top:48px;padding-top:32px}.cline a{padding:7px 0}}
 @media not all{.cty i{animation:none!important}.cchat.play .cm p{transform:none!important;transition:opacity .45s ease!important}}
 </style><style>/* fsoc */.fsoc{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}.fsoc a{width:40px;height:40px;border-radius:50%;background:#fff;color:#0C0C0C!important;display:flex!important;align-items:center;justify-content:center;transition:background .2s,transform .2s}.fsoc a:hover{background:#C1FF99;transform:translateY(-2px)}</style><style>.nt{text-transform:none!important}</style><style>/* mega-menu */
 .navl,.navlinks{align-items:center}
@@ -699,7 +700,7 @@ header nav>a:first-child{flex:none}header nav>div:last-child{flex:none;white-spa
 </div>
 <aside class="cchat rv" id="cchat" aria-label="Exemple de conversation">
 <div class="cch"><span class="cav" aria-hidden="true">c</span><div><b>Support Cashless</b><span>De vrais humains vous répondent, 24h/24</span></div></div>
-<div class="ccb"><div class="cm u"><p>Bonjour ! Je voudrais envoyer de l’argent à ma sœur au Nigeria.</p></div><div class="cm s"><p>Bonjour, avec plaisir !</p><span class="cty" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="cm s"><p>Rechargez votre compte, changez vos FCFA en naira, puis envoyez. Tout se fait dans l’app.</p><span class="cty" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="cm u"><p>Et si elle a déjà Cashless ?</p></div><div class="cm s"><p>Alors c’est gratuit et instantané : il vous suffit de son Cashtag.</p><span class="cty" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="cm u"><p>Parfait, merci !</p></div></div>
+<div class="ccb"><div class="cm u"><p>Bonjour ! Je voudrais envoyer de l’argent à ma sœur au Nigeria.</p></div><div class="cm s"><p>Avec plaisir ! Changez vos FCFA en naira, puis envoyez, tout se fait dans l’app.</p><span class="cty" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="cm u"><p>Et si elle a déjà Cashless ?</p></div><div class="cm s"><p>C’est gratuit et instantané, avec son Cashtag.</p><span class="cty" aria-hidden="true"><i></i><i></i><i></i></span></div></div>
 <div class="ccf"><a href="#telecharger">Discuter dans l’app</a><span>Exemple de conversation</span></div>
 </aside>
 </div>
