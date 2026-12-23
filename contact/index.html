@@ -712,12 +712,9 @@ header.hid{transform:translateY(-102%)}
 @media (min-width:1101px){html body header nav.wrap.wrap{padding-left:24px!important;padding-right:32px!important}}
 a.bz{white-space:nowrap}nav a.navtop.bz{display:inline-flex!important;align-items:center}
 </style>
-<script id="dltab">(function(){var pc=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);if(!pc)return;
-addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[href="#telecharger"]');if(!a||innerWidth<821)return;a.target='_blank';a.rel='noopener';e.stopImmediatePropagation();},true);
-/* le nouvel onglet arrive bien sur la section, meme si la page finit de se construire apres */
-if(location.hash==='#telecharger'){var stop=0,t0=Date.now();['wheel','pointerdown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){stop=1},{once:true,passive:true})});
-(function go(){if(stop||Date.now()-t0>3500)return;var e=[].slice.call(document.querySelectorAll('#telecharger')).filter(function(x){return x.offsetHeight})[0];
-if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,(innerHeight-r.height)/2);if(Math.abs(r.top-y)>6)scrollTo({top:scrollY+r.top-y,behavior:'instant'})}setTimeout(go,120)})()}})()</script><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"></head>
+<script id="dltab">/* store v1 */(function(){var u=navigator.userAgent,ap=/iPhone|iPad|iPod|Macintosh/.test(u),mob=/Android|iPhone|iPad|iPod|Mobile/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);
+function f(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;if(ap)a.href='https://apps.apple.com/fr/app/cashless-africa/id6758164587';if(!mob){a.target='_blank'}}
+['pointerover','pointerdown','touchstart','focusin','click'].forEach(function(t){addEventListener(t,f,{capture:true,passive:true})})})()</script><link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"></head>
 <body>
 <header class="hd">
 <nav class="wrap" aria-label="Navigation">
@@ -725,7 +722,7 @@ if(e){var c=e.querySelector('.rv')||e,r=c.getBoundingClientRect(),y=Math.max(90,
 <div class="navl"><a class="navtop" href="../">Accueil</a><a class="navtop" href="../transferts/">Transferts</a><a class="navtop" href="../carte-virtuelle/">Carte virtuelle</a><a class="navtop" href="../services/">Services</a><div class="mega"><button type="button" aria-expanded="false" aria-haspopup="true">Entreprise<svg class="car" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="mpanel p3"><div><span class="mh">À propos de Cashless</span><a href="../a-propos/"><b>Qui sommes-nous ?</b><span>Un aperçu de Cashless et de notre histoire.</span></a></div><div><span class="mh">Rejoignez-nous</span><a href="../carrieres/"><b>Carrières</b><span>Rejoignez l’équipe ou envoyez une candidature spontanée.</span></a></div><div><span class="mh">Ressources</span><a href="../cgu/"><b>Conditions générales</b><span>Les règles d’utilisation de Cashless.</span></a><a href="../confidentialite/"><b>Confidentialité</b><span>Comment nous protégeons vos données.</span></a></div></div></div><a class="navtop bz" href="../business/" style="text-decoration:none">Business</a></div>
 <div class="hr">
 <details class="lang"><summary aria-label="Choisir la langue"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>FR<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="pop"><a href="./" lang="fr" hreflang="fr" aria-current="true">Français <span>✓</span></a><a href="../en/contact/" lang="en" hreflang="en">English</a></div></details>
-<a class="pill" href="#telecharger">Télécharger l’app</a>
+<a class="pill" data-store rel="noopener" href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa">Télécharger l’app</a>
 <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </nav>
