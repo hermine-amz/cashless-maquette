@@ -591,10 +591,6 @@ new IntersectionObserver(function(e){e=e[e.length-1];vis=e.isIntersecting;if(vis
 .bub i::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,0) 45%,rgba(0,0,0,.07))}
 @media (max-width:1100px){.bub{--s:98px;height:150px}}
 @media (max-width:860px){#pays .where-h{flex-direction:column;align-items:flex-start;gap:18px}.bub{--s:min(98px,24.5vw);order:-1;margin:0 auto}}
-/* section des frais plus compacte (demande du 23/12/2026) */
-html body #tarifs{padding:44px 0 56px!important}html body #tarifs .sec-h{margin-bottom:26px!important}
-@media (min-width:1000px){html body #tarifs .sec-h,html body #tarifs .sec-h .h{max-width:none!important;white-space:nowrap}}
-@media (max-width:860px){html body #tarifs{padding:36px 0 36px!important}html body #tarifs .sec-h{margin-bottom:18px!important}html body #tarifs .pg{gap:12px}}
 </style><script>/* drapeaux en cercle */(function(){var b=document.querySelector('.bub');if(!b)return;
 var el=[].slice.call(b.children),n=el.length,S=150,W=374,a=0,raf=0,last=0,vis=false;
 function size(){S=el[0].offsetWidth;W=b.clientWidth;}
@@ -708,13 +704,6 @@ document.addEventListener('pointerdown',function(e){if(focus&&!(e.target.closest
 <div class="tuph rv" aria-hidden="true"><img src="../../assets/scr-topup.webp?v=1" alt="" width="504" height="1091" loading="lazy"></div>
 </div>
 </section>
-<section class="sec price" id="tarifs">
-<div class="wrap">
-<div class="sec-h rv"><h2 class="h">Clear fees, no surprises.</h2></div>
-<style>@media (min-width:861px){.pg{grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:center}}.pnote{margin:0;padding:8px 12px;font-size:18px;line-height:1.5;font-weight:600;color:#151F0D}</style><div class="pg"><div class="pc rv hl" data-d="0"><b>0 F</b><span>Between Cashless users</span><p>Free and instant with the Cashtag.</p></div><div class="pc rv" data-d="80"><b>Live</b><span>FCFA ⇄ naira rate</span><p>Shown in the app before every exchange.</p></div><p class="pnote rv" data-d="160">No bad surprises: in the app, the exchange rate is shown clearly before every transaction. You know exactly what you send and what your loved one receives.</p></div>
-</div>
-</section>
-
 <section class="sec steps" id="etapes">
 <div class="wrap">
 <div class="sec-h rv"><h2 class="h">Your first transfer in four steps.</h2></div>
