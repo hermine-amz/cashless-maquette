@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Transferts : Cash’astuces | Cashless Africa</title>
+<meta name="description" content="Envoyer à un utilisateur Cashless ou à un numéro Mobile Money.">
+<link rel="alternate" hreflang="fr" href="https://hermine-amz.github.io/cashless-maquette/cash-astuces/transferts/">
+<link rel="alternate" hreflang="en" href="https://hermine-amz.github.io/cashless-maquette/en/cash-tips/transfers/">
+<meta property="og:title" content="Transferts : Cash’astuces | Cashless Africa">
+<meta property="og:description" content="Envoyer à un utilisateur Cashless ou à un numéro Mobile Money.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@700;900&amp;family=Inter:wght@400;500;600&amp;family=Urbanist:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#0C0C0C}
+body{margin:0;background:#fff;color:#0C0C0C;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.h{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;margin:0}
+.k{font-family:Urbanist,sans-serif;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.lead{font-size:18px;line-height:1.6;color:#3D3D3D;margin:0}
+section[id]{scroll-margin-top:80px}
+/* header */
+.hd{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid #EEECEA}
+.hd nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.logo{display:inline-flex;align-items:center;min-height:44px}.logo img{height:28px;width:auto;display:block}
+.navl{display:flex;gap:32px;font-size:15px;font-weight:500}
+.navl a{text-decoration:none;position:relative;padding:6px 0}
+.navl a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#0C0C0C}
+.hr{display:flex;align-items:center;gap:16px}
+.lang{position:relative}
+.lang summary{list-style:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border-radius:999px;border:1px solid #E4E2DF;font-size:14px;font-weight:600;cursor:pointer}
+.lang summary::-webkit-details-marker{display:none}
+.lang .pop{position:absolute;right:0;top:46px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.12);padding:6px;min-width:150px;display:flex;flex-direction:column}
+.lang .pop a{display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;font-size:14px;text-decoration:none}
+.lang .pop a[aria-current]{background:#F4F3F1;font-weight:600}
+.pill{background:#0C0C0C;color:#fff;font-family:Urbanist,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.pill:hover{color:#C1FF99}
+.burger{display:none;width:44px;height:44px;border-radius:999px;border:1px solid #E4E2DF;background:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0;color:#0C0C0C}
+.mmenu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #EEECEA;box-shadow:0 20px 30px -20px rgba(0,0,0,.25);padding:8px 20px 20px;flex-direction:column}
+.mmenu.open{display:flex}
+.mmenu>a{display:flex;align-items:center;justify-content:space-between;min-height:52px;border-bottom:1px solid #F1F0EE;font-family:Urbanist,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+.mlang{display:flex;gap:8px;padding-top:16px}
+.mlang a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #E4E2DF;font-size:14px;font-weight:600;text-decoration:none}
+.mlang a[aria-current]{background:#0C0C0C;color:#fff;border-color:#0C0C0C}
+/* breadcrumb */
+.crumbs{display:flex;gap:8px;align-items:center;font-size:13px;color:#777;margin:0 0 28px;padding:0;list-style:none}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:#0C0C0C}
+.crumbs li+li::before{content:"/";margin-right:8px;color:#BDBDBD}
+/* hero */
+.hero{background:#fff;padding:24px 0 64px;overflow:hidden;position:relative}
+.hg{position:relative;height:clamp(440px,calc(100svh - 120px),680px)}
+.htxt{position:absolute;left:0;bottom:0;z-index:3;display:flex;flex-direction:column;align-items:flex-start;max-width:560px}
+.hero h1{font-family:Urbanist,sans-serif;font-weight:800;font-size:clamp(38px,6.4svh,56px);line-height:1.06;letter-spacing:-.04em;margin:0 0 18px}
+.hero h1 mark{background:linear-gradient(transparent 12%,#C1FF99 12%,#C1FF99 94%,transparent 94%);color:inherit;padding:0 .12em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.htxt .lead{max-width:480px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:8px;background:#F7F7F5;border:1px solid #EEECEA;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.chips li svg{color:#0C0C0C;background:#C1FF99;border-radius:999px;padding:3px;width:20px;height:20px}
+.stores{display:flex;gap:12px;flex-wrap:wrap}
+.stores a{display:inline-flex;min-height:44px}.stores img{height:46px;width:auto;display:block}
+.fanw{position:absolute;inset:0;z-index:1}
+.fan2{position:absolute;inset:0;transform-origin:30% 100%}
+.f2c{position:absolute;left:63%;top:15%;width:clamp(300px,calc((100svh - 120px) * .8),580px);aspect-ratio:800/486;transform-origin:35% 170%;transform:rotate(0deg);transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.fan2{--k:1.45}
+.fan2.open .f2c{transform:rotate(calc(var(--a) * var(--k)))}
+.fan2.done .f2c{transition:transform .45s cubic-bezier(.2,.8,.2,1);transition-delay:0s!important}
+.fan2.done .f2c:hover{transform:rotate(calc(var(--a) * var(--k))) translateY(-28px)}
+.f2c img{width:100%;height:100%;display:block;object-fit:contain;filter:drop-shadow(0 26px 30px rgba(12,12,12,.26));user-select:none;-webkit-user-drag:none}
+/* marquee */
+.where{padding:88px 0 96px;background:#C1FF99;color:#151F0D}
+.where .k{color:#151F0D;opacity:.75}
+.where-h{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:36px}
+.where-h .h{font-size:56px;max-width:720px}
+.mq{overflow:hidden;margin-bottom:-20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq ul{display:flex;gap:12px;width:max-content;margin:0;padding:6px 0 26px;list-style:none}
+.mq li{display:flex;align-items:center;gap:10px;font-family:Urbanist,sans-serif;font-weight:700;font-size:20px;padding:16px 26px;border-radius:999px;background:#fff;border:1px solid #fff;white-space:nowrap;box-shadow:0 8px 18px -12px rgba(21,31,13,.28)}
+.mq li:nth-child(4n+3){background:#0C0C0C;color:#fff;border-color:#0C0C0C}
+/* visa vs mc */
+.sec{padding:96px 0}
+.sec-h{max-width:760px;margin-bottom:44px;display:flex;flex-direction:column;gap:16px}
+.sec-h .h{font-size:56px}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.vmc{border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:20px;min-height:360px;position:relative;overflow:hidden}
+.vmc.v{background:#0C0C0C;color:#fff}
+.vmc.m{background:#F7F7F5;border:1px solid #EEECEA}
+.vmc .tag{align-self:flex-start;font-family:Urbanist,sans-serif;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.vmc.v .tag{background:#fff;color:#0C0C0C}.vmc.m .tag{background:#C1FF99;color:#0C0C0C}
+.vmc h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0;max-width:380px}
+.vmc small{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.6}
+.vmc ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.vmc li{display:flex;gap:12px;align-items:center;font-size:17px}
+.vmc li svg{flex:none;width:26px;height:26px;padding:4px;border-radius:999px;background:#C1FF99;color:#0C0C0C}
+.vmc ul{max-width:64%}
+.vmc .mini{position:absolute;right:-56px;bottom:-56px;width:250px;transform:rotate(-14deg);opacity:.95;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35));pointer-events:none}
+/* pricing */
+.price{background:#EEECEA}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pc{background:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.pc b{font-family:Urbanist,sans-serif;font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1.05}
+.pc span{font-weight:600;font-size:16px;margin-top:6px}
+.pc p{margin:0;font-size:14px;line-height:1.5;color:#555}
+.pc.hl{background:#0C0C0C;color:#fff}.pc.hl b{color:#C1FF99}.pc.hl p{color:#BDBDBD}
+.calc{margin-top:24px;background:#fff;border-radius:28px;padding:32px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.calc h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:24px;margin:0 0 14px}
+.calc label{display:block;font-size:13px;font-weight:600;color:#666;margin-bottom:8px}
+.amt{display:flex;align-items:center;border:1px solid #E4E2DF;border-radius:16px;padding:0 16px;height:60px;background:#F7F7F5}
+.amt span{font-family:Urbanist,sans-serif;font-weight:800;font-size:26px;color:#999}
+.amt input{border:0;background:transparent;font-family:Urbanist,sans-serif;font-weight:800;font-size:28px;width:100%;outline:none;padding-left:6px;color:#0C0C0C}
+.amt:focus-within{border-color:#0C0C0C;background:#fff}
+.range{width:100%;margin-top:14px;accent-color:#0C0C0C}
+.res{border-radius:20px;background:#F7F7F5;padding:20px 22px}
+.res small{display:block;font-size:13px;font-weight:600;color:#666;margin-bottom:6px}
+.res b{font-family:Urbanist,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em}
+.res.dk{background:#0C0C0C;color:#fff}.res.dk small{color:#BDBDBD}.res.dk b{color:#C1FF99}
+.calc .note{grid-column:1/-1;margin:0;font-size:13px;color:#777}
+/* steps */
+.steps{background:#0C0C0C;color:#fff}
+.steps .k{color:#C1FF99}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:st;margin:0;padding:0;list-style:none}
+.sg li{border-radius:24px;background:#1A1A1A;border:1px solid #262626;padding:28px;display:flex;flex-direction:column;gap:12px;min-height:250px;transition:background .3s,border-color .3s}
+.sg li:hover{background:#202020;border-color:#3A3A3A}
+.sg li::before{counter-increment:st;content:counter(st);width:44px;height:44px;border-radius:999px;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:20px;margin-bottom:auto}
+.sg h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;line-height:1.2;margin:24px 0 0}
+.sg p{margin:0;color:#BDBDBD;font-size:15px;line-height:1.55}
+/* more */
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mc2{border:1px solid #EEECEA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.mc2 i{width:48px;height:48px;border-radius:14px;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.mc2 h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:20px;margin:0}
+.mc2 p{margin:0;font-size:15px;line-height:1.55;color:#555}
+/* faq */
+.faq{background:#F7F7F5}
+.faq-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.faq-g .sec-h{position:sticky;top:110px}
+.faq details{border-bottom:1px solid #E4E2DF;padding:22px 0;overflow:hidden}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;font-family:Urbanist,sans-serif;font-weight:700;font-size:20px}
+.faq summary::-webkit-details-marker{display:none}
+.pm{flex:none;width:32px;height:32px;border-radius:999px;background:#fff;border:1px solid #E4E2DF;display:flex;align-items:center;justify-content:center;transition:transform .3s,background .3s}
+details[open] .pm{transform:rotate(45deg);background:#C1FF99;border-color:#C1FF99}
+.faq details p{margin:14px 0 0;font-size:16px;line-height:1.65;color:#444;max-width:640px}
+/* download */
+.dl{padding:0 0 96px}
+.dlc{background:#0C0C0C;color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;position:relative;overflow:hidden}
+.dlc .h{font-size:60px}
+.dlc p{color:#BDBDBD;font-size:18px;line-height:1.55;margin:18px 0 28px;max-width:520px}
+.qr{background:#fff;border-radius:24px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:10px;color:#0C0C0C;font-size:13px;font-weight:600}
+.qr img{width:196px;height:196px;display:block}
+.dlc .deco{position:absolute;left:47%;top:-64px;width:210px;transform:rotate(18deg);opacity:.9;pointer-events:none}
+/* footer */
+footer{background:#0C0C0C;color:#BDBDBD;padding:40px 0 48px;font-size:14px}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fg>div{display:flex;flex-direction:column;gap:10px}
+.fg a{color:#BDBDBD;text-decoration:none}.fg a:hover{color:#fff}
+.fg .t{color:#fff;font-weight:600}
+.fwm{width:100%;height:auto;display:block;margin:28px 0 8px}
+.fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #222;padding-top:20px;font-size:13px}
+.fb a{color:#BDBDBD;text-decoration:none;margin-left:16px}
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:1080px){
+  .pg,.sg,.mg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .calc{grid-template-columns:1fr 1fr}.calc>div:first-child{grid-column:1/-1}
+}
+@media (max-width:820px){
+  .wrap{padding:0 20px}
+  .navl,.lang,.hd .pill.full{display:none}
+  .burger{display:inline-flex}
+  .hd nav{height:60px}.logo img{height:24px}
+  .pill{font-size:14px;padding:10px 16px}
+  .hero{padding:24px 0 72px}
+  .hg{height:auto;display:flex;flex-direction:column}
+  .htxt{position:relative;max-width:none}
+  .hero h1{font-size:42px;line-height:1.08}
+  .fanw{position:relative;inset:auto;height:420px;order:-1;margin-bottom:20px}
+  .fan2{--k:1.2}
+  .f2c{width:240px;left:50%;margin-left:-82px;top:120px}
+  .lead{font-size:16px}
+  .chips li{font-size:13px;padding:7px 12px}
+  .stores img{height:42px}
+  .where{padding:56px 0 64px}
+  .where-h{flex-direction:column;align-items:start;gap:14px;margin-bottom:24px}
+  .where-h .h,.sec-h .h{font-size:36px}
+  .mq li{font-size:16px;padding:12px 20px}
+  .sec{padding:64px 0}
+  .sec-h{margin-bottom:28px}
+  .vm{grid-template-columns:1fr}
+  .vmc{padding:28px;min-height:0;padding-bottom:190px}
+  .vmc h3{font-size:24px}
+  .vmc ul{max-width:none}
+  .vmc .mini{width:230px;right:-18px;bottom:-14px;transform:rotate(-10deg)}
+  .pg,.mg{grid-template-columns:1fr 1fr;gap:12px}
+  .pc{padding:20px;border-radius:20px}.pc b{font-size:24px}
+  .calc{grid-template-columns:1fr;padding:22px;border-radius:24px}
+  .sg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none;gap:12px}
+  .sg::-webkit-scrollbar{display:none}
+  .sg li{flex:none;width:78%;scroll-snap-align:start;min-height:230px}
+  .dots{display:flex!important}
+  .mg{grid-template-columns:1fr}
+  .faq-g{grid-template-columns:1fr;gap:8px}.faq-g .sec-h{position:static}
+  .faq summary{font-size:17px}
+  .dl{padding:0 0 64px}
+  .dlc{grid-template-columns:1fr;padding:28px 22px 120px;border-radius:24px}
+  .dlc .h{font-size:34px}
+  .dlc p{font-size:15px;margin:12px 0 20px}
+  .qr{display:none}
+  .dlc .deco{width:170px;left:auto;right:-12px;top:auto;bottom:-16px;transform:rotate(-12deg);opacity:1}
+  .fg{grid-template-columns:1fr 1fr;gap:28px 16px}.fg>div:first-child{grid-column:1/-1}
+  .fb{flex-direction:column}.fb a{margin:0 16px 0 0}
+}
+@media (max-width:380px){.pg{grid-template-columns:1fr}}
+.dots{display:none;justify-content:center;gap:6px;margin-top:20px}
+.dots i{width:6px;height:6px;border-radius:3px;background:#3A3A3A;transition:width .3s,background .3s}
+.dots i.on{width:18px;background:#C1FF99}
+
+/* transfer hero */
+.tvis{position:absolute;inset:0;z-index:1}
+.tv-in{position:absolute;left:57%;top:2%;width:clamp(380px,calc(100svh - 170px),560px);aspect-ratio:1}
+.orb{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 28%,#E6FFD6 0,#C1FF99 55%,#A9F27C 100%)}
+.orb::after{content:"";position:absolute;inset:14%;border-radius:50%;border:1.5px dashed rgba(12,12,12,.14);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fb2{position:absolute;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:#fff;padding:4px;box-shadow:0 14px 26px -12px rgba(12,12,12,.4);animation:bob 5s ease-in-out infinite}
+.fb2 svg{width:100%;height:100%;display:block}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.feed{position:absolute;left:50%;top:52%;width:min(380px,84%);height:0;transform:translateX(-50%)}
+.tn{position:absolute;left:0;right:0;top:0;background:#fff;border-radius:22px;padding:16px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 26px 44px -20px rgba(12,12,12,.45);opacity:0;transform:translateY(-50%) translateY(70px) scale(.9);transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s}
+.tn.p0{opacity:1;transform:translateY(-50%) scale(1);z-index:3}
+.tn.p1{opacity:.85;transform:translateY(-50%) translateY(-44px) scale(.92);z-index:2}
+.tn.p2{opacity:.5;transform:translateY(-50%) translateY(-80px) scale(.84);z-index:1}
+.tn.out{opacity:0;transform:translateY(-50%) translateY(-110px) scale(.78);z-index:0}
+.tn .ic{flex:none;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#0C0C0C;color:#C1FF99;font-family:Urbanist,sans-serif;font-weight:800;font-size:20px}
+.tn .ic svg{width:44px;height:44px}
+.tn span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tn b{font-family:Urbanist,sans-serif;font-weight:800;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tn small{font-size:13px;color:#777}
+.tn em{font-style:normal;font-family:Urbanist,sans-serif;font-weight:800;font-size:18px;white-space:nowrap}
+.tn em.in{color:#1A9A48}
+/* nigeria compact */
+.ng.sec{padding:64px 0}.ng .h{font-size:clamp(32px,3.6vw,52px)}.ng .lead{font-size:16px}.ng ol{margin-top:20px;gap:12px}.ng ol li::before{width:32px;height:32px}.ng ol b{font-size:17px;margin:4px 0 2px}.ng .note{margin-top:18px}
+.ng .cv{justify-self:end;width:min(440px,100%);padding:20px;gap:8px;border-radius:22px}.ng .cvr{padding:8px 10px 8px 14px;border-radius:14px}.ng .cvr input,.ng .cvr output{font-size:24px}.ng .cv .swap{width:40px;height:40px;margin:-2px auto}.ng .cv .rate{font-size:13px}.ng .cv small{font-size:11px}
+/* 3 blocs compacts */
+.tu.sec{padding-top:64px}.tu .h,.price .h,.steps .h{font-size:clamp(32px,3.6vw,52px)}.tu .lead{font-size:16px}.tu-g>div:first-child{padding-bottom:56px}
+.tul{margin-top:20px;gap:10px}.tul li{padding:12px 16px;border-radius:16px;gap:14px}.tul li i{width:42px;height:42px;border-radius:12px}.tul li i svg{width:22px;height:22px}.tul b{font-size:17px}.tul small{font-size:14px}
+.tu .tu-g{align-items:stretch}.tu .tuph{align-self:end;width:min(320px,100%);height:470px;min-height:0}.tu .tuph img{height:100%;object-fit:cover;object-position:top}
+@media (max-width:900px){.tu .tuph{align-self:end;height:365px;min-height:0;width:270px}}
+.price.sec{padding:64px 0}.price .pg{margin-top:-8px}.price .pc{padding:22px;border-radius:20px;gap:6px}.price .pc b{font-size:28px}.price .pc span{font-size:15px;margin-top:4px}
+.steps.sec{padding:64px 0}.steps .sg li{padding:20px}.steps .sg li::before{width:36px;height:36px;font-size:17px}.steps .sg h3{font-size:19px;margin-top:10px}.steps .sg p{font-size:14px}
+/* étapes compactes */
+.steps.sec{padding:72px 0}.steps .sg li{min-height:0!important;padding:24px;gap:8px}.steps .sg li::before{margin-bottom:0!important}.steps .sg h3{margin:14px 0 0}
+/* tarifs sur fond vert */
+.price{background:#C1FF99}
+/* recharger */
+.tu{background:#F7F7F5}
+.tu-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
+.tul{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:560px}
+.tul li{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #EEECEA;border-radius:20px;padding:18px 20px}
+.tul li i{flex:none;width:52px;height:52px;border-radius:15px;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center}
+.tul li:nth-child(2) i{background:#C1FF99;color:#0C0C0C}
+.tul li i svg{width:26px;height:26px}
+.tul b{display:block;font-family:Urbanist,sans-serif;font-weight:800;font-size:19px}
+.tul small{display:block;font-size:15px;line-height:1.5;color:#555;margin-top:2px}
+.tu.sec{padding-bottom:0;overflow:hidden}.tu-g>div:first-child{padding-bottom:64px}
+.tuph{justify-self:center;align-self:end;width:min(330px,100%);height:440px;overflow:hidden;border:9px solid #1E1E1E;border-bottom:0;border-radius:50px 50px 0 0;background:#1E1E1E;box-shadow:0 30px 70px -30px rgba(12,12,12,.45)}
+.tuph img{display:block;width:100%;height:auto;border-radius:40px 40px 0 0}
+@media (max-width:900px){.tu-g{grid-template-columns:1fr;gap:8px}.tu-g>div:first-child{padding-bottom:24px}.tuph{width:270px;height:365px;border-width:7px;border-radius:42px 42px 0 0}.tuph img{border-radius:34px 34px 0 0}}
+/* carte du monde */
+.wmw{margin:0 0 20px;border-radius:26px;background:#F7F7F5;border:1px solid #EEECEA;padding:26px 22px 14px;overflow:hidden}
+.wmi{position:relative}
+.wm{display:block;width:100%;height:auto}
+.wdot{fill:none;stroke:#CFCBC4;stroke-width:1.25;stroke-linecap:round}
+.warc{fill:none;stroke:#0C0C0C;stroke-width:.55;stroke-linecap:round;stroke-dasharray:1.6 1.4;animation:wflow 2.4s linear infinite}
+@keyframes wflow{to{stroke-dashoffset:-6}}
+.wsrc{fill:#0C0C0C}.whub{fill:#C1FF99;stroke:#0C0C0C;stroke-width:.5}
+.wpl{fill:#C1FF99;transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+.wlb{position:absolute;transform:translate(-50%,-50%);font-family:Urbanist,sans-serif;font-weight:800;font-size:13px;letter-spacing:.06em;background:#0C0C0C;color:#C1FF99;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.wlb{display:inline-flex;align-items:center;gap:6px}.wlb i{font-style:normal;color:#fff;letter-spacing:0}.wlb.hub i{color:#0C0C0C;opacity:.6}
+.wlb.hub{background:#C1FF99;color:#0C0C0C;box-shadow:0 0 0 1.5px #0C0C0C}
+@media (max-width:820px){.wmw{padding:14px 8px 8px;border-radius:20px}.wlb{font-size:9px;padding:3px 6px;gap:3px}.wlb.c-XAF,.wlb.c-NGN{display:none}}
+/*WORLDCSS*/
+/* carte d'Afrique */
+.afr{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.afr .adot{fill:none;stroke:#C4C1BA;stroke-width:.9;stroke-linecap:round}
+.afr .hot{stroke:#0C0C0C}
+.afr .leads line{stroke:#0C0C0C;stroke-width:.18;stroke-dasharray:.6 .6;opacity:.4}
+.afr .arc{fill:none;stroke:#0C0C0C;stroke-width:.42;stroke-linecap:round;stroke-dasharray:1.2 1;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-4.4}}
+.afr .cp{fill:#C1FF99;stroke:#0C0C0C;stroke-width:.35}.afr .hub{fill:#0C0C0C;stroke:#C1FF99}
+.afr .pl{fill:#C1FF99;transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}
+.tv-in .fb2{width:46px;height:46px;margin:-23px 0 0 -23px;padding:3px}
+.tv-in .feed{left:80%;top:90%;width:min(260px,56%)}
+.tv-in .tn{padding:12px 14px;gap:10px;border-radius:18px}.tv-in .tn .ic,.tv-in .tn .ic svg{width:36px;height:36px}.tv-in .tn b{font-size:15px}.tv-in .tn small{font-size:12px}.tv-in .tn em{font-size:15px}
+@media not all{.afr .arc,.afr .pl{animation:none}}
+/* hero: globe centred, text on both sides */
+.tg3{max-width:1520px;display:grid;grid-template-columns:minmax(0,2.4fr) auto minmax(0,1fr);grid-template-areas:"l g r";align-items:center;gap:40px;min-height:clamp(460px,calc(100svh - 120px),700px)}
+.tl{grid-area:l}.tr{grid-area:r;display:flex;flex-direction:column;align-items:flex-start}
+.tg3 .tvis{grid-area:g;position:relative;inset:auto}
+.tg3 .tv-in{position:relative;left:auto;top:auto;width:min(clamp(380px,calc(100svh - 150px),590px),36vw)}
+.tg3 .tvis{margin-left:40px}
+.tg3 h1{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,8.1cqi,72px);line-height:1.06;letter-spacing:.01em;margin:0}
+.tg3 .tl{container-type:inline-size}.tg3 h1 .ln{display:block;white-space:nowrap}
+.tg3 h1 mark{padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}.tg3 h1 .ln+.ln{margin-top:.04em}
+.tr .lead{font-size:17px}
+.tr .chips{margin:22px 0 26px}
+/* hero scroll scene: globe slides left, right text appears */
+.thero{padding:0;overflow:clip;height:calc(100svh - 72px + 140svh);--p:0;--dx:0px}
+.pin{position:sticky;top:72px;height:calc(100svh - 72px);display:flex;align-items:center}
+.pin .tg3{width:100%;min-height:0}
+.thero .tl.rv,.thero .tr.rv,.thero .tg3 .tvis{will-change:transform,opacity}
+.thero .tl.rv{transition:none;opacity:calc(1 - var(--p) * 1.8);transform:translateX(calc(var(--p) * -90px))}
+.thero .tg3 .tr{margin-left:var(--trx,0px)}.thero .tg3 .tr .lead{font-size:19px;max-width:none}.thero .tg3 .tr .chips{max-width:none}
+.thero .tr.rv{transition:none;opacity:calc((var(--p) - .35) * 3);transform:translateX(calc((1 - var(--p)) * 70px))}
+.thero .tg3 .tvis{transform:translateX(calc(min(var(--p) * 1.4, 1) * var(--dx)))}
+/* countries marquee */
+.mq li .flg{width:30px;height:30px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+/* ways */
+.ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:1180px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#envoyer{padding:56px 0}#envoyer .sec-h{margin-bottom:24px}#envoyer .wrap{max-width:1280px}
+.wy{border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.wy:nth-child(1){background:#0C0C0C;color:#fff}
+.wy:nth-child(2){background:#F7F7F5;border:1px solid #EEECEA}
+.wy:nth-child(3){background:#fff;border:1px solid #E4E2DE}
+.wy:nth-child(4){background:#C1FF99;color:#151F0D}
+.wy .tag{align-self:flex-start;font-family:Urbanist,sans-serif;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:#fff;color:#0C0C0C}
+.wy:nth-child(2) .tag,.wy:nth-child(3) .tag{background:#0C0C0C;color:#fff}
+.wy h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:21px;line-height:1.15;letter-spacing:-.02em;margin:8px 0 0}
+.wy p{margin:0;font-size:14px;line-height:1.5;opacity:.85}
+.ctag{margin-top:auto;align-self:flex-start;font-family:Urbanist,sans-serif;font-weight:800;font-size:22px;padding:12px 20px;border-radius:16px;background:#C1FF99;color:#0C0C0C}
+.wy:nth-child(4) .ctag{background:#0C0C0C;color:#C1FF99}
+.ctag.lt{background:#fff;border:1px solid #E4E2DF}
+.wy{position:relative;overflow:hidden;padding-bottom:0!important}
+.wy p{margin-bottom:12px!important}
+.ph{margin:auto auto -60px;width:min(196px,100%);border:7px solid #1E1E1E;border-bottom:0;border-radius:38px 38px 0 0;background:#1E1E1E;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.wy:hover .ph{transform:translateY(-12px)}
+.ph{height:300px;overflow:hidden}.ph .shot{display:block;width:100%;height:auto;border-radius:29px 29px 0 0}
+.wy:nth-child(1) .ph{border-color:#333;background:#333}
+.scr{background:#fff;color:#0C0C0C;border-radius:29px 29px 0 0;padding:12px 16px 84px;display:flex;flex-direction:column;gap:10px;font-family:Inter,sans-serif}
+.sbar{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:600}
+.sic{display:flex;gap:3px}.sic i{width:4px;height:8px;border-radius:1px;background:#0C0C0C}.sic i:nth-child(2){height:10px}.sic i:nth-child(3){width:14px;height:8px;border-radius:2px}
+.scr .st{margin:4px 0 2px;font-family:Urbanist,sans-serif;font-weight:800;font-size:18px;opacity:1}
+.who{display:flex;gap:10px;align-items:center;background:#F7F7F5;border-radius:14px;padding:10px}
+.who .av{width:36px;height:36px;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800}
+.who span{display:flex;flex-direction:column}.who b{font-size:14px}.who small{font-size:12px;color:#777}
+.scr .big{margin:6px 0;text-align:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:34px;letter-spacing:-.02em;opacity:1}
+.scr .row{display:flex;justify-content:space-between;font-size:12px;color:#777}.scr .row b{color:#0C0C0C}.scr .row b.ok{color:#1A9A48}
+.fld{border:1px solid #EEECEA;border-radius:12px;padding:8px 12px;display:flex;flex-direction:column;gap:2px}
+.fld small{font-size:11px;color:#888}.fld b{display:flex;align-items:center;gap:8px;font-size:15px}
+.fld em{margin-left:auto;font-style:normal;display:flex;align-items:center;gap:5px;font-size:12px;font-weight:700}
+.mtn{width:16px;height:16px;border-radius:50%;background:#FFCB05;flex:none}
+.swp{align-self:center;width:28px;height:28px;margin:-6px 0;border-radius:50%;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-size:14px;z-index:1}
+.scr .btn{margin-top:4px;text-align:center;background:#0C0C0C;color:#fff;border-radius:999px;padding:11px;font-family:Urbanist,sans-serif;font-weight:700;font-size:14px}
+.wy:nth-child(1) .scr .btn{background:#C1FF99;color:#0C0C0C}
+/* nigeria */
+.ng{background:#0C0C0C;color:#fff}
+.ng .k{color:#C1FF99}
+.ng .lead{color:#BDBDBD}
+.ng-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.ng ol{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:16px;counter-reset:n}
+.ng ol li{display:flex;gap:16px;align-items:flex-start}
+.ng ol li::before{counter-increment:n;content:counter(n);flex:none;width:36px;height:36px;border-radius:50%;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800}
+.ng ol b{display:block;font-family:Urbanist,sans-serif;font-size:18px;margin:6px 0 2px}
+.ng ol span{color:#BDBDBD;font-size:15px}
+.ng .note{margin:24px 0 0;display:inline-flex;padding:10px 16px;border-radius:999px;border:1px solid #333;font-size:14px;color:#ddd}
+.cv{background:#fff;color:#0C0C0C;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:0 40px 80px -40px rgba(193,255,153,.35)}
+.cv label{font-size:13px;font-weight:600;color:#666}
+.cvr{display:flex;align-items:center;gap:12px;border:1px solid #E4E2DF;border-radius:18px;padding:12px 14px 12px 18px;background:#F7F7F5}
+.cvr:focus-within{border-color:#0C0C0C;background:#fff}
+.cvr input,.cvr output{flex:1;min-width:0;width:100%;border:0;background:transparent;font-family:Urbanist,sans-serif;font-weight:800;font-size:30px;outline:none;color:#0C0C0C}
+.cur{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #E4E2DF;border-radius:999px;padding:6px 12px 6px 6px;font-weight:700;font-size:15px}
+.cur .flg{width:28px;height:28px}
+.swap{align-self:center;width:48px;height:48px;border-radius:50%;border:0;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;cursor:pointer;margin:-4px 0;transition:transform .4s}
+.swap.r{transform:rotate(180deg)}
+.cv .rate{display:flex;justify-content:space-between;font-size:14px;color:#555;padding-top:6px;border-top:1px solid #EEECEA;margin-top:4px}
+.cv .rate b{color:#0C0C0C}
+.cv small{font-size:12px;color:#888;line-height:1.5}
+/* receive */
+.rvid{position:relative;height:420px;border-radius:28px;overflow:hidden;margin-bottom:16px;background:#0C0C0C}
+.rvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.rvid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,12,0) 45%,rgba(12,12,12,.65))}
+.rvo{position:absolute;left:28px;right:28px;bottom:24px;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.rvo li{font-family:Urbanist,sans-serif;font-weight:800;font-size:16px;letter-spacing:.08em;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.3)}
+.rvo li:first-child{background:#C1FF99;color:#0C0C0C;border-color:#C1FF99}
+.wl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.wc:first-child{grid-column:span 2;background:#0C0C0C;color:#fff;border-color:#0C0C0C}.wc:first-child p{color:#BDBDBD}.wc:first-child .sym{background:#C1FF99;color:#0C0C0C}
+.wc .sym.sm{font-size:22px}
+.wc:last-child{grid-column:span 2;background:#C1FF99;border-color:#C1FF99}.wc:last-child p{color:#2E3B24}.wc:last-child .code{color:#3E5A2C}
+.wc{border-radius:26px;padding:26px;min-height:240px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden;border:1px solid #EEECEA;background:#fff;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(12,12,12,.35)}
+.wc .sym{width:64px;height:64px;border-radius:18px;background:#0C0C0C;color:#C1FF99;display:flex;align-items:center;justify-content:center;font-family:Urbanist,sans-serif;font-weight:800;font-size:34px;margin-bottom:auto}
+.wc .code{position:absolute;right:24px;top:26px;font-family:Urbanist,sans-serif;font-weight:800;font-size:14px;letter-spacing:.12em;color:#999}
+.wc h3{font-family:Urbanist,sans-serif;font-weight:800;font-size:24px;margin:28px 0 0}
+.wc p{margin:0;font-size:15px;line-height:1.55;color:#555}
+
+.dlc .tn.deco{display:none;position:absolute;left:auto;top:auto;opacity:1;z-index:0;color:#0C0C0C}
+
+@media (max-width:1080px){
+  .thero{height:auto;padding:24px 0 64px}.pin{position:static;height:auto;display:block}
+  .thero .tl.rv,.thero .tr.rv{opacity:1;transform:none}.thero .tg3 .tr{margin-left:0}.thero .tg3 .tvis{transform:none}
+  .wl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tg3{display:flex;flex-direction:column;align-items:stretch;gap:24px;min-height:0}
+  .tg3 .tvis{order:-1;height:480px}
+  .tg3 .tv-in{position:absolute;width:420px;left:50%;margin-left:-210px;top:30px}
+}
+@media (max-width:820px){
+  .tg3 .tvis{height:380px}
+  .tg3 .tv-in{width:340px;margin-left:-170px;top:10px}
+  .tg3 h1{font-size:clamp(26px,8.1cqi,48px)}
+  .tvis{position:relative;inset:auto;height:380px;order:-1;margin-bottom:20px}
+  .tv-in{width:340px;left:50%;margin-left:-170px;top:10px}
+  .tv-in .fb2{width:34px;height:34px;margin:-17px 0 0 -17px;padding:2px}.tv-in .feed{display:none}
+  .feed{width:300px}
+  .tn{padding:13px 14px;gap:12px;border-radius:18px}
+  .tn .ic,.tn .ic svg{width:38px;height:38px}
+  .tn b{font-size:15px}.tn small{font-size:12px}.tn em{font-size:15px}
+  .ways{grid-template-columns:1fr;gap:14px}
+  .rvid{height:240px;border-radius:22px}.rvo{left:16px;right:16px;bottom:16px;gap:6px}.rvo li{font-size:13px;padding:7px 11px}
+  .wl{grid-template-columns:1fr 1fr;gap:12px}
+  .wc{padding:20px;border-radius:22px}.wc h3{font-size:18px}.wc p{font-size:14px}.wc .code{right:16px;top:18px;font-size:12px}
+  .wy{min-height:0;padding:26px;border-radius:24px}
+  .wy h3{font-size:24px}
+  .ctag{margin-top:10px;font-size:18px}
+  .ng-g{grid-template-columns:minmax(0,1fr);gap:36px}
+  .cv{padding:20px;border-radius:24px}
+  .cvr input,.cvr output{font-size:24px}
+  .wc{min-height:0;padding:24px}
+  .wc .sym{width:54px;height:54px;font-size:28px}
+  .wc h3{margin-top:18px}
+  .dlc{padding-bottom:28px}
+}
+
+/* à propos */
+.aph{padding:72px 0 64px;text-align:center}
+.aph .k{margin-bottom:18px}
+.aph h1{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(34px,4.3vw,70px);line-height:1.02;letter-spacing:.01em;margin:0 0 22px}
+.aph h1 .ln{display:block;white-space:nowrap}
+.aph mark,.apm mark{background:linear-gradient(transparent 12%,#C1FF99 12%,#C1FF99 94%,transparent 94%);color:inherit;padding:0 .1em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.aph .lead{max-width:680px;margin:0 auto}
+.ast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:48px auto 0;max-width:1000px;text-align:left}
+.ast div{border:1px solid #E9E7E4;border-radius:22px;padding:22px 24px}
+.ast b{display:block;font-family:'Titillium Web',sans-serif;font-weight:900;font-size:48px;line-height:1}
+.ast em{display:block;font-style:normal;font-family:Urbanist,sans-serif;font-weight:800;font-size:17px;margin:6px 0 4px}
+.ast span{display:block;font-size:14px;color:#666;line-height:1.5}
+.ast div:first-child{background:#0C0C0C;color:#fff;border-color:#0C0C0C}.ast div:first-child b{color:#C1FF99}.ast div:first-child span{color:#BDBDBD}
+.ahi{background:#F7F7F5}.ahi.sec{padding:80px 0}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:repeating-linear-gradient(90deg,#0C0C0C 0 8px,transparent 8px 14px);opacity:.25}
+.tl li{position:relative;display:flex;flex-direction:column}
+.tl .card{display:flex;flex-direction:column}
+.tl i{width:14px;height:14px;border-radius:50%;background:#0C0C0C;border:4px solid #F7F7F5;box-shadow:0 0 0 2px #0C0C0C;margin:20px 0 22px 4px}
+.tl .y{font-family:'Titillium Web',sans-serif;font-weight:900;font-size:40px;line-height:1;text-transform:uppercase}
+.tl b{font-family:Urbanist,sans-serif;font-weight:800;font-size:18px;margin:10px 0 6px}
+.tl p{margin:0;font-size:14.5px;line-height:1.6;color:#555}
+.tl li:last-child .card{background:#0C0C0C;color:#fff;border-radius:22px;padding:22px;margin:-22px -6px 0}
+.tl li:last-child .y{color:#C1FF99;font-size:32px}.tl li:last-child p{color:#BDBDBD}
+.tl li:last-child i{background:#C1FF99;box-shadow:0 0 0 2px #0C0C0C}
+.apm{background:#0C0C0C;color:#fff;text-align:center}.apm.sec{padding:88px 0}
+.apm .k{color:#C1FF99;margin-bottom:22px}
+.apm blockquote{margin:0 auto;max-width:1000px;font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3.6vw,52px);line-height:1.05}
+.apm mark{color:#0C0C0C}
+.apm-p{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1000px;margin:44px auto 0;text-align:left}
+.apm-p p{margin:0;color:#BDBDBD;font-size:16px;line-height:1.7;padding-top:18px;border-top:1px solid #2A2A2A}
+.aem{background:#C1FF99}.aem.sec{padding:80px 0}
+.aem .lead{color:#26331C}
+.cty{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.cty li{background:#fff;border-radius:22px;padding:20px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px;text-align:center;box-shadow:0 20px 40px -32px rgba(12,12,12,.45)}
+.cty .flg{width:52px;height:52px}
+.ate.sec{padding:80px 0}
+.tm{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tm li{border:1px solid #E9E7E4;border-radius:22px;padding:20px;display:flex;align-items:center;gap:14px}
+.tm i{flex:none;width:52px;height:52px;border-radius:50%;background:#F2F1EE;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font-style:normal;font-family:Urbanist,sans-serif;font-weight:800;font-size:17px}
+.tm li.f i{background:#0C0C0C;color:#C1FF99}
+.tm b{display:block;font-family:Urbanist,sans-serif;font-weight:800;font-size:16px;line-height:1.25}
+.tm small{display:block;font-size:13.5px;color:#666;margin-top:2px}
+.tm li.j{border:2px dashed #CFCDCA;padding:0}
+.tm li.j a{display:flex;align-items:center;gap:14px;padding:18px;width:100%;color:inherit;text-decoration:none;border-radius:20px;transition:background .2s}
+.tm li.j a:hover{background:#C1FF99}
+.tm li.j i{background:#C1FF99;font-size:24px}
+@media (max-width:1080px){.tl{grid-template-columns:1fr 1fr;row-gap:30px}.tl::before{display:none}.cty{grid-template-columns:repeat(3,minmax(0,1fr))}.tm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  .aph{padding:44px 0 44px}.aph h1{font-size:clamp(26px,8.4vw,44px)}.aph h1 .ln{white-space:normal}
+  .ast{grid-template-columns:1fr;margin-top:32px}.ast b{font-size:40px}
+  .ahi.sec,.aem.sec,.ate.sec{padding:56px 0}.apm.sec{padding:60px 0}
+  .tl{grid-template-columns:1fr}.tl i{margin:0 0 12px 4px}.tl li:last-child .card{margin:0}
+  .apm-p{grid-template-columns:1fr;gap:16px;margin-top:28px}
+  .cty{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tm{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "../"}, {"@type": "ListItem", "position": 2, "name": "Cash’astuces"}]}</script>
+<style>/* shadow-pass */.wc,.wy,.pc,.vmc,.mc2,.tl li:last-child .card,.tul>li,.qf a,.ast>div,.tm>li,.cty>li,.ct-b,.dlc,.wmw{box-shadow:0 2px 6px rgba(12,12,12,.06),0 26px 50px -22px rgba(12,12,12,.30);transition:box-shadow .25s,transform .25s}.wc:hover,.wy:hover,.mc2:hover,.pc:hover,.tul>li:hover,.qf a:hover,.tm>li:hover,.cty>li:hover{box-shadow:0 4px 10px rgba(12,12,12,.07),0 34px 60px -22px rgba(12,12,12,.38)}.dlc{box-shadow:0 30px 60px -30px rgba(12,12,12,.55)}.dlc .qr{box-shadow:0 12px 28px -14px rgba(0,0,0,.5)}.tm>li.j{box-shadow:none}</style><style>/* faq */
+.fqh{padding:104px 0 0;text-align:center}
+.fqh .k{color:#5B8F3A}
+.fqh h1{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,4.500vw,62px);line-height:1.040;margin:18px 0 36px}
+.fqh .ln{display:block}
+.fqh mark{background:linear-gradient(transparent 12%,#C1FF99 12%,#C1FF99 94%,transparent 94%);color:inherit;padding:0 .1em;border-radius:.16em}
+.fqs{position:relative;text-align:left}
+.fqh .fqs{max-width:560px;margin:0 auto}
+.fqs>svg{position:absolute;left:22px;top:28px;transform:translateY(-50%);color:#777;pointer-events:none}
+.fqs input{width:100%;box-sizing:border-box;height:56px;border-radius:999px;border:1px solid #E1DEDA;background:#F7F7F5;font:500 16px Inter,sans-serif;color:#0C0C0C;padding:0 22px 0 52px;outline:none;text-overflow:ellipsis;transition:border-color .2s,background .2s,box-shadow .2s}
+.fqs input::placeholder{color:#7A7A7A}
+.fqs input:focus{border-color:#0C0C0C;background:#fff;box-shadow:0 0 0 4px rgba(193,255,153,.6)}
+.fqr{position:absolute;z-index:20;left:0;right:0;top:64px;background:#fff;border:1px solid #E9E7E4;border-radius:22px;padding:8px;box-shadow:0 30px 60px -28px rgba(12,12,12,.35);max-height:460px;overflow:auto}
+.fqr[hidden]{display:none}
+.fqr a{display:block;padding:12px 14px;border-radius:14px;color:#0C0C0C;text-decoration:none;font-weight:600;font-size:15px;line-height:1.400}
+.fqr a span{display:block;font-weight:500;font-size:12.500px;color:#777;margin-top:2px}
+.fqr a:hover,.fqr a:focus-visible{background:#F0FFE6;outline:none}
+.fqr p{margin:0;padding:14px;color:#555;font-size:14.500px}
+.fqx{max-width:1080px;margin:0 auto;padding:0 32px;box-sizing:content-box}
+.fqa{padding:88px 0 0}
+.fqa h2{font-family:Urbanist,sans-serif;font-weight:800;font-size:30px;margin:0 0 24px}
+.fqg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fqc{display:flex;flex-direction:column;min-height:252px;box-sizing:border-box;padding:28px;border-radius:26px;background:#F7F7F5;border:1px solid #ECEAE6;color:#0C0C0C;text-decoration:none;transition:background .25s,transform .25s,box-shadow .25s,border-color .25s}
+.fqc:hover,.fqc:focus-visible{background:#fff;transform:translateY(-4px);box-shadow:0 26px 46px -28px rgba(12,12,12,.35);border-color:#C1FF99}
+.fqi{width:52px;height:52px;border-radius:16px;background:#E4FFD0;display:flex;align-items:center;justify-content:center;flex:none;transition:background .25s}
+.fqc:hover .fqi{background:#C1FF99}
+.fqi svg{width:24px;height:24px}
+.fqc b{font-family:Urbanist,sans-serif;font-weight:800;font-size:20px;line-height:1.250;margin:22px 0 8px}
+.fqc p{margin:0 0 24px;font-size:15px;line-height:1.550;color:#5A5A5A}
+.fqf{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:#5A5A5A}
+.fqf i{width:34px;height:34px;border-radius:50%;background:#ECEAE6;color:#0C0C0C;display:flex;align-items:center;justify-content:center;transition:background .25s}
+.fqc:hover .fqf i{background:#C1FF99}
+.fqb{margin:80px 0 104px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#C1FF99;border-radius:28px;padding:36px 40px}
+.fqb h2{font-family:Urbanist,sans-serif;font-weight:800;font-size:28px;margin:0 0 6px}
+.fqb p{margin:0;font-size:16px;color:#26331C}
+.fbt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;box-sizing:border-box;border-radius:999px;padding:0 24px;font:800 15px Urbanist,sans-serif;background:#0C0C0C;color:#fff;text-decoration:none;border:1px solid #0C0C0C;white-space:nowrap;transition:background .2s,color .2s}
+.fbt:hover{background:#fff;color:#0C0C0C}
+.fbt.alt{background:#fff;color:#0C0C0C;border-color:#D8D5D0}.fbt.alt:hover{background:#C1FF99;border-color:#C1FF99}
+/* rubrique */
+.fqt{padding:64px 0 0}
+.fbc{display:flex;flex-wrap:wrap;gap:12px;font-size:15px;color:#777;margin:0 0 28px}
+.fbc a{color:#555;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#CFCBC4}.fbc a:hover{color:#0C0C0C}.fbc b{color:#0C0C0C}
+.fqtt{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:center;padding-bottom:44px;border-bottom:1px solid #E9E7E4}
+.fqtl{display:flex;align-items:center;gap:20px;min-width:0}
+.fqtl .fqi{width:60px;height:60px;border-radius:18px}
+.fqtl h1{font-family:'Titillium Web',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3.200vw,42px);line-height:1.050;margin:0 0 8px}
+.fqtl p{margin:0;font-size:16px;line-height:1.500;color:#5A5A5A}
+.fqw{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:start;padding-top:52px;padding-bottom:112px}
+.fqq .fqn{font:800 13px Urbanist,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5B8F3A;margin:0 0 14px}
+.fqq{scroll-margin-top:120px}
+.fqq[hidden]{display:none}
+.fqq+.fqq{margin-top:56px}.fqjs .fqq+.fqq{margin-top:0}
+.fqq h2{font-family:Urbanist,sans-serif;font-weight:800;font-size:clamp(25px,2.800vw,36px);line-height:1.180;margin:0 0 24px}
+.fqq p{margin:0 0 18px;font-size:17px;line-height:1.700;color:#444}
+.fqq p b,.fqq li b{color:#0C0C0C;font-weight:700}
+.fqq a{color:#0C0C0C;font-weight:600;text-decoration:underline;text-decoration-color:#8FD962;text-decoration-thickness:2px;text-underline-offset:4px}
+.fqq ol{list-style:none;counter-reset:s;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.fqq li{counter-increment:s;position:relative;background:#F7F7F5;border:1px solid #ECEAE6;border-radius:18px;padding:19px 22px 19px 66px;font-size:16.500px;line-height:1.600;color:#444}
+.fqq li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:#C1FF99;color:#0C0C0C;display:flex;align-items:center;justify-content:center;font:800 15px Urbanist,sans-serif}
+.fqjs .fqq:not([hidden]){animation:fqin .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fqin{from{opacity:0;transform:translateY(12px)}}
+.fqv{display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid #E9E7E4;border-radius:20px;padding:18px 20px 18px 24px;margin:36px 0 22px;min-height:46px}
+.fqv b{font-size:16px}.fqv div{display:flex;gap:10px}
+.fqv button{display:inline-flex;align-items:center;gap:8px;height:44px;border-radius:999px;border:0;background:#F1EFEC;color:#0C0C0C;font:700 14.500px Inter,sans-serif;padding:0 18px;cursor:pointer;transition:background .2s}
+.fqv button:hover{background:#C1FF99}
+.fqv.ok div{display:none}
+.fqz{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fql{background:#F7F7F5;border:1px solid #ECEAE6;border-radius:26px;padding:26px 14px 14px}
+.fql h2,.fqo h2{font:800 13px Urbanist,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6A6A6A;margin:0 0 14px;padding:0 14px}
+.fql a{position:relative;display:grid;grid-template-columns:26px 1fr;gap:10px;padding:13px 14px;border-radius:14px;color:#444;text-decoration:none;font-size:15px;line-height:1.400;transition:background .2s}
+.fql a span{font:800 13px/1.600 Urbanist,sans-serif;color:#8A8A8A}
+.fql a:hover{background:#EFEDE9}
+.fql a[aria-current]{background:#fff;color:#0C0C0C;font-weight:600;box-shadow:0 10px 24px -18px rgba(12,12,12,.4)}
+.fql a[aria-current]::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:4px;background:#8FD962}
+.fqo{margin-top:36px}
+.fqo a{display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:12px;color:#444;text-decoration:none;font-size:15px;transition:background .2s}
+.fqo a:hover{background:#F0FFE6;color:#0C0C0C}
+.fqo svg{width:20px;height:20px;flex:none;color:#4E7F30}
+@media (max-width:1000px){.fqg{grid-template-columns:repeat(2,minmax(0,1fr))}.fqtt,.fqw{grid-template-columns:minmax(0,1fr) 300px;gap:36px}}
+@media (max-width:820px){.fqtt,.fqw{grid-template-columns:minmax(0,1fr)}.fqtt{gap:28px}.fqw{gap:52px;padding-bottom:72px}}
+@media (max-width:640px){.fqx{padding:0 20px}.fqh{padding-top:56px}.fqh h1{font-size:clamp(19px,6.900vw,44px);margin-bottom:28px}.fqh .ln{white-space:nowrap}.fqa{padding-top:56px}.fqa h2{font-size:25px}
+.fqg{grid-template-columns:minmax(0,1fr);gap:12px}.fqc{min-height:0;padding:22px}.fqc b{margin-top:18px}.fqb{flex-direction:column;align-items:flex-start;padding:28px 24px;margin:56px 0 72px}.fqb h2{font-size:24px}
+.fqt{padding-top:36px}.fqtl{align-items:flex-start;gap:16px}.fqtl .fqi{width:50px;height:50px;border-radius:15px}.fqw{padding-top:36px}.fqq p{font-size:16px}.fqq li{padding:16px 18px 16px 60px;font-size:15.500px}.fqq li::before{left:15px;top:13px}
+.fqv{flex-direction:column;align-items:flex-start}.fqz .fbt{flex:1 1 auto}}
+</style><style>/* fsoc */.fsoc{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}.fsoc a{width:40px;height:40px;border-radius:50%;background:#fff;color:#0C0C0C!important;display:flex!important;align-items:center;justify-content:center;transition:background .2s,transform .2s}.fsoc a:hover{background:#C1FF99;transform:translateY(-2px)}</style><style>.nt{text-transform:none!important}</style><style>/* mega-menu */
+@media (max-width:400px){.hd nav{gap:12px!important}.hd .hr{gap:10px!important}.hd .hr .pill{padding:10px 13px!important}}
+.navl,.navlinks{align-items:center}
+.mega{position:relative;display:flex;align-items:center}
+.mpanel a::after,.mpanel a::before{content:none!important;display:none!important}
+.mega>button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:6px 0;position:relative}
+.mega>button .car{transition:transform .2s}
+.mega:hover>button .car,.mega.open>button .car{transform:rotate(180deg)}
+.mega.mcur>button::after,.navtop[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:#0C0C0C}
+.navl,.navlinks{white-space:nowrap}
+header nav>a:first-child{flex:none}header nav>div:last-child{flex:none;white-space:nowrap}
+.navl,.navlinks{gap:24px!important}
+@media (min-width:821px) and (max-width:1180px){.navl,.navlinks{gap:16px!important;font-size:14px!important}header nav:has(.navl,.navlinks){gap:16px!important}header nav:has(.navl,.navlinks)>div:last-child{gap:10px!important}header nav:has(.navl,.navlinks)>div:last-child>a{padding:11px 16px!important;font-size:14px!important}}
+@media (max-width:940px){.navl,.hd .lang{display:none!important}.burger{display:inline-flex!important}}
+@media (max-width:1060px){.mpanel.p3{width:540px!important;padding:12px!important}}
+@media (min-width:821px) and (max-width:1060px){header nav:has(.navl,.navlinks){padding-left:18px!important;padding-right:18px!important;gap:12px!important}.navl,.navlinks{gap:11px!important;font-size:13px!important}header nav:has(.navl,.navlinks)>a:first-child img{height:22px!important}header nav:has(.navl,.navlinks)>div:last-child{gap:6px!important}header nav:has(.navl,.navlinks) .lang summary{padding:0 9px!important;font-size:13px!important}header nav:has(.navl,.navlinks)>div:last-child>a{padding:10px 12px!important;font-size:13px!important}}
+.navtop{position:relative;padding:6px 0;text-decoration:none}
+.mpanel{position:absolute;top:calc(100% + 16px);left:50%;transform:translate(-50%,8px);opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;background:#fff;border:1px solid #EEECEA;border-radius:22px;box-shadow:0 30px 60px -24px rgba(12,12,12,.35);padding:18px;display:grid;gap:8px 18px;z-index:60;text-align:left;white-space:normal}
+.mpanel::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
+.mega:hover .mpanel,.mega:focus-within .mpanel,.mega.open .mpanel{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.mega.closed .mpanel{opacity:0!important;visibility:hidden!important}
+.mpanel.p2{grid-template-columns:repeat(2,minmax(0,1fr));width:640px}
+.mpanel.p3{grid-template-columns:repeat(3,minmax(0,1fr));width:700px}
+.mpanel .mh{display:block;font:800 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A;padding:4px 12px 6px}
+.mpanel a{display:block;padding:10px 12px;border-radius:14px;text-decoration:none;color:#0C0C0C;transition:background .15s}
+.mpanel a:hover,.mpanel a:focus-visible{background:#F3FBEC;outline:none}
+.mpanel a b{display:block;font:800 16px Urbanist,sans-serif;margin-bottom:3px}
+.mpanel a span{display:block;font:400 13.5px/1.5 Inter,sans-serif;color:#777}
+.mpanel a[aria-current] b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#C1FF99}
+.mpanel .grp{border-left:1px solid #EEECEA;padding-left:14px}
+.mmg{border-bottom:1px solid #F1F0EE}
+.mmg>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:52px;font-family:Urbanist,sans-serif;font-weight:700;font-size:18px;cursor:pointer}
+.mmg>summary::-webkit-details-marker{display:none}
+.mmg>summary .car{width:16px!important;height:16px!important;flex:none;overflow:visible;transform:none;transition:transform .2s}
+.mmenu a[href="#convertisseur"]{justify-content:flex-start!important;gap:4px}.mmenu a[href="#convertisseur"]>svg:last-child{margin-left:auto}
+.mmg[open]>summary .car{transform:rotate(180deg)}
+.mmg .mmh{display:block;font:800 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A;padding:10px 0 2px}
+.mmg a{display:flex!important;align-items:center;justify-content:space-between;min-height:46px!important;padding-left:12px;border-bottom:0!important;font-family:Urbanist,sans-serif;font-weight:700;font-size:16px!important;text-decoration:none;color:#0C0C0C}
+.mmg>div{padding-bottom:10px}
+</style><style>/* perf */
+@media(min-width:861px){.fg{grid-template-columns:1.25fr 1.3fr .9fr .9fr auto;gap:24px 28px}.fg .fsoc{flex-wrap:nowrap}footer .grid3{grid-template-columns:1.3fr 1.2fr .9fr .9fr!important}footer .grid3>div:first-child{grid-row:span 1}}
+.ctf .chk .err{margin-top:4px}.ctf .bad.chk input{outline:2px solid #D93025;outline-offset:1px}
+.sym .chr{font:inherit;background:linear-gradient(160deg,#fdfdfd 0%,#a9a9a9 28%,#f4f4f4 46%,#7d7d7d 64%,#e6e6e6 82%,#9a9a9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media (min-width:861px){.pg:has(>.pc.hl:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:860px){.pg>.pc.hl:nth-child(3):last-child{grid-column:1/-1}}
+@supports (animation-timeline:view()){details[data-faq]{animation:faqUp linear both;animation-timeline:view();animation-range:entry 0% entry 28%}}@keyframes faqUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}details[data-faq] .pm{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}details[data-faq]>summary:hover .pm{transform:scale(1.2)}
+.curfit>span{padding:6px 10px!important;white-space:nowrap}@media (max-width:350px){.curfit>span{padding:5px 8px!important;font-size:12px}}
+.fitrow>img,.fitrow>li{flex:1 1 0;min-width:0;max-width:34px}.fitrow>img{width:auto!important;height:auto!important;aspect-ratio:1}.fitrow>li svg{width:100%;height:auto;display:block}.fitrow>span{flex:none;height:auto!important;align-self:stretch;font-size:12px!important;padding:0 8px!important;gap:5px!important;max-height:34px}.fitrow>span svg{width:15px;height:15px}
+@media (max-width:860px){.pg>.pnote{grid-column:1/-1;font-size:16px;padding:6px 2px}div:has(>.fsoc){grid-column:1/-1}.fsoc{flex-wrap:nowrap}}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.22s;animation-timing-function:ease}
+[id]{scroll-margin-top:92px}
+@media (max-width:860px){[id]{scroll-margin-top:76px}}
+.rv.in{will-change:auto!important}
+@keyframes rvUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:640px){
+ header,.hd{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(255,255,255,.97)!important}
+ .rv{will-change:auto!important}
+}
+.mmenu{display:flex!important;transition:opacity .22s ease,transform .26s cubic-bezier(.2,.8,.2,1),visibility .26s}
+.mmenu:not(.open):not([data-open="true"]){opacity:0;visibility:hidden;transform:translateY(-10px);pointer-events:none}
+.mmenu.open,.mmenu[data-open="true"]{opacity:1;visibility:visible;transform:none}
+
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment envoyer de l’argent ?", "acceptedAnswer": {"@type": "Answer", "text": "Trois façons : vers un autre portefeuille Cashless (par nom ou $cashtag), vers un numéro Mobile Money, ou vers votre propre compte bancaire (RIB ou IBAN). Le Nigeria est couvert avec le portefeuille naira."}}, {"@type": "Question", "name": "Comment envoyer de l’argent à un autre utilisateur Cashless ?", "acceptedAnswer": {"@type": "Answer", "text": "Appuyez sur « Transfert ». Indiquez le montant. Choisissez « Portefeuille Cashless ». Saisissez le Cashtag du destinataire. Vérifiez, puis confirmez. Les transferts entre utilisateurs Cashless sont gratuits."}}, {"@type": "Question", "name": "Puis-je envoyer à quelqu’un qui n’a pas Cashless ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, sur son numéro Mobile Money : il suffit de renseigner son numéro de téléphone. Des frais de transfert peuvent s’appliquer dans ce cas."}}, {"@type": "Question", "name": "Puis-je envoyer vers Wave ou MTN en Côte d’Ivoire ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Depuis votre portefeuille FCFA, appuyez sur « Transfert », choisissez la Côte d’Ivoire, puis Wave ou MTN Money. Renseignez le numéro et le montant, vérifiez et confirmez."}}, {"@type": "Question", "name": "Combien coûte un transfert ?", "acceptedAnswer": {"@type": "Answer", "text": "Les transferts entre utilisateurs Cashless sont gratuits et instantanés. Pour le Nigeria, le taux FCFA ⇄ naira s’affiche dans l’app avant chaque échange."}}, {"@type": "Question", "name": "Dans quels pays puis-je envoyer de l’argent ?", "acceptedAnswer": {"@type": "Answer", "text": "Vers un Mobile Money au Bénin, au Burkina Faso, au Congo-Brazzaville, en Côte d’Ivoire, au Niger, au Sénégal et au Togo. Et au Nigeria, depuis votre portefeuille Naira."}}, {"@type": "Question", "name": "Puis-je envoyer vers un compte bancaire ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Choisissez « Transfert bancaire » et indiquez votre RIB ou votre IBAN : l’argent part vers votre propre compte bancaire."}}]}</script></head>
+<body>
+<header class="hd">
+<nav class="wrap" aria-label="Navigation">
+<a class="logo" href="../../"><img src="../../assets/logo.svg" alt="Cashless Africa"></a>
+<div class="navl"><a class="navtop" href="../../">Accueil</a><a class="navtop" href="../../transferts/">Transferts</a><a class="navtop" href="../../carte-virtuelle/">Carte virtuelle</a><a class="navtop" href="../../services/">Services</a><a class="navtop" href="../" aria-current="page">Cash’astuces</a><div class="mega"><button type="button" aria-expanded="false" aria-haspopup="true">Entreprise<svg class="car" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="mpanel p3"><div><span class="mh">À propos de Cashless</span><a href="../../a-propos/"><b>Qui sommes-nous ?</b><span>Un aperçu de Cashless et de notre histoire.</span></a></div><div><span class="mh">Rejoignez-nous</span><a href="../../carrieres/"><b>Carrières</b><span>Rejoignez l’équipe ou envoyez une candidature spontanée.</span></a></div><div><span class="mh">Ressources</span><a href="../../cgu/"><b>Conditions générales</b><span>Les règles d’utilisation de Cashless.</span></a><a href="../../confidentialite/"><b>Confidentialité</b><span>Comment nous protégeons vos données.</span></a></div></div></div><a class="navtop" href="../../contact/">Contact</a></div>
+<div class="hr">
+<details class="lang"><summary aria-label="Choisir la langue"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>FR<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="pop"><a href="./" lang="fr" hreflang="fr" aria-current="true">Français <span>✓</span></a><a href="../../en/cash-tips/transfers/" lang="en" hreflang="en">English</a></div></details>
+<a class="pill" href="#telecharger">Télécharger l’app</a>
+<button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</nav>
+<div class="mmenu"><a href="../../">Accueil <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="../../transferts/">Transferts <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="../../carte-virtuelle/">Carte virtuelle <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="../../services/">Services <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="../../cash-astuces/">Cash’astuces <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><details class="mmg"><summary>Entreprise<svg class="car" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div><span class="mmh">À propos de Cashless</span><a href="../../a-propos/">Qui sommes-nous ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><span class="mmh">Rejoignez-nous</span><a href="../../carrieres/">Carrières <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><span class="mmh">Ressources</span><a href="../../cgu/">Conditions générales <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="../../confidentialite/">Confidentialité <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></details><a href="../../contact/">Contact <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><div class="mlang"><a href="./" lang="fr" aria-current="true">FR</a><a href="../../en/cash-tips/transfers/" lang="en">EN</a></div></div>
+</header>
+<main>
+<section class="fqt" id="top"><div class="fqx"><nav class="fbc" aria-label="Cash’astuces"><a href="../">Cash’astuces</a><span aria-hidden="true">/</span><b>Transferts</b></nav>
+<div class="fqtt"><div class="fqtl"><span class="fqi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></span><div><h1>Transferts</h1><p>Envoyer à un utilisateur Cashless ou à un numéro Mobile Money. · 7 questions</p></div></div><form class="fqs" role="search" onsubmit="return false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="fqin" type="search" placeholder="Rechercher une question" aria-label="Rechercher une question" autocomplete="off"><div class="fqr" id="fqres" hidden></div></form></div></div></section>
+<section><div class="fqx fqw"><div><article class="fqq" id="envoyer"><p class="fqn">Question 1 / 7</p><h2>Comment envoyer de l’argent ?</h2><p>Trois façons : vers un autre portefeuille Cashless (par nom ou $cashtag), vers un numéro Mobile Money, ou vers votre propre compte bancaire (RIB ou IBAN). Le Nigeria est couvert avec le portefeuille naira. <a href="../../transferts/">Voir les transferts</a></p></article><article class="fqq" id="utilisateur"><p class="fqn">Question 2 / 7</p><h2>Comment envoyer de l’argent à un autre utilisateur Cashless ?</h2><ol><li>Appuyez sur <b>« Transfert »</b>.</li><li>Indiquez le montant.</li><li>Choisissez <b>« Portefeuille Cashless »</b>.</li><li>Saisissez le Cashtag du destinataire.</li><li>Vérifiez, puis confirmez.</li></ol><p>Les transferts entre utilisateurs Cashless sont gratuits.</p></article><article class="fqq" id="noncl"><p class="fqn">Question 3 / 7</p><h2>Puis-je envoyer à quelqu’un qui n’a pas Cashless ?</h2><p>Oui, sur son numéro Mobile Money : il suffit de renseigner son numéro de téléphone. Des frais de transfert peuvent s’appliquer dans ce cas.</p></article><article class="fqq" id="ci"><p class="fqn">Question 4 / 7</p><h2>Puis-je envoyer vers Wave ou MTN en Côte d’Ivoire ?</h2><p>Oui. Depuis votre portefeuille FCFA, appuyez sur <b>« Transfert »</b>, choisissez la Côte d’Ivoire, puis Wave ou MTN Money. Renseignez le numéro et le montant, vérifiez et confirmez.</p></article><article class="fqq" id="combien-coute-un-transfert"><p class="fqn">Question 5 / 7</p><h2>Combien coûte un transfert ?</h2><p>Les transferts entre utilisateurs Cashless sont gratuits et instantanés. Pour le Nigeria, le taux FCFA ⇄ naira s’affiche dans l’app avant chaque échange.</p></article><article class="fqq" id="dans-quels-pays-puis-je-envoyer-de-largent"><p class="fqn">Question 6 / 7</p><h2>Dans quels pays puis-je envoyer de l’argent ?</h2><p>Vers un Mobile Money au Bénin, au Burkina Faso, au Congo-Brazzaville, en Côte d’Ivoire, au Niger, au Sénégal et au Togo. Et au Nigeria, depuis votre portefeuille Naira.</p></article><article class="fqq" id="puis-je-envoyer-vers-un-compte-bancaire"><p class="fqn">Question 7 / 7</p><h2>Puis-je envoyer vers un compte bancaire ?</h2><p>Oui. Choisissez <b>« Transfert bancaire »</b> et indiquez votre RIB ou votre IBAN : l’argent part vers votre propre compte bancaire.</p></article>
+<div class="fqv" data-ok="Merci pour votre retour !"><b role="status">Cette réponse vous a-t-elle aidé ?</b><div><button type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11v9H4v-9zM7 11l4-7c1.500 0 2.500 1 2.200 2.600L12.700 10H18a2 2 0 0 1 2 2.300l-1.100 6A2 2 0 0 1 17 20H7"/></svg>Oui</button><button type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 11v9H4v-9zM7 11l4-7c1.500 0 2.500 1 2.200 2.600L12.700 10H18a2 2 0 0 1 2 2.300l-1.100 6A2 2 0 0 1 17 20H7"/></svg>Non</button></div></div>
+<div class="fqz"><a class="fbt" href="../../contact/">Contacter le support</a><a class="fbt alt" id="fqnx" href="../nigeria-naira/" data-next="Suivante" data-end="Rubrique suivante"><span>Rubrique suivante</span> <span aria-hidden="true">→</span></a></div></div>
+<aside><nav class="fql" aria-label="Questions de cette rubrique"><h2>Questions de cette rubrique</h2><a href="#envoyer"><span>01</span><em style="font-style:normal">Comment envoyer de l’argent ?</em></a><a href="#utilisateur"><span>02</span><em style="font-style:normal">Comment envoyer de l’argent à un autre utilisateur Cashless ?</em></a><a href="#noncl"><span>03</span><em style="font-style:normal">Puis-je envoyer à quelqu’un qui n’a pas Cashless ?</em></a><a href="#ci"><span>04</span><em style="font-style:normal">Puis-je envoyer vers Wave ou MTN en Côte d’Ivoire ?</em></a><a href="#combien-coute-un-transfert"><span>05</span><em style="font-style:normal">Combien coûte un transfert ?</em></a><a href="#dans-quels-pays-puis-je-envoyer-de-largent"><span>06</span><em style="font-style:normal">Dans quels pays puis-je envoyer de l’argent ?</em></a><a href="#puis-je-envoyer-vers-un-compte-bancaire"><span>07</span><em style="font-style:normal">Puis-je envoyer vers un compte bancaire ?</em></a></nav><nav class="fqo" aria-label="Autres rubriques"><h2>Autres rubriques</h2><a href="../premiers-pas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4c3-1.6 6-1 6-1s.6 3-1 6c-1.500 2.700-5 5.500-8 7l-3-3c1.500-3 3.300-7.500 6-9z"/><path d="M8 13l-3.500-.500L7 9h3M11 16l.500 3.500L15 17v-3M6 16c-1.500 1-2 4-2 4s3-.500 4-2"/><circle cx="15" cy="9" r="1.300"/></svg>Premiers pas</a><a href="../depot/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h2M3 10h18"/></svg>Dépôt</a><a href="../nigeria-naira/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>Nigeria et naira</a><a href="../carte-virtuelle/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg>Carte virtuelle</a><a href="../comptes-en-devises/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3"/></svg>Comptes en devises</a><a href="../services/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.800"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.800"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.800"/></svg>Services</a><a href="../compte-et-securite/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>Compte et sécurité</a><a href="../parrainage/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3-5-3.5-5-1.2C7 8 9 8 12 8zm0 0c1.5-3 5-3.5 5-1.2C17 8 15 8 12 8z"/></svg>Parrainage</a></nav></aside></div></section>
+<section class="sec dl" id="telecharger" style="background:#F7F7F5">
+<div class="wrap">
+<div class="dlc rv">
+<div style="position:relative;z-index:1"><h2 class="h">Rejoignez l’Afrique sans frontières.</h2><p>Téléchargez l’app et payez, convertissez et envoyez votre argent en quelques clics.</p><div class="stores"><a href="https://apps.apple.com/fr/app/cashless-africa/id6758164587" rel="noopener"><img src="../../assets/appstore.svg" alt="Télécharger Cashless Africa dans l’App Store"></a><a href="https://play.google.com/store/apps/details?id=com.cashlessapp.africa" rel="noopener"><img src="../../assets/googleplay.webp" alt="Télécharger Cashless Africa sur Google Play"></a></div></div>
+<div class="qr"><img src="../../assets/qr.svg" alt="QR code pour télécharger l’app Cashless" loading="lazy">Scannez avec votre téléphone</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+<div><span style="font-family:'Titillium Web',sans-serif;font-size:28px;color:#fff">cashless</span><span style="line-height:1.5">La fintech pensée par l’Afrique, pour l’Afrique et sa diaspora.</span><span style="font-family:Urbanist,sans-serif;font-weight:800;color:#C1FF99;letter-spacing:.04em">The future of money.</span></div>
+<div><span class="t">Produits</span><a href="../../transferts/">Transferts</a><a href="../../carte-virtuelle/">Carte virtuelle</a><a href="../../transferts/#nigeria">Envoyer de l’argent au Nigeria</a><a href="../../services/">Services</a></div><div><span class="t">Autres produits</span><a href="https://beincoo.com/" target="_blank" rel="noopener">Beincoo</a><a href="https://www.cashlessflo.com/" target="_blank" rel="noopener">Cashless Flo</a><a href="https://sckaler.cloud/" target="_blank" rel="noopener">Sckaler</a></div>
+<div><span class="t">Entreprise</span><a href="../../a-propos/">À propos</a><a href="../../carrieres/">Carrières</a><a href="../../cash-astuces/">Cash’astuces</a></div>
+<div><span class="t">Suivez-nous</span><div class="fsoc"><a href="https://www.instagram.com/cashless.africa" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61576438792271" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg></a><a href="https://www.tiktok.com/@cashless.africa" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.6 3h-3v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.5a5.8 5.8 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.2 1.3V7.4A4.3 4.3 0 0 1 16.6 3z"/></svg></a><a href="https://www.linkedin.com/company/cashlessafrica/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.9 8.8H3.6V20h3.3V8.8zM5.3 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.6c0-3-1.6-5-4.3-5-1.4 0-2.4.8-2.8 1.5V8.8H10V20h3.3v-5.6c0-1.5.3-2.8 2-2.8s1.8 1.6 1.8 2.9V20h3.3v-6.4z"/></svg></a><a href="https://www.whatsapp.com/channel/0029VbBdccxH5JLraPEqxZ2C" target="_blank" rel="noopener" aria-label="Chaîne WhatsApp" title="Chaîne WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5zm0 17.1c-1.4 0-2.8-.4-4-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.7 7.7 0 1 1 12 19.6zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3c-.2.2-.8.8-.8 2s.9 2.3 1 2.5c.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2z"/></svg></a></div></div>
+</div>
+<svg viewBox="0 0 174.425 35.3953" aria-hidden="true" focusable="false" class="fwm" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ftfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"></stop><stop offset=".55" stop-color="#fff" stop-opacity=".08"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><g id="Frame 1321316704"><g id="Vector"><path d="M22.6398 35.1444C20.8572 35.1444 19.3726 34.9458 18.1842 34.5502C16.2367 33.8904 14.8261 32.8754 13.9525 31.5052C13.0772 30.1367 12.6412 28.2127 12.6412 25.7383V19.4025C12.6412 16.1353 13.4997 13.6525 15.2149 11.9524C16.9302 10.2539 19.142 9.40388 21.8487 9.40388C23.9932 9.40388 26.205 9.93243 28.4825 10.9878L27.4927 13.809C25.6108 13.0835 23.9292 12.7199 22.4429 12.7199C20.5627 12.7199 19.0528 13.2569 17.9132 14.3291C16.7753 15.4014 16.2047 16.9938 16.2047 19.1063V26.2837C16.2047 28.2313 16.8393 29.6418 18.1101 30.5155C19.381 31.3908 21.0054 31.8267 22.9866 31.8267C24.5369 31.8267 26.1208 31.6129 27.7385 31.1837L28.5801 34.3516C26.5332 34.8785 24.5537 35.1444 22.6398 35.1444Z" fill="url(#ftfade)"></path><path d="M41.4992 35.1947C38.0351 35.1947 35.2779 34.5517 33.2327 33.264C31.1859 31.9779 30.1641 29.65 30.1641 26.2851V22.1763C30.1641 18.909 31.302 16.7157 33.5795 15.593C34.6685 15.0661 36.0051 14.8002 37.589 14.8002C39.0417 14.8002 40.5095 15.0224 41.9941 15.4684C43.4788 15.9145 44.6991 16.4834 45.6569 17.177C45.6569 13.7784 43.3306 12.0783 38.6781 12.0783L38.9255 9.45411C42.0934 9.45411 44.4281 9.95741 45.9296 10.964C47.4311 11.9706 48.3552 13.1674 48.702 14.5527C49.0487 15.9381 49.2221 17.7206 49.2221 19.8988V34.6493C45.6586 35.0129 43.0832 35.1947 41.4992 35.1947ZM41.846 18.8838C40.4607 18.4377 39.1898 18.2155 38.0351 18.2155C35.1634 18.2155 33.7293 19.6345 33.7293 22.4725V26.3339C33.7293 30.096 36.303 31.9763 41.4521 31.9763C42.4739 31.9763 43.8777 31.8601 45.6603 31.6295V20.392C44.5056 19.8315 43.2347 19.3282 41.8494 18.8821L41.846 18.8838Z" fill="url(#ftfade)"></path><path d="M56.5965 31.0609C57.6855 31.7376 58.9732 32.0759 60.4579 32.0759C61.8112 32.0759 63.0064 31.7544 64.0466 31.1097C65.0852 30.4667 65.6053 29.5005 65.6053 28.2145C65.6053 27.3241 65.3495 26.5817 64.8378 25.9875C64.326 25.3933 63.683 24.9237 62.907 24.577C62.1311 24.2302 61.0672 23.8262 59.7139 23.365C58.0963 22.8045 56.8001 22.3012 55.8272 21.8551C54.8526 21.409 53.9958 20.7576 53.2535 19.8992C52.5112 19.0407 52.0567 17.9365 51.8917 16.5831L51.8429 15.9889C51.8429 14.8998 52.1476 13.836 52.7586 12.7958C53.3696 11.7555 54.3089 10.9071 55.5798 10.2456C56.8506 9.58576 58.443 9.25584 60.3569 9.25584C61.4123 9.25584 62.3448 9.36357 63.1545 9.57734C63.9625 9.7928 64.597 10.015 65.0599 10.2456C65.5212 10.4762 65.8023 10.626 65.9016 10.6917L64.7637 13.8108C64.6644 13.7451 64.4422 13.6121 64.0954 13.4152C63.7487 13.2166 63.2454 13.028 62.5855 12.8463C61.9257 12.6645 61.1834 12.5736 60.3586 12.5736C58.8066 12.5736 57.5862 12.9203 56.6958 13.6138C55.8053 14.3073 55.4249 15.2466 55.5579 16.435C55.6572 17.3254 56.1437 18.0274 57.0173 18.5391C57.8909 19.0508 59.2207 19.6197 61.0016 20.2476C62.7505 20.8418 64.1779 21.4107 65.2838 21.9561C66.3897 22.4998 67.329 23.2758 68.105 24.2824C68.8793 25.289 69.2681 26.6019 69.2681 28.2179C69.2681 30.2647 68.5258 31.9716 67.0412 33.3417C65.5565 34.7102 63.3615 35.3953 60.4579 35.3953C58.576 35.3953 56.9516 35.0738 55.5815 34.4291C54.2113 33.7861 53.1727 32.9361 52.4624 31.8807C51.752 30.8253 51.3649 29.6537 51.2992 28.366L54.7651 28.2179C54.8964 29.4399 55.5074 30.3876 56.5965 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M87.2386 18.2164C87.2386 16.2688 86.7101 14.8667 85.6547 14.0082C84.5976 13.1497 83.2459 12.7205 81.5963 12.7205C80.6385 12.7205 79.6656 12.8535 78.6758 13.1161C77.6861 13.3803 76.8276 13.7271 76.1021 14.1563V34.6501H72.5386V1.40724e-05H76.1021V10.8403C76.7956 10.411 77.6608 10.0727 78.7011 9.82526C79.7413 9.57782 80.822 9.45326 81.9431 9.45326C83.825 9.45326 85.3752 9.74952 86.5956 10.3437C87.9153 10.9379 88.9471 11.8284 89.6895 13.0167C90.4318 14.2051 90.8038 15.7066 90.8038 17.5212V34.6484H87.2403V18.2147L87.2386 18.2164Z" fill="url(#ftfade)"></path><path d="M96.1483 1.40724e-05H99.7118V34.6501H96.1483V1.40724e-05Z" fill="url(#ftfade)"></path><path d="M116.442 34.6511C114.923 35.0466 113.405 35.2453 111.888 35.2453C109.446 35.2453 107.507 34.6427 106.073 33.4391C104.637 32.2356 103.92 30.4277 103.92 28.019V17.8706C103.92 15.1975 104.753 13.1187 106.42 11.634C108.086 10.1494 110.288 9.40707 113.028 9.40707C115.768 9.40707 117.904 10.1427 119.438 11.6105C120.973 13.08 121.741 15.1167 121.741 17.7241V24.506L107.485 25.2483V27.822C107.485 29.2074 107.913 30.2476 108.771 30.9411C109.63 31.6347 110.801 31.9814 112.286 31.9814C114.43 31.9814 116.724 31.3216 119.167 30.0019L120.503 32.9224C119.315 33.6815 117.962 34.2589 116.445 34.6544L116.442 34.6511ZM116.491 13.7869C115.401 13.0446 114.23 12.6726 112.976 12.6726C111.325 12.6726 109.996 13.1187 108.992 14.0091C107.985 14.8996 107.482 16.2041 107.482 17.9194V21.8801L118.125 21.3364V17.5255C118.125 15.7766 117.58 14.5309 116.491 13.7886V13.7869Z" fill="url(#ftfade)"></path><path d="M129.263 31.0609C130.352 31.7376 131.64 32.0759 133.125 32.0759C134.478 32.0759 135.673 31.7544 136.713 31.1097C137.752 30.4667 138.272 29.5005 138.272 28.2145C138.272 27.3241 138.016 26.5817 137.505 25.9875C136.993 25.3933 136.35 24.9237 135.574 24.577C134.798 24.2302 133.734 23.8262 132.381 23.365C130.763 22.8045 129.467 22.3012 128.494 21.8551C127.519 21.409 126.663 20.7576 125.92 19.8992C125.178 19.0407 124.723 17.9365 124.558 16.5831L124.51 15.9889C124.51 14.8998 124.814 13.836 125.425 12.7958C126.036 11.7555 126.976 10.9071 128.247 10.2456C129.517 9.58576 131.11 9.25584 133.024 9.25584C134.079 9.25584 135.012 9.36357 135.821 9.57734C136.629 9.7928 137.264 10.015 137.727 10.2456C138.188 10.4762 138.469 10.626 138.568 10.6917L137.43 13.8108C137.331 13.7451 137.109 13.6121 136.762 13.4152C136.415 13.2166 135.912 13.028 135.252 12.8463C134.592 12.6645 133.85 12.5736 133.025 12.5736C131.473 12.5736 130.253 12.9203 129.363 13.6138C128.472 14.3073 128.092 15.2466 128.225 16.435C128.324 17.3254 128.81 18.0274 129.684 18.5391C130.558 19.0508 131.887 19.6197 133.668 20.2476C135.417 20.8418 136.845 21.4107 137.951 21.9561C139.057 22.4998 139.996 23.2758 140.772 24.2824C141.546 25.289 141.935 26.6019 141.935 28.2179C141.935 30.2647 141.193 31.9716 139.708 33.3417C138.223 34.7102 136.028 35.3953 133.125 35.3953C131.243 35.3953 129.618 35.0738 128.248 34.4291C126.878 33.7861 125.839 32.9361 125.129 31.8807C124.419 30.8253 124.032 29.6537 123.966 28.366L127.432 28.2179C127.563 29.4399 128.174 30.3876 129.263 31.0643V31.0609Z" fill="url(#ftfade)"></path><path d="M149.112 31.0609C150.201 31.7376 151.489 32.0759 152.974 32.0759C154.327 32.0759 155.522 31.7544 156.562 31.1097C157.601 30.4667 158.121 29.5005 158.121 28.2145C158.121 27.3241 157.865 26.5817 157.354 25.9875C156.842 25.3933 156.199 24.9237 155.423 24.577C154.647 24.2302 153.583 23.8262 152.23 23.365C150.612 22.8045 149.316 22.3012 148.343 21.8551C147.368 21.409 146.512 20.7576 145.769 19.8992C145.027 19.0407 144.573 17.9365 144.408 16.5831L144.359 15.9889C144.359 14.8998 144.663 13.836 145.274 12.7958C145.885 11.7555 146.825 10.9071 148.096 10.2456C149.366 9.58576 150.959 9.25584 152.873 9.25584C153.928 9.25584 154.861 9.36357 155.67 9.57734C156.478 9.7928 157.113 10.015 157.576 10.2456C158.037 10.4762 158.318 10.626 158.417 10.6917L157.28 13.8108C157.18 13.7451 156.958 13.6121 156.611 13.4152C156.265 13.2166 155.761 13.028 155.101 12.8463C154.442 12.6645 153.699 12.5736 152.874 12.5736C151.322 12.5736 150.102 12.9203 149.212 13.6138C148.321 14.3073 147.941 15.2466 148.074 16.435C148.173 17.3254 148.66 18.0274 149.533 18.5391C150.407 19.0508 151.737 19.6197 153.517 20.2476C155.266 20.8418 156.694 21.4107 157.8 21.9561C158.906 22.4998 159.845 23.2758 160.621 24.2824C161.395 25.289 161.784 26.6019 161.784 28.2179C161.784 30.2647 161.042 31.9716 159.557 33.3417C158.072 34.7119 155.877 35.3953 152.974 35.3953C151.092 35.3953 149.467 35.0738 148.097 34.4291C146.727 33.7861 145.689 32.9361 144.978 31.8807C144.268 30.8253 143.881 29.6537 143.815 28.366L147.281 28.2179C147.412 29.4399 148.023 30.3876 149.112 31.0643V31.0609Z" fill="url(#ftfade)"></path></g></g></svg>
+<div class="fb"><span>Monnaie électronique émise par ID MONEY SA · Fidjrossè, Cotonou, Bénin</span><span><a href="../../cgu/">CGU</a><a href="../../confidentialite/">Confidentialité</a></span></div>
+</div>
+</footer>
+<script>
+(function(){
+  var L = window.__L;
+  // menu
+  var b = document.querySelector('.burger'), m = document.querySelector('.mmenu');
+  if (b) b.addEventListener('click', function(){ var o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+  document.querySelectorAll('.mmenu a').forEach(function(a){ a.addEventListener('click', function(){ m.classList.remove('open'); b.setAttribute('aria-expanded', false); }); });
+  document.addEventListener('pointerdown', function(e){ var d = document.querySelector('.lang[open]'); if (d && !d.contains(e.target)) d.open = false; });
+  // marquee
+  var ul = document.querySelector('.mq ul');
+  if (ul) { ul.innerHTML += ul.innerHTML; ul.querySelectorAll('li').forEach(function(li, i){ if (i >= ul.children.length / 2) li.setAttribute('aria-hidden', 'true'); });
+    ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 28000, iterations: Infinity }); }
+  // steps dots
+  var sg = document.querySelector('.sg'), dots = document.querySelectorAll('.dots i');
+  if (sg) sg.addEventListener('scroll', function(){ var w = sg.firstElementChild.offsetWidth + 12, max = sg.scrollWidth - sg.clientWidth;
+    var i = sg.scrollLeft >= max - 4 ? dots.length - 1 : Math.round(sg.scrollLeft / w); dots.forEach(function(d, j){ d.classList.toggle('on', j === i); }); }, { passive: true });
+  // faq: one open at a time, animated
+  var ds = document.querySelectorAll('.faq details');
+  function anim(d, open){
+    var s = d.querySelector('summary'), cs = getComputedStyle(d), pad = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + parseFloat(cs.borderBottomWidth);
+    var closed = s.offsetHeight + pad;
+    if (open) d.open = true;
+    var full = d.scrollHeight + parseFloat(cs.borderBottomWidth);
+    d.style.boxSizing = 'border-box';
+    var a = d.animate([{ height: (open ? closed : d.offsetHeight) + 'px' }, { height: (open ? full : closed) + 'px' }], { duration: 320, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    var p = d.querySelector('p'); if (p) p.animate([{ opacity: open ? 0 : 1 }, { opacity: open ? 1 : 0 }], { duration: open ? 320 : 200, fill: 'both' });
+    a.onfinish = function(){ if (!open) d.open = false; d.style.boxSizing = ''; if (p) p.getAnimations().forEach(function(x){ x.cancel(); }); };
+  }
+  ds.forEach(function(d){ d.querySelector('summary').addEventListener('click', function(e){ e.preventDefault();
+    var willOpen = !d.open; ds.forEach(function(o){ if (o !== d && o.open) anim(o, false); }); anim(d, willOpen); }); });
+  // reveal
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(function(el, i){ el.style.transitionDelay = (el.dataset.d || 0) + 'ms'; io.observe(el); });
+})();
+</script>
+<script>/* mega-menu */(function(){
+function closeAll(x){document.querySelectorAll('.mega.open').forEach(function(m){if(m!==x){m.classList.remove('open');var b=m.querySelector('button');if(b)b.setAttribute('aria-expanded','false');}});}
+document.addEventListener('click',function(e){var b=e.target.closest('.mega>button');
+ if(b){var m=b.parentNode;var o=!m.classList.contains('open');closeAll(m);m.classList.toggle('open',o);m.classList.remove('closed');b.setAttribute('aria-expanded',o?'true':'false');return;}
+ if(!e.target.closest('.mpanel'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.mega').forEach(function(m){m.classList.remove('open');m.classList.add('closed');});}});
+document.addEventListener('mouseover',function(e){var m=e.target.closest('.mega');if(m)m.classList.remove('closed');});
+})();</script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/cashless-maquette/*"},{"not":{"href_matches":"*#*"}}]},"eagerness":"moderate"}]}</script><script>/* faq */(function(){var D=[{"q":"Comment fonctionne l’application ?","r":"Premiers pas","t":"Cashless est une application de paiement : vous déposez, conservez, convertissez et transférez votre argent. Elle fonctionne avec un portefeuille par devise, par exemple un portefeuille FCFA (XOF) pour vos dépôts et un portefeuille naira (NGN) pour vos opérations au Nigeria. Le principe : vous déposez vos FCFA, vous les convertissez en naira si besoin, puis vous envoyez l’argent.","u":"../premiers-pas/#fonctionne"},{"q":"Comment créer mon compte ?","r":"Premiers pas","t":"Téléchargez l’app Cashless Africa sur l’App Store ou Google Play et inscrivez-vous. Faites ensuite votre vérification d’identité : une fois validée, toutes les fonctionnalités sont disponibles.","u":"../premiers-pas/#compte"},{"q":"Je n’arrive pas à faire la vérification d’identité","r":"Premiers pas","t":"Pendant la vérification, faites rapidement les mouvements de tête demandés : en haut, en bas, à gauche et à droite. Si ça ne passe toujours pas, écrivez-nous dans le chat de l’app.","u":"../premiers-pas/#kyc"},{"q":"Pourquoi mon compte affiche-t-il plusieurs portefeuilles ?","r":"Premiers pas","t":"Vous avez un portefeuille par devise, par exemple un en FCFA et un en naira. Vous gérez ainsi votre argent dans chaque devise.","u":"../premiers-pas/#portefeuilles"},{"q":"Où trouver mon Cashtag ?","r":"Premiers pas","t":"En bas de votre portefeuille FCFA. Il commence par « $ », par exemple $kofi. Partagez-le pour que vos proches vous retrouvent et vous envoient de l’argent.","u":"../premiers-pas/#cashtag"},{"q":"Puis-je obtenir un prêt ?","r":"Premiers pas","t":"Non. Cashless est une application de paiement et de transfert d’argent, nous ne proposons pas de prêt.","u":"../premiers-pas/#pret"},{"q":"Comment déposer de l’argent sur mon compte ?","r":"Dépôt","t":"Appuyez sur « Dépôt ». Saisissez le montant. Choisissez « Mobile Money », puis le pays et votre réseau (MTN, Moov, Celtiis, Wave, Yas, Mixx ou Airtel selon le pays). Renseignez le numéro à utiliser et suivez les instructions pour confirmer. Vous pouvez aussi recharger votre compte par carte bancaire.","u":"../depot/#recharge"},{"q":"Quelles sont les limites de mon compte ?","r":"Dépôt","t":"En FCFA, vous pouvez faire jusqu’à 2 000 000 FCFA d’opérations par jour. En naira, vous pouvez envoyer jusqu’à 2 500 000 nairas par transfert.","u":"../depot/#limites"},{"q":"Un paiement a échoué mais j’ai été débité","r":"Dépôt","t":"Contactez le marchand en lui envoyant une capture d’écran du prélèvement. Si besoin, écrivez-nous ensuite dans le chat de l’app.","u":"../depot/#echec"},{"q":"Comment envoyer de l’argent ?","r":"Transferts","t":"Trois façons : vers un autre portefeuille Cashless (par nom ou $cashtag), vers un numéro Mobile Money, ou vers votre propre compte bancaire (RIB ou IBAN). Le Nigeria est couvert avec le portefeuille naira.","u":"../transferts/#envoyer"},{"q":"Comment envoyer de l’argent à un autre utilisateur Cashless ?","r":"Transferts","t":"Appuyez sur « Transfert ». Indiquez le montant. Choisissez « Portefeuille Cashless ». Saisissez le Cashtag du destinataire. Vérifiez, puis confirmez. Les transferts entre utilisateurs Cashless sont gratuits.","u":"../transferts/#utilisateur"},{"q":"Puis-je envoyer à quelqu’un qui n’a pas Cashless ?","r":"Transferts","t":"Oui, sur son numéro Mobile Money : il suffit de renseigner son numéro de téléphone. Des frais de transfert peuvent s’appliquer dans ce cas.","u":"../transferts/#noncl"},{"q":"Puis-je envoyer vers Wave ou MTN en Côte d’Ivoire ?","r":"Transferts","t":"Oui. Depuis votre portefeuille FCFA, appuyez sur « Transfert », choisissez la Côte d’Ivoire, puis Wave ou MTN Money. Renseignez le numéro et le montant, vérifiez et confirmez.","u":"../transferts/#ci"},{"q":"Combien coûte un transfert ?","r":"Transferts","t":"Les transferts entre utilisateurs Cashless sont gratuits et instantanés. Pour le Nigeria, le taux FCFA ⇄ naira s’affiche dans l’app avant chaque échange.","u":"../transferts/#combien-coute-un-transfert"},{"q":"Dans quels pays puis-je envoyer de l’argent ?","r":"Transferts","t":"Vers un Mobile Money au Bénin, au Burkina Faso, au Congo-Brazzaville, en Côte d’Ivoire, au Niger, au Sénégal et au Togo. Et au Nigeria, depuis votre portefeuille Naira.","u":"../transferts/#dans-quels-pays-puis-je-envoyer-de-largent"},{"q":"Puis-je envoyer vers un compte bancaire ?","r":"Transferts","t":"Oui. Choisissez « Transfert bancaire » et indiquez votre RIB ou votre IBAN : l’argent part vers votre propre compte bancaire.","u":"../transferts/#puis-je-envoyer-vers-un-compte-bancaire"},{"q":"Comment convertir mes FCFA en naira ?","r":"Nigeria et naira","t":"Rechargez votre portefeuille FCFA (XOF). Appuyez sur « Échanger ». Choisissez FCFA (XOF) → naira (NGN). Saisissez le montant : l’équivalent en naira s’affiche. Appuyez sur « Prévisualiser », vérifiez, puis sur « Échanger ». Les nairas arrivent sur votre portefeuille naira en quelques secondes.","u":"../nigeria-naira/#convertir"},{"q":"Comment envoyer de l’argent au Nigeria ?","r":"Nigeria et naira","t":"Déposez vos FCFA sur Cashless. Convertissez-les en naira avec « Échanger ». Dans votre portefeuille naira, appuyez sur « Transfert ». Renseignez la banque, le numéro de compte et le nom du bénéficiaire, ainsi que le motif du transfert. Vérifiez les informations et confirmez. Vous pouvez envoyer vers toutes les banques du Nigeria. Votre identité doit être vérifiée.","u":"../nigeria-naira/#envoyer-ng"},{"q":"Comment accéder à mon portefeuille naira ?","r":"Nigeria et naira","t":"Faites glisser votre portefeuille vers la gauche, ou choisissez directement la devise naira (NGN) depuis l’écran principal.","u":"../nigeria-naira/#portefeuille-ng"},{"q":"Comment recevoir de l’argent du Nigeria ?","r":"Nigeria et naira","t":"Ouvrez votre portefeuille naira : vous y trouvez vos informations bancaires, le nom de la banque et le numéro de compte. Transmettez-les à la personne qui vous envoie l’argent, ou utilisez-les depuis votre propre banque nigériane. Les nairas arrivent sur votre portefeuille naira. Pour les passer en FCFA, allez dans « Échanger » et appuyez sur la flèche du milieu.","u":"../nigeria-naira/#recevoir-ng"},{"q":"Je suis au Nigeria : comment envoyer de l’argent au Bénin ?","r":"Nigeria et naira","t":"Approvisionnez votre portefeuille naira par virement depuis votre banque nigériane, avec les coordonnées affichées dans l’app. Convertissez vos nairas en FCFA avec « Échanger » (NGN → XOF). Appuyez sur « Transfert », choisissez Mobile Money, le Bénin et le réseau du bénéficiaire. Renseignez son numéro, vérifiez et confirmez avec votre code PIN.","u":"../nigeria-naira/#ng-benin"},{"q":"Comment payer un commerçant au Nigeria ?","r":"Nigeria et naira","t":"Convertissez vos FCFA en naira, puis payez le commerçant en scannant son QR code ou en entrant son code marchand. Vous payez comme un résident, sans passer par la carte.","u":"../nigeria-naira/#commercant"},{"q":"Pourquoi le taux est-il différent de celui des cambistes ?","r":"Nigeria et naira","t":"Notre taux respecte la réglementation sur les transferts d’argent transfrontaliers et couvre la sécurité de vos opérations. Les frais de recharge Mobile Money, eux, sont fixés par les opérateurs. Nous travaillons à faire baisser nos prix.","u":"../nigeria-naira/#taux"},{"q":"Comment créer ma carte virtuelle ?","r":"Carte virtuelle","t":"Rechargez votre portefeuille Cashless. Ouvrez l’onglet « Cartes » dans le menu du bas. Appuyez sur « + » en haut à droite. Choisissez le type de carte et suivez les étapes. Il faut au moins 5 $ de solde dans votre portefeuille au moment de la création (environ 3 075 FCFA selon le taux).","u":"../carte-virtuelle/#creer-carte"},{"q":"Visa ou Mastercard : quelle carte choisir ?","r":"Carte virtuelle","t":"La carte Visa est recommandée pour Meta Ads, TikTok Ads, Amazon et les achats sur les sites marchands. La carte Mastercard est recommandée pour Google Ads et le paiement en magasin avec Apple Pay et Google Pay. Les deux fonctionnent sur Alibaba, AliExpress et la plupart des sites internationaux.","u":"../carte-virtuelle/#visa-ou-mastercard-quelle-carte-choisir"},{"q":"Y a-t-il des frais sur la carte ?","r":"Carte virtuelle","t":"Oui : 1 à 2 % par paiement, sans frais de tenue. Comme sur la plupart des cartes prépayées, des frais internationaux s’appliquent à chaque transaction, réussie ou échouée.","u":"../carte-virtuelle/#frais-carte"},{"q":"Comment voir les informations de ma carte ?","r":"Carte virtuelle","t":"Dans l’onglet « Cartes », appuyez sur votre carte, puis sur « Voir les informations ».","u":"../carte-virtuelle/#infos-carte"},{"q":"Ma carte est bloquée, que faire ?","r":"Carte virtuelle","t":"Une carte est bloquée après 3 prélèvements échoués, le plus souvent à cause d’un solde insuffisant ou d’un abonnement qui prélève automatiquement. Elle ne peut pas être réactivée : il faut en créer une nouvelle. Écrivez-nous dans le chat avec vos nom et prénoms, votre Cashtag, les 4 derniers chiffres de la carte et le montant qui y restait. Après vérification, ce solde vous est rendu en crédit pour créer une autre carte.","u":"../carte-virtuelle/#bloquee"},{"q":"Comment recharger ma carte ?","r":"Carte virtuelle","t":"Rechargez votre solde Cashless par Mobile Money (MTN, Moov, Celtiis, Wave, Yas, Mixx, Airtel), puis transférez le montant voulu vers votre carte depuis l’app.","u":"../carte-virtuelle/#comment-recharger-ma-carte"},{"q":"Puis-je avoir plusieurs cartes ?","r":"Carte virtuelle","t":"Oui. Vous pouvez créer autant de cartes que nécessaire et les gérer toutes depuis le même compte Cashless.","u":"../carte-virtuelle/#puis-je-avoir-plusieurs-cartes"},{"q":"Dans quelle devise est ma carte ?","r":"Carte virtuelle","t":"Votre carte est en dollars américains (USD). Les montants payés sur les sites internationaux sont débités de son solde en dollars.","u":"../carte-virtuelle/#dans-quelle-devise-est-ma-carte"},{"q":"À quoi sert le compte en euros et comment l’ouvrir ?","r":"Comptes en devises","t":"Il vous permet de recevoir et d’envoyer de l’argent en euros. Pour l’ouvrir, il faut un passeport et un justificatif de domicile dans la zone euro. Une fois le justificatif validé, votre compte est créé. Les demandes étant nombreuses, votre dossier peut passer par une liste d’attente.","u":"../comptes-en-devises/#euro"},{"q":"Quels justificatifs de domicile acceptez-vous ?","r":"Comptes en devises","t":"Une facture d’eau ou d’électricité, ou un certificat de résidence.","u":"../comptes-en-devises/#justificatifs"},{"q":"Quelles devises propose Cashless ?","r":"Comptes en devises","t":"Un portefeuille par devise : FCFA (XOF et XAF), naira, shilling tanzanien (TZS), euro et dollar. La conversion se fait entre FCFA et naira.","u":"../comptes-en-devises/#devises"},{"q":"Comment modifier mon adresse ?","r":"Comptes en devises","t":"Dans l’onglet « Compte », ouvrez « Vérification du compte », puis le « Niveau 2 », et renseignez vos nouvelles informations.","u":"../comptes-en-devises/#adresse"},{"q":"Puis-je recevoir de l’argent de l’étranger ?","r":"Comptes en devises","t":"Oui. Cashless vous donne un portefeuille par devise : FCFA BEAC, dollar, euro, naira et shilling tanzanien, en plus de votre portefeuille FCFA BCEAO. Chaque portefeuille a ses propres coordonnées : partagez-les avec l’expéditeur, l’argent arrive dans le portefeuille de la devise envoyée.","u":"../comptes-en-devises/#puis-je-recevoir-de-largent-de-letranger"},{"q":"Quels services puis-je payer avec Cashless ?","r":"Services","t":"Quatre services, depuis l’onglet « Services » de l’app : du crédit d’appel, des forfaits internet, des eSIM de voyage et des factures (électricité, eau, télé).","u":"../services/#quels-services-puis-je-payer-avec-cashless"},{"q":"Dans quels pays puis-je recharger du crédit ou internet ?","r":"Services","t":"Le crédit : au Bénin, en Côte d’Ivoire et au Nigeria. Les forfaits internet : en Côte d’Ivoire et au Nigeria. Sur les réseaux MTN et Moov.","u":"../services/#dans-quels-pays-puis-je-recharger-du-credit-ou-internet"},{"q":"Puis-je recharger le numéro d’un proche ?","r":"Services","t":"Oui. Entrez simplement son numéro de téléphone au moment de la recharge.","u":"../services/#puis-je-recharger-le-numero-dun-proche"},{"q":"Qu’est-ce qu’une eSIM de voyage ?","r":"Services","t":"Une carte SIM numérique que vous installez sur votre téléphone, sans carte physique. Elle vous donne de la data dans le pays de destination. Elle ne permet ni appels ni SMS, et votre numéro actuel reste actif.","u":"../services/#quest-ce-quune-esim-de-voyage"},{"q":"Dans quels pays l’eSIM fonctionne-t-elle ?","r":"Services","t":"Dans plus de 100 pays. Cherchez votre destination dans l’app pour voir les forfaits disponibles et leurs prix.","u":"../services/#dans-quels-pays-lesim-fonctionne-t-elle"},{"q":"Comment payer mon abonnement télé ?","r":"Services","t":"Dans l’app, allez dans Services, puis Factures. Choisissez votre pays, puis votre opérateur télé : Canal+ au Bénin, StarTimes en Côte d’Ivoire et au Sénégal, DStv, GOtv ou StarTimes au Nigeria. Entrez le numéro d’abonné de votre décodeur, choisissez la facture et confirmez. Le montant est débité de votre compte Cashless.","u":"../services/#comment-payer-mon-abonnement-tele"},{"q":"Quelles factures puis-je payer ?","r":"Services","t":"L’électricité, l’eau et la télé, au Bénin, au Burkina Faso, au Congo-Brazzaville, en Côte d’Ivoire, au Mali, au Nigeria et au Sénégal. Par exemple SBEE et Canal+ au Bénin, CIE et SODECI en Côte d’Ivoire, SENELEC au Sénégal.","u":"../services/#quelles-factures-puis-je-payer"},{"q":"Comment je paie ?","r":"Services","t":"Avec votre compte Cashless, que vous rechargez par Mobile Money ou par carte bancaire. Le montant est débité au moment où vous confirmez.","u":"../services/#comment-je-paie"},{"q":"Comment changer mon code PIN ?","r":"Compte et sécurité","t":"Dans « Compte », ouvrez « Sécurité ». Choisissez « Modifier le code PIN ». Demandez le code de vérification (OTP), saisissez-le, puis choisissez votre nouveau code PIN.","u":"../compte-et-securite/#pin"},{"q":"Comment modifier mon adresse e-mail ?","r":"Compte et sécurité","t":"Dans « Compte », ouvrez « Informations personnelles », puis « E-mail ». Saisissez la nouvelle adresse et validez : vous recevez un code pour confirmer.","u":"../compte-et-securite/#email"},{"q":"Comment supprimer mon compte ?","r":"Compte et sécurité","t":"Mettez d’abord l’app à jour. Appuyez ensuite sur l’icône Profil en haut, ouvrez « Informations personnelles » et descendez jusqu’au bouton « Supprimer mon compte ».","u":"../compte-et-securite/#supprimer"},{"q":"Comment contacter l’assistance ?","r":"Compte et sécurité","t":"Dans le chat de l’app, 24h/24.","u":"../compte-et-securite/#aide"},{"q":"Comment fonctionne le parrainage ?","r":"Parrainage","t":"Avec le parrainage Standard, la personne que vous invitez reçoit 100 F à son inscription, et vous recevez 500 F quand elle crée sa première carte. Le parrainage Business n’est pas encore lancé.","u":"../parrainage/#parrainage"},{"q":"Peut-on gagner de l’argent avec Cashless ?","r":"Parrainage","t":"Cashless est une application de paiement : l’utiliser ne rapporte pas d’argent en soi. Vous pouvez en revanche profiter du parrainage, ou recevoir les paiements de vos clients si vous êtes commerçant, freelance ou prestataire.","u":"../parrainage/#gagner"}],NONE="Aucune question ne correspond. Essayez un autre mot, ou écrivez-nous.";
+var n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2019']/g,' ').replace(/\s+/g,' ').trim();};
+D.forEach(function(d){d.a=n(d.q);d.b=n(d.t);d.c=n(d.r);});
+var i=document.getElementById('fqin'),r=document.getElementById('fqres');
+function find(){var w=n(i.value).split(' ').filter(Boolean);r.textContent='';if(!w.length){r.hidden=true;return;}
+var m=D.map(function(d){var s=0;for(var k=0;k<w.length;k++){if(d.a.indexOf(w[k])>-1)s+=3;else if(d.c.indexOf(w[k])>-1)s+=2;else if(d.b.indexOf(w[k])>-1)s+=1;else return null;}return{d:d,s:s};}).filter(Boolean).sort(function(x,y){return y.s-x.s;}).slice(0,6);
+if(!m.length){var p=document.createElement('p');p.textContent=NONE;r.appendChild(p);}
+m.forEach(function(x){var a=document.createElement('a'),s=document.createElement('span');a.href=x.d.u;a.textContent=x.d.q;s.textContent=x.d.r;a.appendChild(s);a.addEventListener('click',function(){r.hidden=true;i.value='';});r.appendChild(a);});r.hidden=false;}
+i.addEventListener('input',find);i.addEventListener('focus',find);
+i.addEventListener('keydown',function(e){var a=r.querySelector('a');if(e.key==='Enter'){e.preventDefault();if(a&&!r.hidden)a.click();}else if(e.key==='ArrowDown'&&a&&!r.hidden){e.preventDefault();a.focus();}else if(e.key==='Escape')r.hidden=true;});
+r.addEventListener('keydown',function(e){var a=document.activeElement,t=e.key==='ArrowDown'?a.nextElementSibling:e.key==='ArrowUp'?(a.previousElementSibling||i):e.key==='Escape'?i:null;if(t){e.preventDefault();t.focus();if(e.key==='Escape')r.hidden=true;}});
+document.addEventListener('click',function(e){if(!e.target.closest('.fqs'))r.hidden=true;});
+var w=document.querySelector('.fqw');if(!w)return;w.classList.add('fqjs');
+var Q=[].slice.call(w.querySelectorAll('.fqq')),L=[].slice.call(w.querySelectorAll('.fql a')),nx=document.getElementById('fqnx'),v=w.querySelector('.fqv'),vb=v.querySelector('b'),vt=vb.textContent,end={h:nx.getAttribute('href'),t:nx.dataset.end};
+function show(first){var id=decodeURIComponent(location.hash.slice(1)),k=Q.findIndex(function(q){return q.id===id;});if(k<0){if(!first&&id)return;k=0;}
+Q.forEach(function(q,j){q.hidden=j!==k;});L.forEach(function(a,j){if(j===k)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+var last=k===Q.length-1;nx.setAttribute('href',last?end.h:'#'+Q[k+1].id);nx.firstChild.textContent=last?end.t:nx.dataset.next;
+v.classList.remove('ok');vb.textContent=vt;if(!first||id)Q[k].scrollIntoView({block:'start'});}
+v.addEventListener('click',function(e){if(e.target.closest('button')){v.classList.add('ok');vb.textContent=v.dataset.ok;}});
+window.addEventListener('hashchange',function(){show(false);});show(true);})();</script></body>
+</html>
