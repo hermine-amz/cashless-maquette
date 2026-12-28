@@ -858,8 +858,8 @@ f.querySelectorAll('[required]').forEach(function(x){var l=x.closest('label');va
 if(x.type==='email'&&v)v=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x.value.trim());l.classList.toggle('bad',!v);if(!v)ok=false;});
 if(!ok){var first=f.querySelector('.bad input,.bad .csel-b,.bad select,.bad textarea');if(first)first.focus();return;}
 b.classList.add('done');b.scrollIntoView({behavior:'smooth',block:'center'});});
-f.addEventListener('input',function(e){var l=e.target.closest('label');if(l)l.classList.remove('bad');});})();</script><script>/* vrai chat */(function(){var ID='',T={"wa": "Votre message est prêt dans WhatsApp : il ne reste qu’à l’envoyer.", "open": "Ouvrir WhatsApp", "sent": "Message envoyé. La réponse s’affichera ici."},c=document.getElementById('cchat');if(!c)return;
-var L=c.querySelector('.ccb'),F=c.querySelector('.cvf'),I=F.elements.m,N=c.querySelector('.cvn'),D=c.querySelector('.cvt'),K='cashless-chat',S=[],st=ID?0:3,Q=[];
+f.addEventListener('input',function(e){var l=e.target.closest('label');if(l)l.classList.remove('bad');});})();</script><script>/* vrai chat */(function(){var ID='8b4be8bb-24f4-4973-9441-dd2a7b9062d2',T={"wa": "Votre message est prêt dans WhatsApp : il ne reste qu’à l’envoyer.", "open": "Ouvrir WhatsApp", "wait": "Envoi en cours…", "sent": "Message envoyé. La réponse s’affichera ici."},c=document.getElementById('cchat');if(!c)return;
+var L=c.querySelector('.ccb'),F=c.querySelector('.cvf'),I=F.elements.m,N=c.querySelector('.cvn'),D=c.querySelector('.cvt'),K='cashless-chat',tm=0,S=[],st=ID?0:3,Q=[];
 function put(w,t){var d=document.createElement('div'),p=document.createElement('p');d.className='cm '+w;p.textContent=t;d.appendChild(p);L.insertBefore(d,D);L.scrollTop=L.scrollHeight}
 function add(w,t){put(w,t);S.push([w,t]);try{sessionStorage.setItem(K,JSON.stringify(S.slice(-60)))}catch(e){}}
 function wa(t){var u='https://wa.me/22953300816?text='+encodeURIComponent(t);N.textContent=T.wa+' ';var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=T.open;N.appendChild(a);return u}
@@ -867,13 +867,14 @@ function send(t){window.$crisp.push(['do','message:send',['text',t]])}
 function load(){if(st)return;st=1;window.CRISP_WEBSITE_ID=ID;window.$crisp=window.$crisp||[];var x=window.$crisp;
 x.push(['safe',true]);x.push(['do','chat:hide']);
 x.push(['on','session:loaded',function(){st=2;x.push(['do','chat:hide']);Q.splice(0).forEach(send)}]);
+x.push(['on','message:sent',function(){N.textContent=T.sent}]);
 x.push(['on','message:compose:received',function(e){D.hidden=!!(e&&e.type==='stop');L.scrollTop=L.scrollHeight}]);
 x.push(['on','message:received',function(m){x.push(['do','chat:hide']);D.hidden=true;if(!m||m.from==='user')return;var k=m.content;add('s',typeof k==='string'?k:(k&&(k.text||k.url||k.name))||'…')}]);
 var s=document.createElement('script');s.src='https://client.crisp.chat/l.js';s.async=1;s.onerror=function(){st=3;if(Q.length)wa(Q.splice(0).join('\n'))};document.head.appendChild(s)}
 if(ID){try{S=JSON.parse(sessionStorage.getItem(K))||[]}catch(e){}S.forEach(function(x){put(x[0],x[1])});if(S.length)load()}
 I.addEventListener('focus',load);
 F.addEventListener('submit',function(e){e.preventDefault();var t=I.value.trim();if(!t){I.focus();return}I.value='';add('u',t);
-if(st===3){window.open(wa(t),'_blank','noopener');return}load();if(st===2)send(t);else Q.push(t);N.textContent=T.sent});
+if(st===3){window.open(wa(t),'_blank','noopener');return}load();if(st===2)send(t);else{Q.push(t);clearTimeout(tm);tm=setTimeout(function(){if(Q.length){st=3;wa(Q.splice(0).join('\n'))}},15000)}N.textContent=T.wait});
 [].forEach.call(document.querySelectorAll('a[href="#cchat"]'),function(a){a.addEventListener('click',function(e){e.preventDefault();c.scrollIntoView({block:'center',behavior:'smooth'});I.focus({preventScroll:true})})});
 })();</script><script>/* mega-menu */(function(){
 function closeAll(x){document.querySelectorAll('.mega.open').forEach(function(m){if(m!==x){m.classList.remove('open');var b=m.querySelector('button');if(b)b.setAttribute('aria-expanded','false');}});}
