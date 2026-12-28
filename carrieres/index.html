@@ -840,17 +840,27 @@ if(D.fonts&&D.fonts.ready)D.fonts.ready.then(go);
 <a id="bchat" href="../contact/" aria-label="Écrivez-nous" title="Écrivez-nous"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.200 19.200H3.600l1.500-3.100A8.300 8.300 0 1 1 20.300 10"/><path d="M24.400 24.300l-.8-2.300a6 6 0 1 0-2.500 2.100z"/></svg></a>
 <div class="ck" id="ck" role="dialog" aria-labelledby="ckt" aria-describedby="ckx" tabindex="-1" hidden>
 <div class="ckt"><span><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01M16 15.5v.01M12 12v.01M11 17v.01M7 14v.01"/></svg></span><b id="ckt">Nous respectons votre vie privée</b></div>
-<p id="ckx">Nous utilisons des cookies pour faire fonctionner le site et, avec votre accord, pour mesurer son audience. Vous pouvez accepter, refuser ou choisir.</p><p>En savoir plus : <a href="../confidentialite/">Politique de confidentialité</a> et <a href="../cgu/">Conditions générales</a>.</p>
+<p id="ckx">Nous utilisons des cookies pour faire fonctionner le site et, avec votre accord, pour mesurer son audience. Vous pouvez accepter, refuser ou choisir.</p><p>En savoir plus : <a href="../confidentialite/">Politique de confidentialité</a></p>
 <div class="ckb"><button type="button" class="ckn" data-ck="non">Tout refuser</button><button type="button" class="ckn ckp" data-ck="oui">Tout accepter</button></div>
 <details class="ckd"><summary>Personnaliser</summary>
 <div class="ckr" style="cursor:default"><span><b>Nécessaires</b><small>Langue, sécurité, chat et choix des cookies.</small></span><em>Toujours actifs</em></div>
 <label class="ckr"><span><b>Mesure d’audience</b><small>Pour savoir quelles pages sont visitées et les améliorer.</small></span><input type="checkbox" role="switch"></label>
 <button type="button" class="ckn ckp" data-ck="choix">Enregistrer mes choix</button></details>
-</div><script>/* cookies */(function(){var K='cashless-cookies',b=document.getElementById('ck');if(!b)return;var i=b.querySelector('input'),t=null;
-function get(){try{var v=JSON.parse(localStorage.getItem(K));return v&&Date.now()-v.date<15778e6?v:null}catch(e){return null}}
+</div>
+<div class="ck" id="cp" role="dialog" aria-labelledby="cpt" aria-describedby="cpx" tabindex="-1" hidden>
+<div class="ckt"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0C0C0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2 2 4-4"/></svg></span><b id="cpt">Nos conditions et politiques</b></div>
+<p id="cpx">Pour utiliser Cashless en toute confiance, prenez connaissance de nos <a href="../cgu/">Conditions générales</a> et de notre <a href="../confidentialite/">Politique de confidentialité</a>, puis donnez votre accord.</p>
+<div class="ckb"><button type="button" class="ckn" data-cp="non">Plus tard</button><button type="button" class="ckn ckp" data-cp="oui">J’accepte</button></div>
+</div><script>/* cookies puis conditions */(function(){var K='cashless-cookies',C='cashless-conditions',V='2026-12',b=document.getElementById('ck'),q=document.getElementById('cp');if(!b||!q)return;var i=b.querySelector('input'),t=null;
+function rd(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+function wr(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function get(){var v=rd(K);return v&&Date.now()-v.date<15778e6?v:null}
 function tell(v){document.dispatchEvent(new CustomEvent('cashless:cookies',{detail:v}))}
-function save(a){var v={audience:a,date:Date.now()};try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}tell(v);b.classList.add('off');setTimeout(function(){b.hidden=true;b.classList.remove('off');if(t){t.focus({preventScroll:true});t=null}},260)}
+function shut(e,f){e.classList.add('off');setTimeout(function(){e.hidden=true;e.classList.remove('off');if(f)f()},260)}
+function cond(){var v=rd(C),n=null;try{n=sessionStorage.getItem(C)}catch(e){}if((v&&v.version===V)||n||/\/(cgu|terms|confidentialite|privacy)\//.test(location.pathname))return;q.hidden=false}
+function save(a){var v={audience:a,date:Date.now()};wr(K,v);tell(v);shut(b,function(){if(t){t.focus({preventScroll:true});t=null}cond()})}
 b.querySelector('[data-ck=non]').onclick=function(){save(false)};b.querySelector('[data-ck=oui]').onclick=function(){save(true)};b.querySelector('[data-ck=choix]').onclick=function(){save(i.checked)};
-[].forEach.call(document.querySelectorAll('[data-ckopen]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var v=get();i.checked=!!(v&&v.audience);t=a;b.querySelector('details').open=true;b.hidden=false;b.focus({preventScroll:true})})});
-var v=get();if(v)tell(v);else setTimeout(function(){b.hidden=false},900)})();</script></body>
+q.querySelector('[data-cp=oui]').onclick=function(){wr(C,{version:V,date:Date.now()});shut(q)};q.querySelector('[data-cp=non]').onclick=function(){try{sessionStorage.setItem(C,'1')}catch(e){}shut(q)};
+[].forEach.call(document.querySelectorAll('[data-ckopen]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var v=get();i.checked=!!(v&&v.audience);t=a;q.hidden=true;b.querySelector('details').open=true;b.hidden=false;b.focus({preventScroll:true})})});
+var v=get();if(v)tell(v);setTimeout(function(){if(v)cond();else b.hidden=false},900)})();</script></body>
 </html>
