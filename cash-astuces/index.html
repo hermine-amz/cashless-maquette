@@ -835,6 +835,6 @@ function cond(){var v=rd(C),n=null;try{n=sessionStorage.getItem(C)}catch(e){}if(
 function save(a){var v={audience:a,date:Date.now()};wr(K,v);tell(v);shut(b,function(){if(t){t.focus({preventScroll:true});t=null}cond()})}
 b.querySelector('[data-ck=non]').onclick=function(){save(false)};b.querySelector('[data-ck=oui]').onclick=function(){save(true)};b.querySelector('[data-ck=choix]').onclick=function(){save(i.checked)};
 q.querySelector('[data-cp=oui]').onclick=function(){wr(C,{version:V,date:Date.now()});shut(q)};q.querySelector('[data-cp=non]').onclick=function(){try{sessionStorage.setItem(C,'1')}catch(e){}shut(q)};
-[].forEach.call(document.querySelectorAll('[data-ckopen]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var v=get();i.checked=!!(v&&v.audience);t=a;q.hidden=true;b.querySelector('details').open=true;b.hidden=false;b.focus({preventScroll:true})})});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ckopen]');if(!a)return;e.preventDefault();var v=get();i.checked=!!(v&&v.audience);t=a;q.hidden=true;b.querySelector('details').open=true;b.hidden=false;b.focus({preventScroll:true})});
 var v=get();if(v)tell(v);setTimeout(function(){if(v)cond();else b.hidden=false},900)})();</script></body>
 </html>
